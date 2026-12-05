@@ -3,73 +3,94 @@ const duckdb = require('duckdb');
 
 const db = new duckdb.Database(':memory:');
 
+// "Flagship" means the top model tier a lab sells, never a mid or cheap tier, even when one of
+// those happens to rate higher (Sonnet, Gemini Flash, GPT Terra, DeepSeek Flash...).
+//
+// Each lab has:
+//   orgMatch       substrings of the dataset's `organization` field.
+//   isFlagship(n)  keeps the flagship-class models (current and past generations).
+//   tier(n)        optional { rank, gen }: on a given date, a model is hidden while the lab has a
+//                  higher-rank model of the same generation `gen` on the leaderboard. This is how a
+//                  new top tier takes over its own generation (Fable over Opus 5.x, GPT-6 Astra over
+//                  GPT-6 Sol, Muse Wonder over Muse Spark) while older-generation flagships remain.
+//                  gen null = never compared.
+// Both chart modes use the same flagship set: "Highest Elo" takes the best-rated one on each date,
+// "Latest release" the newest one.
+//
+// Names are matched on a slug ("Claude Opus 4.6 (High)" -> "claude-opus-4.6-(high)"), so ids from
+// before 2026-10-15 and display names from after behave the same.
+const slug = (name) => name.toLowerCase().replace(/[\s_]+/g, '-');
+const major = (re) => (name) => { const m = slug(name).match(re); return m ? m[1] : null; };
+
 const LAB_CONFIGS = {
     'OpenAI': {
         orgMatch: ['openai'],
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            const m = n.match(/gpt-(\d+)/);   // gpt-4, gpt-5, gpt-6... (not gpt-3.5, not gpt-oss)
-            return ((m && +m[1] >= 4) || n.includes('o1') || n.includes('o3') || n.includes('o4'))
-                && !n.includes('mini') && !n.includes('nano') && !n.includes('lite')
-                && !n.includes('luna');      // GPT-5.6/6.x entry tier (Astra > Sol > Terra > Luna)
+            const n = slug(name);
+            const gpt = n.match(/gpt-(\d+)/);                 // gpt-4 and later (not gpt-3.5)
+            const reasoning = /(?:^|-)o[134](?:-|$)/.test(n); // o1, o3, o4 (o1-preview included)
+            return ((gpt && +gpt[1] >= 4) || reasoning)
+                && !/mini|nano|lite|oss|luna|terra|instant/.test(n)
+                && !/-chat\b/.test(n);                        // ChatGPT-tuned non-reasoning variant (gpt-5-chat, gpt-5.2-chat-latest)
         },
-        // "Latest release" mode only: drop the fast ('instant'), chat-tuned and mid-tier ('terra')
-        // variants so the newest-by-date pick stays on the core flagship (e.g. gpt-5.5, not gpt-5.5-instant).
-        // From GPT-6 on, Astra is the top tier above Sol, so only Astra counts there.
-        flagshipLine: (name) => {
-            const n = name.toLowerCase();
-            const m = n.match(/gpt-(\d+)/);
-            if (m && +m[1] >= 6 && !n.includes('astra')) return false;
-            return !n.includes('instant') && !n.includes('chat') && !n.includes('terra');
-        }
+        // GPT-5.6 and GPT-6.x tiers: Astra > Sol > Terra > Luna (Terra and Luna are never flagship).
+        tier: (name) => ({ rank: /astra/i.test(name) ? 2 : 1, gen: major(/gpt-(\d+)/)(name) })
     },
     'Google': {
         orgMatch: ['google'],
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            // Gemini 4+ drops Pro/Flash for element names: Carbon, Argon, Neon are flagship-class,
-            // Hydrogen is the cheap/fast default (the old Flash role).
-            const gen4 = /gemini[\s-](?:[4-9]|\d\d)\b/.test(n) && !n.includes('hydrogen');
-            return (gen4 || n.includes('pro') || n.includes('ultra') || n.includes('advanced'))
-                && !n.includes('flash') && !n.includes('lite') && !n.includes('nano') && !n.includes('8b');
+            const n = slug(name);
+            if (n.includes('gemma')) return false;            // open small models
+            if (n.startsWith('palm')) return true;            // flagship before Gemini
+            // Gemini 4+ uses element names: Carbon, Argon, Neon are flagship-class, Hydrogen is the
+            // cheap tier (the old Flash role).
+            const gen4 = /gemini-(?:[4-9]|\d\d)\b/.test(n) && !n.includes('hydrogen');
+            return (gen4 || /pro|ultra|advanced/.test(n))
+                && !/flash|lite|nano|8b/.test(n);
         }
     },
     'Anthropic': {
         orgMatch: ['anthropic'],
-        isFlagship: (name) => {
-            const n = name.toLowerCase();
-            return !n.includes('haiku') && !n.includes('instant');
-        },
-        // "Latest release" mode only: restrict to the Opus flagship line so "newest" can't jump to a
-        // newer-but-lower-tier sibling (e.g. claude-sonnet-* or claude-fable-*) that outranks it by date.
-        flagshipLine: (name) => name.toLowerCase().includes('opus')
+        // Fable > Opus. Sonnet and Haiku are mid and small tiers.
+        isFlagship: (name) => /opus|fable/i.test(name),
+        tier: (name) => ({ rank: /fable/i.test(name) ? 2 : 1, gen: major(/(\d+)/)(name) })
     },
     'xAI': {
         orgMatch: ['xai'],
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            return n.includes('grok') && !n.includes('mini') && !n.includes('fast');
+            const n = slug(name);
+            return n.includes('grok') && !/mini|fast/.test(n);
         }
     },
     'Qwen': {
         orgMatch: ['qwen', 'alibaba'],
+        // The Max line, plus the largest open model of each generation (the flagship before a Max
+        // of that generation existed). Plus, Flash, coder, VL and smaller sizes are not flagship.
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            return n.includes('max') || n.includes('72b') || n.includes('110b') || n.includes('plus') || n.includes('480b');
-        }
+            const n = slug(name);
+            if (/coder|-vl-|next|flash|plus|qwq/.test(n)) return false;
+            return n.includes('max') || /-(?:72b|110b|235b|397b)/.test(n);
+        },
+        tier: (name) => ({ rank: /max/i.test(name) ? 2 : 1, gen: major(/qwen(\d+)/)(name) })
     },
     'Mistral': {
         orgMatch: ['mistral'],
+        // Large is the flagship; before Large existed (to 2024-02) Medium, before that Mixtral and
+        // the first 7B were Mistral's best. Small, Ministral, Magistral (reasoning on Medium) are not.
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            return n.includes('large') || n.includes('medium') || n.includes('magistral');
+            const n = slug(name);
+            return /large|medium|mixtral|^mistral-7b/.test(n) && !/magistral|small|ministral/.test(n);
+        },
+        tier: (name) => {
+            const n = slug(name);
+            return { rank: n.includes('large') ? 3 : n.includes('medium') ? 2 : n.includes('mixtral') ? 1 : 0, gen: 'mistral' };
         }
     },
     'Moonshot (Kimi)': {
         orgMatch: ['moonshot'], // Sometimes moonshot org is missing, might need name match
         isFlagship: (name) => {
-            const n = name.toLowerCase();
-            return n.includes('kimi') && !n.includes('instant') && !n.includes('mini');
+            const n = slug(name);
+            return n.includes('kimi') && !/instant|mini/.test(n);
         }
     },
     // GLM = Zhipu AI's model family (internationally branded Z.ai; org appears as
@@ -77,13 +98,35 @@ const LAB_CONFIGS = {
     'GLM': {
         orgMatch: ['zhipu', 'zai'],
         isFlagship: (name) => {
-            const n = name.toLowerCase();
+            const n = slug(name);
             return n.includes('glm')
                 && !n.includes('chatglm')  // legacy 6B-class ChatGLM
                 && !n.includes('air')      // lightweight/distilled tier
                 && !n.includes('flash')    // fast/small tier
                 && !/\dv\b/.test(n)        // vision variants (e.g. glm-4.6v, glm-5v-turbo)
-                && !/-\d+b\b/.test(n);      // explicit small param counts (e.g. -9b)
+                && !/-\d+b\b/.test(n);     // explicit small param counts (e.g. -9b)
+        }
+    },
+    'Meta': {
+        orgMatch: ['meta'],
+        // Muse (2026-04 on): Wonder > Spark; Glimmer and Ember are small. Llama: the largest model
+        // of each release on the leaderboard (the first LLaMA's 65B never was, so its 13B is left out).
+        isFlagship: (name) => {
+            const n = slug(name);
+            if (n.startsWith('muse')) return /wonder|spark/.test(n);
+            return /^llama-2-70b|^llama-3-70b|^llama-3\.1-405b|^llama-3\.3-70b|^llama-4-maverick/.test(n);
+        },
+        tier: (name) => {
+            const n = slug(name);
+            return { rank: n.includes('wonder') ? 2 : 1, gen: n.startsWith('muse') ? 'muse' : null };
+        }
+    },
+    'DeepSeek': {
+        orgMatch: ['deepseek'],
+        // V-series and R1; V4 has Pro (flagship) and Flash (cheaper tier).
+        isFlagship: (name) => {
+            const n = slug(name);
+            return /deepseek-(?:llm-67b|v\d|r\d)/.test(n) && !/coder|flash|lite/.test(n);
         }
     }
 };
@@ -142,9 +185,9 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
         //
         // Since 2026-10-15 the dataset uses display names ("Claude Opus 4.6 (High)") instead of
         // ids ("claude-opus-4-6-high"); the effort / thinking tag now sits in parentheses.
-        // An effort / inference-mode word, unless it is part of the product name for that lab
-        // ("Qwen3.8-Max", "Mistral Medium").
-        const EFFORT_WORD = /^(?:thinking|reasoning|no-thinking|x?high|medium|low|minimal|max|latest|\d+k)$/i;
+        // An effort / inference-mode / serving-precision word, unless it is part of the product
+        // name for that lab ("Qwen3.8-Max", "Mistral Medium").
+        const EFFORT_WORD = /^(?:thinking|reasoning|no-thinking|x?high|medium|low|minimal|max|latest|\d+k|fp8|bf16|nvfp4)$/i;
         function isEffort(word, name) {
             const w = word.toLowerCase();
             if (w === 'max' && /qwen/i.test(name)) return false;
@@ -202,7 +245,7 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
 
         // Build a single per-lab continuum. `pick(groups, firstSeen)` chooses the active base among
         // the flagship-eligible models present on each date; the two pickers below give the two modes.
-        function buildLabSeries(rows, pick) {
+        function buildLabSeries(rows, pick, tier) {
             const byDate = {};
             rows.forEach(r => {
                 if (!byDate[r.date]) byDate[r.date] = [];
@@ -246,7 +289,14 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
                         byBase[key] = { key: key, name: baseModelName(r.model_name), rating: r.rating };
                     }
                 });
-                const best = pick(Object.values(byBase), firstSeen);
+                let groups = Object.values(byBase);
+                if (tier) {
+                    // Hide a model while a higher tier of its own generation is on the board.
+                    groups.forEach(g => Object.assign(g, tier(g.name)));
+                    groups = groups.filter(g => !groups.some(h =>
+                        h.rank > g.rank && g.gen != null && h.gen === g.gen));
+                }
+                const best = pick(groups, firstSeen);
                 if (best) {
                     // Skip rows identical to the prior one — no information added, just bloat.
                     const last = series[series.length - 1];
@@ -258,9 +308,8 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
             return series;
         }
 
-        // "Highest Elo" (default): the top-rated flagship present on each date. Picking by latest
-        // release is wrong here — a lab can ship a mid-tier model (e.g. Sonnet) while its higher-tier
-        // flagship (Opus) is still the top performer, and the curve should stay on Opus.
+        // "Highest Elo" (default): the top-rated flagship present on each date (e.g. an older
+        // flagship that still outranks its successor).
         const pickHighestElo = (groups) => {
             let best = null;
             for (const g of groups) if (!best || g.rating > best.rating) best = g;
@@ -269,8 +318,7 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
 
         // "Latest release": the most recently introduced flagship present on each date (ties broken
         // by rating). This deliberately surfaces Elo regressions when a newer flagship ranks below
-        // its predecessor (e.g. claude-opus-4-8 below 4-6). Restricted per-lab via `flagshipLine`
-        // so "newest" can't jump to a cheaper/side model.
+        // its predecessor (e.g. claude-opus-4-8 below 4-6).
         const pickLatestRelease = (groups, firstSeen) => {
             let best = null;
             for (const g of groups) {
@@ -286,12 +334,11 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
         const finalChartData = {};   // highest-Elo (default)
         const latestChartData = {};  // latest-release
         for (const [lab, rows] of Object.entries(labRecords)) {
-            const highest = buildLabSeries(rows, pickHighestElo);
+            const tier = LAB_CONFIGS[lab].tier;
+            const highest = buildLabSeries(rows, pickHighestElo, tier);
             if (highest.length > 0) finalChartData[lab] = highest;
 
-            const lineFilter = LAB_CONFIGS[lab].flagshipLine;
-            const lineRows = lineFilter ? rows.filter(r => lineFilter(r.model_name)) : rows;
-            const latest = buildLabSeries(lineRows, pickLatestRelease);
+            const latest = buildLabSeries(rows, pickLatestRelease, tier);
             if (latest.length > 0) latestChartData[lab] = latest;
         }
 

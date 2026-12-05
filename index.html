@@ -415,9 +415,10 @@
                     <h2>How the chart works</h2>
                     <p>Each lab gets exactly <strong>one curve</strong>. The toggle above the chart switches how that curve picks the lab's active model at each point in time.</p>
                     <ul>
-                        <li><strong>Highest Elo</strong> (default): tracks the lab's highest-rated flagship-eligible model, not just the most recently announced one. If a lab ships a mid-tier model (e.g. Sonnet) while a higher-tier one (e.g. Opus) still ranks above it, the curve stays on Opus.</li>
+                        <li>Only <strong>flagships</strong> are plotted: each lab's top model tier, never a mid or cheap tier, even one that rates higher (Sonnet, Gemini Flash, GPT Terra, DeepSeek Flash). When a lab adds a new top tier, it takes over that generation (e.g. Claude Fable over Opus 5.x, GPT-6 Astra over GPT-6 Sol).</li>
+                        <li><strong>Highest Elo</strong> (default): tracks the lab's highest-rated flagship, not just the most recently announced one, so an older flagship that still outranks its successor stays on the curve.</li>
                         <li><strong>Latest release</strong>: tracks the lab's newest flagship instead, even when its Elo dipped below a predecessor (e.g. <code>claude-opus-4-8</code> below <code>4-6</code>) — the clearest view of post-release degradation.</li>
-                        <li>Inference-mode variants (suffixes like <code>-thinking</code>, <code>-reasoning</code>, <code>-high</code>) are merged into the parent so the curve doesn't flip-flop between modes.</li>
+                        <li>Inference-mode variants (<code>-thinking</code>, <code>-reasoning</code>, <code>-high</code>, <code>(Max)</code>...) are merged into the parent so the curve doesn't flip-flop between modes.</li>
                         <li>New releases appear as labeled marker points, often with a jump in score.</li>
                         <li>Downward trends between releases are visible too, but read the caveats below before treating them as proof.</li>
                     </ul>
@@ -477,7 +478,9 @@
             'Qwen': '#ff6a00',
             'Mistral': '#f59e0b',
             'Moonshot (Kimi)': '#8b5cf6',
-            'GLM': '#ec4899'
+            'GLM': '#ec4899',
+            'Meta': '#14b8a6',
+            'DeepSeek': '#ef4444'
         };
 
         const LAB_DISPLAY = {

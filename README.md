@@ -5,7 +5,7 @@
 ## 🔍 Purpose
 AI labs frequently update their models post-launch, and users regularly report perceived "nerfs": aggressive censorship, excessive quantization (to save on compute costs), or behavioral degradation over time.
 
-This repository plots the **public Elo lifecycle** of every flagship AI model from major labs (OpenAI, Anthropic, Google, xAI, Mistral, Qwen, Moonshot, Zhipu/Z.ai) on a single, continuous timeline, so any such trend that shows up in Arena's public data is visible at a glance. It's an imperfect lens (see caveats below) but the most consistent long-running signal currently available.
+This repository plots the **public Elo lifecycle** of every flagship AI model from major labs (OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Mistral, Qwen, Moonshot, Zhipu/Z.ai) on a single, continuous timeline, so any such trend that shows up in Arena's public data is visible at a glance. It's an imperfect lens (see caveats below) but the most consistent long-running signal currently available.
 
 ## 📊 Where does the data come from?
 The data is automatically fetched daily from the official [Arena AI Leaderboard Dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) on Hugging Face. The Arena relies on thousands of blind, crowdsourced human evaluations, making it the most robust metric of actual model capability.
@@ -23,8 +23,10 @@ The data is automatically fetched daily from the official [Arena AI Leaderboard 
 ## 🧠 How the Chart Logic Works
 Each lab gets exactly **one curve**. A toggle at the **top-right of the chart** (below the labels on mobile) switches how that curve picks the lab's active model at each point in time:
 
-- **Highest Elo** *(default)* **.** Tracks the lab's **highest-rated** flagship-eligible model, not just the most recently announced one. If a lab ships a mid-tier model (e.g. Sonnet) while a higher-tier one (e.g. Opus) still ranks above it, the curve stays on Opus.
-- **Latest release.** Tracks the lab's **most recently released** flagship instead — even when its Elo has dipped below a predecessor (e.g. `claude-opus-4-8` ranking below `claude-opus-4-6`, or `gpt-5.5` below `gpt-5.4`). This is the view that surfaces post-release degradation most directly. Selection is scoped to each lab's top line, so "newest" never jumps to a cheaper or side model (e.g. an `-instant` variant, or Sonnet/Fable for Anthropic). Your choice is remembered across visits.
+Only **flagships** are plotted: each lab's top model tier, never a mid or cheap tier, even one that rates higher (Sonnet, Gemini Flash, GPT Terra, DeepSeek Flash). When a lab adds a new top tier, it takes over that generation (e.g. Claude Fable over Opus 5.x, GPT-6 Astra over GPT-6 Sol), while older-generation flagships stay eligible.
+
+- **Highest Elo** *(default)* **.** Tracks the lab's **highest-rated** flagship, not just the most recently announced one, so an older flagship that still outranks its successor stays on the curve.
+- **Latest release.** Tracks the lab's **most recently released** flagship instead — even when its Elo has dipped below a predecessor (e.g. `claude-opus-4-8` ranking below `claude-opus-4-6`, or `gpt-5.5` below `gpt-5.4`). This is the view that surfaces post-release degradation most directly. It uses the same flagship set, so "newest" never jumps to a cheaper or side model (e.g. an `-instant` variant, or Sonnet for Anthropic). Your choice is remembered across visits.
 
 Common to both modes:
 

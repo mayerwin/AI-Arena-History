@@ -812,23 +812,23 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-02-16",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1462.9776765278866
+      "model_name": "gpt-5.1",
+      "rating": 1444.399945355353
     },
     {
       "date": "2026-02-17",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1465.403300889332
+      "model_name": "gpt-5.1",
+      "rating": 1444.0029276736616
     },
     {
       "date": "2026-02-19",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1447.1534672303353
+      "model_name": "gpt-5.1",
+      "rating": 1443.9388756947126
     },
     {
       "date": "2026-02-20",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1447.1857913518634
+      "model_name": "gpt-5.1",
+      "rating": 1444.1053168318458
     },
     {
       "date": "2026-02-21",
@@ -842,33 +842,33 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-02-25",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1444.140676990972
+      "model_name": "gpt-5.1",
+      "rating": 1443.055022845536
     },
     {
       "date": "2026-02-26",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1444.5803385157672
+      "model_name": "gpt-5.1",
+      "rating": 1443.2264112455036
     },
     {
       "date": "2026-03-03",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1442.6425550750253
+      "model_name": "gpt-5.1",
+      "rating": 1442.3989685708468
     },
     {
       "date": "2026-03-04",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1443.5219335791048
+      "model_name": "gpt-5.1",
+      "rating": 1442.0053432485963
     },
     {
       "date": "2026-03-05",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1444.3479043828215
+      "model_name": "gpt-5.1",
+      "rating": 1441.838471125019
     },
     {
       "date": "2026-03-06",
-      "model_name": "gpt-5.2-chat-latest-20260210",
-      "rating": 1441.9437195758724
+      "model_name": "gpt-5.1",
+      "rating": 1441.6146251316372
     },
     {
       "date": "2026-03-11",
@@ -1222,6 +1222,51 @@ const CHART_DATA_HIGHEST = {
     }
   ],
   "Google": [
+    {
+      "date": "2023-05-22",
+      "model_name": "palm-2",
+      "rating": 1059
+    },
+    {
+      "date": "2023-06-19",
+      "model_name": "palm-2",
+      "rating": 1038
+    },
+    {
+      "date": "2023-07-17",
+      "model_name": "palm-2",
+      "rating": 1019
+    },
+    {
+      "date": "2023-08-02",
+      "model_name": "palm-2",
+      "rating": 1015
+    },
+    {
+      "date": "2023-09-05",
+      "model_name": "palm-2",
+      "rating": 1008
+    },
+    {
+      "date": "2023-10-02",
+      "model_name": "palm-2",
+      "rating": 1002
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "palm-2",
+      "rating": 996
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "palm-2",
+      "rating": 991
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "palm-2",
+      "rating": 973.2936725320465
+    },
     {
       "date": "2023-12-15",
       "model_name": "gemini-pro",
@@ -2566,358 +2611,358 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2024-06-23",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1269.1084566881214
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1245.7340149484648
     },
     {
       "date": "2024-06-26",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.2282855457486
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1248.1363683573857
     },
     {
       "date": "2024-06-29",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.1901730471614
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.0789249787467
     },
     {
       "date": "2024-07-06",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.6700829605227
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1248.2052353073655
     },
     {
       "date": "2024-07-08",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.8119659794552
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1248.2203108666586
     },
     {
       "date": "2024-07-16",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.451073718919
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.908825038657
     },
     {
       "date": "2024-07-22",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.7319317012111
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1248.0568283725775
     },
     {
       "date": "2024-07-25",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.797964271405
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.9176023815137
     },
     {
       "date": "2024-07-30",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.687398038735
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1248.0209693196316
     },
     {
       "date": "2024-07-31",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.4891184986145
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.9633329327094
     },
     {
       "date": "2024-08-01",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.0813376513856
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.899717107603
     },
     {
       "date": "2024-08-05",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.1030296503868
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.9127883660422
     },
     {
       "date": "2024-08-06",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1271.2405687916525
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.8684804743984
     },
     {
       "date": "2024-08-13",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1270.9301983666242
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.746498379745
     },
     {
       "date": "2024-08-22",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1270.6335859103228
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7170672586167
     },
     {
       "date": "2024-08-23",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1270.5698716717802
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7403646454823
     },
     {
       "date": "2024-08-27",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1270.0113282465647
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7163800731141
     },
     {
       "date": "2024-08-28",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1270.113546648134
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7032274174521
     },
     {
       "date": "2024-09-04",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1269.9141157413678
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7744690571585
     },
     {
       "date": "2024-09-15",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1269.2854275907944
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7653841166195
     },
     {
       "date": "2024-09-17",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1269.1659051614943
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7872835854155
     },
     {
       "date": "2024-09-27",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1268.9353551638214
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7677852313036
     },
     {
       "date": "2024-10-07",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1268.0402802480928
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7764832584855
     },
     {
       "date": "2024-10-15",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1268.3124254926306
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.7217893364782
     },
     {
       "date": "2024-10-23",
-      "model_name": "claude-3-5-sonnet-20240620",
-      "rating": 1268.4241189241857
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.634966252133
     },
     {
       "date": "2024-10-28",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1286.4676081221912
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5347844993075
     },
     {
       "date": "2024-11-04",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.080223178235
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5567482001788
     },
     {
       "date": "2024-11-12",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.6843223924766
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5193377354506
     },
     {
       "date": "2024-11-13",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.7503170235568
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5442080067933
     },
     {
       "date": "2024-11-20",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.6122832070228
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5301043785416
     },
     {
       "date": "2024-11-21",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.23778949968
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.581246450627
     },
     {
       "date": "2024-11-22",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.2486644338896
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.58599636611
     },
     {
       "date": "2024-12-01",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1282.9588859515893
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.507188767469
     },
     {
       "date": "2024-12-05",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.0440755440034
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5260116829077
     },
     {
       "date": "2024-12-10",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.0043176578354
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5543124760309
     },
     {
       "date": "2024-12-15",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.104429518521
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5752389955155
     },
     {
       "date": "2024-12-18",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.30757298673
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5564249602257
     },
     {
       "date": "2024-12-22",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3194309734135
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.5320701251267
     },
     {
       "date": "2024-12-30",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3915085279423
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.431033688074
     },
     {
       "date": "2025-01-05",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.5258045259309
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.355030431963
     },
     {
       "date": "2025-01-15",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.6297531017672
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2637451569603
     },
     {
       "date": "2025-01-19",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.5070636475057
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.3009524095019
     },
     {
       "date": "2025-01-21",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.238381161713
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2689793747036
     },
     {
       "date": "2025-01-24",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.4311528158896
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2566593431443
     },
     {
       "date": "2025-01-28",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.7099708934243
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.3557659698001
     },
     {
       "date": "2025-02-03",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3665157150922
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.336328432835
     },
     {
       "date": "2025-02-05",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.23215934869
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.3401836172607
     },
     {
       "date": "2025-02-06",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.1601336803305
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.3510982075552
     },
     {
       "date": "2025-02-09",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3851434286148
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2833063575927
     },
     {
       "date": "2025-02-11",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3727425146135
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2640894609854
     },
     {
       "date": "2025-02-14",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.5453399722173
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2775388805057
     },
     {
       "date": "2025-02-17",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.5495937923288
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2482691312603
     },
     {
       "date": "2025-02-21",
-      "model_name": "claude-3-5-sonnet-20241022",
-      "rating": 1283.3085801043633
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2455830547985
     },
     {
       "date": "2025-02-27",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1312.906303583919
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.169830553335
     },
     {
       "date": "2025-03-03",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1308.5783389829817
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2337402117496
     },
     {
       "date": "2025-03-11",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1304.4821186989952
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.1269993581432
     },
     {
       "date": "2025-03-15",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1299.9326804367643
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.123945373951
     },
     {
       "date": "2025-03-17",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1299.518453988247
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.1113860306978
     },
     {
       "date": "2025-03-20",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1302.2511585785473
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.1242855862065
     },
     {
       "date": "2025-03-25",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1304.2366055573605
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2236048317882
     },
     {
       "date": "2025-03-26",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1304.710898793177
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.1739403719287
     },
     {
       "date": "2025-03-30",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1306.36621598077
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2042515352114
     },
     {
       "date": "2025-04-05",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1304.6602535522143
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.1642811043703
     },
     {
       "date": "2025-04-09",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1303.1249803616163
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.157730426024
     },
     {
       "date": "2025-04-16",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1303.1923934179094
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.222553242906
     },
     {
       "date": "2025-04-23",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1301.2332479326324
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2366906826082
     },
     {
       "date": "2025-05-05",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1301.0588454464146
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2028524283137
     },
     {
       "date": "2025-05-06",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1301.001342087191
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.2291132119028
     },
     {
       "date": "2025-05-11",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1300.2982065338922
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1247.245588335708
     },
     {
       "date": "2025-05-19",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1296.5023415349126
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1244.1879688132526
     },
     {
       "date": "2025-05-22",
-      "model_name": "claude-3-7-sonnet-20250219",
-      "rating": 1295.7970373199637
+      "model_name": "claude-3-opus-20240229",
+      "rating": 1243.7799841171873
     },
     {
       "date": "2025-06-01",
@@ -3051,58 +3096,58 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2025-10-03",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1430.837400159751
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1420.2338298811114
     },
     {
       "date": "2025-10-07",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1426.6437026961955
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1419.6211768263947
     },
     {
       "date": "2025-10-16",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1422.832150019547
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1417.9964517396777
     },
     {
       "date": "2025-10-17",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1423.0891763115244
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1418.140018460352
     },
     {
       "date": "2025-11-05",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1426.3490670128708
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1419.6915162892687
     },
     {
       "date": "2025-11-06",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1426.2421026890502
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1419.655580162824
     },
     {
       "date": "2025-11-09",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1426.5972634705386
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1419.779298569954
     },
     {
       "date": "2025-11-16",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1427.685076051187
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1420.848368522587
     },
     {
       "date": "2025-11-17",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1427.8453107533887
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1420.8984580919346
     },
     {
       "date": "2025-11-18",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1428.0009337648648
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1420.7696769696695
     },
     {
       "date": "2025-11-20",
-      "model_name": "claude-sonnet-4-5-20250929",
-      "rating": 1427.2590120570617
+      "model_name": "claude-opus-4-1-20250805",
+      "rating": 1420.3591952169152
     },
     {
       "date": "2025-11-26",
@@ -3466,58 +3511,58 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-07-26",
-      "model_name": "claude-opus-5",
-      "rating": 1505.9987402903253
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.8188464249079
     },
     {
       "date": "2026-07-27",
-      "model_name": "claude-opus-5",
-      "rating": 1511.5966036132436
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.583275160037
     },
     {
       "date": "2026-08-02",
-      "model_name": "claude-opus-5",
-      "rating": 1507.2592252461232
+      "model_name": "claude-opus-4-6",
+      "rating": 1503.1741058399375
     },
     {
       "date": "2026-08-06",
-      "model_name": "claude-opus-5",
-      "rating": 1505.6687477416358
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.4033656033519
     },
     {
       "date": "2026-08-10",
-      "model_name": "claude-opus-5",
-      "rating": 1507.79465292019
+      "model_name": "claude-opus-4-6",
+      "rating": 1503.0342739334728
     },
     {
       "date": "2026-08-11",
-      "model_name": "claude-opus-5",
-      "rating": 1507.0628755705427
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.789182472982
     },
     {
       "date": "2026-08-12",
-      "model_name": "claude-opus-5",
-      "rating": 1507.7846352769857
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.796905123493
     },
     {
       "date": "2026-08-19",
-      "model_name": "claude-opus-5",
-      "rating": 1505.09747419529
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.7649088495218
     },
     {
       "date": "2026-08-21",
-      "model_name": "claude-opus-5",
-      "rating": 1504.2025661543232
+      "model_name": "claude-opus-4-6",
+      "rating": 1502.6783117818993
     },
     {
       "date": "2026-08-27",
-      "model_name": "claude-opus-5",
-      "rating": 1504.746936752586
+      "model_name": "claude-opus-4-6",
+      "rating": 1503.166095346997
     },
     {
       "date": "2026-09-01",
-      "model_name": "claude-opus-5",
-      "rating": 1504.9649479357804
+      "model_name": "claude-opus-4-6",
+      "rating": 1503.0405251734678
     },
     {
       "date": "2026-09-02",
@@ -3536,48 +3581,48 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-09-25",
-      "model_name": "claude-opus-5.5",
-      "rating": 1517.7921223112396
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.8335549676824
     },
     {
       "date": "2026-09-30",
-      "model_name": "claude-opus-5.5",
-      "rating": 1511.952359638075
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.749714361697
     },
     {
       "date": "2026-10-02",
-      "model_name": "claude-opus-5.5",
-      "rating": 1511.6842591617774
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.6237393441697
     },
     {
       "date": "2026-10-08",
-      "model_name": "claude-opus-5.5",
-      "rating": 1514.8395928693265
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.0200778498338
     },
     {
       "date": "2026-10-13",
-      "model_name": "claude-opus-5.5",
-      "rating": 1515.5352642973353
+      "model_name": "claude-fable-5.1",
+      "rating": 1509.938542834051
     },
     {
       "date": "2026-10-15",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1515.7614452392686
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.5534589044762
     },
     {
       "date": "2026-10-20",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1516.214193109078
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.9418886616315
     },
     {
       "date": "2026-10-22",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1516.16649584179
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.546971666733
     },
     {
       "date": "2026-10-28",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1515.7998278195173
+      "model_name": "Claude Fable 5.1",
+      "rating": 1513.833920367425
     },
     {
       "date": "2026-11-06",
@@ -3591,28 +3636,28 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-11-09",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.0021399366474
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.3784035606031
     },
     {
       "date": "2026-11-11",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.6568986729217
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.0447118627767
     },
     {
       "date": "2026-11-18",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.9997379477963
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.9232964210828
     },
     {
       "date": "2026-11-19",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1512.865228413885
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.4735632286672
     },
     {
       "date": "2026-11-22",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1514.1182801107798
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.7703155455783
     }
   ],
   "xAI": [
@@ -4915,43 +4960,43 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2024-12-22",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1277.5857075950971
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3858555657976
     },
     {
       "date": "2024-12-30",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1278.9328050320828
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4829975921853
     },
     {
       "date": "2025-01-05",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.370278773572
+      "model_name": "qwen-max-0919",
+      "rating": 1263.5106322156157
     },
     {
       "date": "2025-01-15",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.8496499863627
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4645289762775
     },
     {
       "date": "2025-01-19",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.6126048614094
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3447981957324
     },
     {
       "date": "2025-01-21",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.7771456569014
+      "model_name": "qwen-max-0919",
+      "rating": 1263.316392896392
     },
     {
       "date": "2025-01-24",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.7853691563382
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3174400987823
     },
     {
       "date": "2025-01-28",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.3112729099023
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4660472102878
     },
     {
       "date": "2025-02-03",
@@ -5060,23 +5105,23 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2025-05-05",
-      "model_name": "qwen2.5-max",
-      "rating": 1340.7138407054981
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1342.4403878660764
     },
     {
       "date": "2025-05-06",
-      "model_name": "qwen2.5-max",
-      "rating": 1340.7605278616456
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1341.9875959731226
     },
     {
       "date": "2025-05-11",
-      "model_name": "qwen2.5-max",
-      "rating": 1340.7773890385122
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1342.7855224111065
     },
     {
       "date": "2025-05-19",
-      "model_name": "qwen2.5-max",
-      "rating": 1337.7548297343355
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1338.6037996550056
     },
     {
       "date": "2025-05-22",
@@ -5085,108 +5130,108 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2025-06-01",
-      "model_name": "qwen2.5-max",
-      "rating": 1350.4631098019097
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1354.1801695517925
     },
     {
       "date": "2025-06-03",
-      "model_name": "qwen2.5-max",
-      "rating": 1350.369797172536
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1353.2572755000288
     },
     {
       "date": "2025-06-05",
-      "model_name": "qwen2.5-max",
-      "rating": 1352.393492806763
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1356.1118766038674
     },
     {
       "date": "2025-06-11",
-      "model_name": "qwen2.5-max",
-      "rating": 1358.2222457176872
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1360.4855173167302
     },
     {
       "date": "2025-06-17",
-      "model_name": "qwen2.5-max",
-      "rating": 1360.0966872083359
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1385.863941780267
     },
     {
       "date": "2025-06-18",
-      "model_name": "qwen2.5-max",
-      "rating": 1360.3531382297797
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1386.5421840984527
     },
     {
       "date": "2025-06-24",
-      "model_name": "qwen2.5-max",
-      "rating": 1362.725529569859
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1388.37208224932
     },
     {
       "date": "2025-07-01",
-      "model_name": "qwen2.5-max",
-      "rating": 1363.3650895689416
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1389.4351138376792
     },
     {
       "date": "2025-07-07",
-      "model_name": "qwen2.5-max",
-      "rating": 1362.7167710893982
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.6336371425677
     },
     {
       "date": "2025-07-15",
-      "model_name": "qwen2.5-max",
-      "rating": 1362.8338584219623
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.6313903768607
     },
     {
       "date": "2025-07-17",
-      "model_name": "qwen2.5-max",
-      "rating": 1362.6422768171317
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.8447322564712
     },
     {
       "date": "2025-07-25",
-      "model_name": "qwen2.5-max",
-      "rating": 1367.13803107861
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.4211261070623
     },
     {
       "date": "2025-07-28",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1367.9503860989137
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1390.000590524144
     },
     {
       "date": "2025-08-01",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.9510033979143
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1430.523940833396
     },
     {
       "date": "2025-08-04",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.9408872717208
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1427.3807851101542
     },
     {
       "date": "2025-08-07",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.9844778270024
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1426.4638485604014
     },
     {
       "date": "2025-08-14",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.8275454503478
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1424.7909497233477
     },
     {
       "date": "2025-08-18",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.8794647004684
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1421.4742104677812
     },
     {
       "date": "2025-08-21",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.8775726525123
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1419.7338043679056
     },
     {
       "date": "2025-08-27",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.8267232800415
+      "model_name": "qwen3-235b-a22b-thinking-2507",
+      "rating": 1415.8657253934646
     },
     {
       "date": "2025-08-28",
-      "model_name": "qwen2.5-max",
-      "rating": 1366.7515593235776
+      "model_name": "qwen3-235b-a22b-thinking-2507",
+      "rating": 1415.1205175013808
     },
     {
       "date": "2025-09-08",
@@ -5781,6 +5826,36 @@ const CHART_DATA_HIGHEST = {
   ],
   "Mistral": [
     {
+      "date": "2023-10-02",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1031
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1013
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1008
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "mistral-7b-instruct",
+      "rating": 996.1418599821088
+    },
+    {
+      "date": "2023-12-15",
+      "model_name": "mixtral-8x7b-instruct-v0.1",
+      "rating": 1068.306004744059
+    },
+    {
+      "date": "2023-12-20",
+      "model_name": "mixtral-8x7b-instruct-v0.1",
+      "rating": 1059.1924556312222
+    },
+    {
       "date": "2024-01-09",
       "model_name": "mistral-medium",
       "rating": 1149.866992198609
@@ -6282,203 +6357,203 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2025-05-19",
-      "model_name": "mistral-medium-2505",
-      "rating": 1338.954252212574
+      "model_name": "mistral-large-2407",
+      "rating": 1248.448984606908
     },
     {
       "date": "2025-05-22",
-      "model_name": "mistral-medium-2505",
-      "rating": 1343.318391519037
+      "model_name": "mistral-large-2407",
+      "rating": 1248.0809543377113
     },
     {
       "date": "2025-06-01",
-      "model_name": "mistral-medium-2505",
-      "rating": 1353.358452273569
+      "model_name": "mistral-large-2407",
+      "rating": 1258.097768631161
     },
     {
       "date": "2025-06-03",
-      "model_name": "mistral-medium-2505",
-      "rating": 1353.179530433087
+      "model_name": "mistral-large-2407",
+      "rating": 1258.0278444084065
     },
     {
       "date": "2025-06-05",
-      "model_name": "mistral-medium-2505",
-      "rating": 1355.0318573224808
+      "model_name": "mistral-large-2407",
+      "rating": 1259.8146995083107
     },
     {
       "date": "2025-06-11",
-      "model_name": "mistral-medium-2505",
-      "rating": 1362.9328599325834
+      "model_name": "mistral-large-2407",
+      "rating": 1265.081866346748
     },
     {
       "date": "2025-06-17",
-      "model_name": "mistral-medium-2505",
-      "rating": 1365.1565959724078
+      "model_name": "mistral-large-2407",
+      "rating": 1266.6073429820458
     },
     {
       "date": "2025-06-18",
-      "model_name": "mistral-medium-2505",
-      "rating": 1365.3355130993448
+      "model_name": "mistral-large-2407",
+      "rating": 1266.7698973424945
     },
     {
       "date": "2025-06-24",
-      "model_name": "mistral-medium-2505",
-      "rating": 1369.3445027414843
+      "model_name": "mistral-large-2407",
+      "rating": 1269.0176122919747
     },
     {
       "date": "2025-07-01",
-      "model_name": "mistral-medium-2505",
-      "rating": 1368.694385360521
+      "model_name": "mistral-large-2407",
+      "rating": 1269.01981674141
     },
     {
       "date": "2025-07-07",
-      "model_name": "mistral-medium-2505",
-      "rating": 1369.9688983240583
+      "model_name": "mistral-large-2407",
+      "rating": 1267.4039184739202
     },
     {
       "date": "2025-07-15",
-      "model_name": "mistral-medium-2505",
-      "rating": 1371.5103378092374
+      "model_name": "mistral-large-2407",
+      "rating": 1266.5972612975618
     },
     {
       "date": "2025-07-17",
-      "model_name": "mistral-medium-2505",
-      "rating": 1371.6648330923492
+      "model_name": "mistral-large-2407",
+      "rating": 1266.5763879460183
     },
     {
       "date": "2025-07-25",
-      "model_name": "mistral-medium-2505",
-      "rating": 1372.121972409321
+      "model_name": "mistral-large-2407",
+      "rating": 1269.5901867679931
     },
     {
       "date": "2025-07-28",
-      "model_name": "mistral-medium-2505",
-      "rating": 1372.0527909530142
+      "model_name": "mistral-large-2407",
+      "rating": 1270.7669179250886
     },
     {
       "date": "2025-08-01",
-      "model_name": "mistral-medium-2505",
-      "rating": 1369.8959592856374
+      "model_name": "mistral-large-2407",
+      "rating": 1269.5323431386214
     },
     {
       "date": "2025-08-04",
-      "model_name": "mistral-medium-2505",
-      "rating": 1370.1663636510605
+      "model_name": "mistral-large-2407",
+      "rating": 1269.4531192986187
     },
     {
       "date": "2025-08-07",
-      "model_name": "mistral-medium-2505",
-      "rating": 1369.6027094606309
+      "model_name": "mistral-large-2407",
+      "rating": 1269.6560184020495
     },
     {
       "date": "2025-08-14",
-      "model_name": "mistral-medium-2505",
-      "rating": 1369.6581294831278
+      "model_name": "mistral-large-2407",
+      "rating": 1269.3149454265028
     },
     {
       "date": "2025-08-18",
-      "model_name": "mistral-medium-2505",
-      "rating": 1368.9366756454556
+      "model_name": "mistral-large-2407",
+      "rating": 1269.616728181267
     },
     {
       "date": "2025-08-21",
-      "model_name": "mistral-medium-2508",
-      "rating": 1436.1213520842027
+      "model_name": "mistral-large-2407",
+      "rating": 1269.4666899033043
     },
     {
       "date": "2025-08-27",
-      "model_name": "mistral-medium-2508",
-      "rating": 1433.9624788675476
+      "model_name": "mistral-large-2407",
+      "rating": 1269.9809098048736
     },
     {
       "date": "2025-08-28",
-      "model_name": "mistral-medium-2508",
-      "rating": 1434.4752827214486
+      "model_name": "mistral-large-2407",
+      "rating": 1269.8427517868138
     },
     {
       "date": "2025-09-08",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.9192395338748
+      "model_name": "mistral-large-2407",
+      "rating": 1269.993258744958
     },
     {
       "date": "2025-09-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.6101337459545
+      "model_name": "mistral-large-2407",
+      "rating": 1266.2086567653914
     },
     {
       "date": "2025-09-18",
-      "model_name": "mistral-medium-2508",
-      "rating": 1426.9926807014183
+      "model_name": "mistral-large-2407",
+      "rating": 1266.0956749563177
     },
     {
       "date": "2025-09-30",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2671529523184
+      "model_name": "mistral-large-2407",
+      "rating": 1266.3911158425062
     },
     {
       "date": "2025-10-01",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2337726664507
+      "model_name": "mistral-large-2407",
+      "rating": 1266.3723213776534
     },
     {
       "date": "2025-10-03",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.6646549443506
+      "model_name": "mistral-large-2407",
+      "rating": 1266.4785975693226
     },
     {
       "date": "2025-10-07",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2289930718862
+      "model_name": "mistral-large-2407",
+      "rating": 1266.217758903071
     },
     {
       "date": "2025-10-16",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.1693710416334
+      "model_name": "mistral-large-2407",
+      "rating": 1266.7037285340475
     },
     {
       "date": "2025-10-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.273501091668
+      "model_name": "mistral-large-2407",
+      "rating": 1266.6583630334756
     },
     {
       "date": "2025-11-05",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.6331792568342
+      "model_name": "mistral-large-2407",
+      "rating": 1266.6767037341683
     },
     {
       "date": "2025-11-06",
-      "model_name": "mistral-medium-2508",
-      "rating": 1431.324922060726
+      "model_name": "mistral-large-2407",
+      "rating": 1266.7579735020145
     },
     {
       "date": "2025-11-09",
-      "model_name": "mistral-medium-2508",
-      "rating": 1431.261087510895
+      "model_name": "mistral-large-2407",
+      "rating": 1266.728645417492
     },
     {
       "date": "2025-11-16",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.268008960439
+      "model_name": "mistral-large-2407",
+      "rating": 1266.9764738260408
     },
     {
       "date": "2025-11-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.3155756329677
+      "model_name": "mistral-large-2407",
+      "rating": 1266.9197798783557
     },
     {
       "date": "2025-11-18",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.3820863968172
+      "model_name": "mistral-large-2407",
+      "rating": 1266.8666121444044
     },
     {
       "date": "2025-11-20",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.1730956854265
+      "model_name": "mistral-large-2407",
+      "rating": 1267.0770335885634
     },
     {
       "date": "2025-11-26",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.169614101061
+      "model_name": "mistral-large-2407",
+      "rating": 1266.9249208672984
     },
     {
       "date": "2025-12-01",
@@ -8694,6 +8769,2420 @@ const CHART_DATA_HIGHEST = {
       "model_name": "GLM-5.3",
       "rating": 1474.5716420587655
     }
+  ],
+  "Meta": [
+    {
+      "date": "2023-09-05",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1060
+    },
+    {
+      "date": "2023-10-02",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1051
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1072
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1065
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1005.4350271188827
+    },
+    {
+      "date": "2023-12-15",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1025.780542040794
+    },
+    {
+      "date": "2023-12-20",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1034.23658684774
+    },
+    {
+      "date": "2024-01-09",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1079.0267127663883
+    },
+    {
+      "date": "2024-01-18",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1080.7233655046316
+    },
+    {
+      "date": "2024-01-25",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1081.1757378870502
+    },
+    {
+      "date": "2024-02-02",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1082
+    },
+    {
+      "date": "2024-03-26",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1081.7732982783552
+    },
+    {
+      "date": "2024-03-27",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1082.2001948203808
+    },
+    {
+      "date": "2024-04-03",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1084.30077848822
+    },
+    {
+      "date": "2024-04-09",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.7909609102323
+    },
+    {
+      "date": "2024-04-10",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.8839195632386
+    },
+    {
+      "date": "2024-04-11",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.9910162185724
+    },
+    {
+      "date": "2024-04-13",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1087.6963814838296
+    },
+    {
+      "date": "2024-04-18",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1190.1824143253402
+    },
+    {
+      "date": "2024-04-19",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1198.4709825023572
+    },
+    {
+      "date": "2024-04-22",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1209.5772896187236
+    },
+    {
+      "date": "2024-04-26",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.4975406512858
+    },
+    {
+      "date": "2024-05-01",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1209.6462958943152
+    },
+    {
+      "date": "2024-05-08",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1208.0289226114494
+    },
+    {
+      "date": "2024-05-15",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.7407017520395
+    },
+    {
+      "date": "2024-05-16",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.5510700565217
+    },
+    {
+      "date": "2024-05-19",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.5102667574736
+    },
+    {
+      "date": "2024-05-20",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.595838116573
+    },
+    {
+      "date": "2024-05-27",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.084376394307
+    },
+    {
+      "date": "2024-06-02",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.1482439766723
+    },
+    {
+      "date": "2024-06-06",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.1452482342863
+    },
+    {
+      "date": "2024-06-11",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0267134299306
+    },
+    {
+      "date": "2024-06-17",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0582054163976
+    },
+    {
+      "date": "2024-06-21",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0230265878522
+    },
+    {
+      "date": "2024-06-23",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0207545645994
+    },
+    {
+      "date": "2024-06-26",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.1666246387244
+    },
+    {
+      "date": "2024-06-29",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.9251864842518
+    },
+    {
+      "date": "2024-07-06",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.2309074611026
+    },
+    {
+      "date": "2024-07-08",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.295002455859
+    },
+    {
+      "date": "2024-07-16",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.670027068951
+    },
+    {
+      "date": "2024-07-22",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.7715082803652
+    },
+    {
+      "date": "2024-07-25",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.4454455109053
+    },
+    {
+      "date": "2024-07-30",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1262.2346805459701
+    },
+    {
+      "date": "2024-07-31",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1261.715332584944
+    },
+    {
+      "date": "2024-08-01",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1261.6403521353036
+    },
+    {
+      "date": "2024-08-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.0791611288469
+    },
+    {
+      "date": "2024-08-06",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.5460382953906
+    },
+    {
+      "date": "2024-08-13",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.3053230596365
+    },
+    {
+      "date": "2024-08-22",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.3706276095168
+    },
+    {
+      "date": "2024-08-23",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.6839767341417
+    },
+    {
+      "date": "2024-08-27",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.2988059296758
+    },
+    {
+      "date": "2024-08-28",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.244657076764
+    },
+    {
+      "date": "2024-09-04",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.4847368118762
+    },
+    {
+      "date": "2024-09-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.7021065619306
+    },
+    {
+      "date": "2024-09-17",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.0208459829294
+    },
+    {
+      "date": "2024-09-27",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.4802171526385
+    },
+    {
+      "date": "2024-10-07",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.3878245979195
+    },
+    {
+      "date": "2024-10-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.6830097020224
+    },
+    {
+      "date": "2024-10-23",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.6359392467525
+    },
+    {
+      "date": "2024-10-28",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.7365398121265
+    },
+    {
+      "date": "2024-11-04",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.3919681950292
+    },
+    {
+      "date": "2024-11-12",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.410165967421
+    },
+    {
+      "date": "2024-11-13",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.4221002779527
+    },
+    {
+      "date": "2024-11-20",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.206296760136
+    },
+    {
+      "date": "2024-11-21",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.0715535861686
+    },
+    {
+      "date": "2024-11-22",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.169760857651
+    },
+    {
+      "date": "2024-12-01",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.5021102145192
+    },
+    {
+      "date": "2024-12-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.2472597993158
+    },
+    {
+      "date": "2024-12-10",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.0427939131912
+    },
+    {
+      "date": "2024-12-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.1618950543916
+    },
+    {
+      "date": "2024-12-18",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.1774664057107
+    },
+    {
+      "date": "2024-12-22",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.2033242729867
+    },
+    {
+      "date": "2024-12-30",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.3498661873928
+    },
+    {
+      "date": "2025-01-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.5244473491157
+    },
+    {
+      "date": "2025-01-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.5989521376036
+    },
+    {
+      "date": "2025-01-19",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.9296685770244
+    },
+    {
+      "date": "2025-01-21",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.9596881904813
+    },
+    {
+      "date": "2025-01-24",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.2137930776057
+    },
+    {
+      "date": "2025-01-28",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.1980143431497
+    },
+    {
+      "date": "2025-02-03",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.0145441328389
+    },
+    {
+      "date": "2025-02-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.0008351883394
+    },
+    {
+      "date": "2025-02-06",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.746535710002
+    },
+    {
+      "date": "2025-02-09",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.1937636320094
+    },
+    {
+      "date": "2025-02-11",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.1246582849308
+    },
+    {
+      "date": "2025-02-14",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.518932542504
+    },
+    {
+      "date": "2025-02-17",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.603782276452
+    },
+    {
+      "date": "2025-02-21",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.8649481234245
+    },
+    {
+      "date": "2025-02-27",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.5359524788892
+    },
+    {
+      "date": "2025-03-03",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.5673544783367
+    },
+    {
+      "date": "2025-03-11",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1268.100325737185
+    },
+    {
+      "date": "2025-03-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.9860629393654
+    },
+    {
+      "date": "2025-03-17",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.8107238083378
+    },
+    {
+      "date": "2025-03-20",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.8267127238782
+    },
+    {
+      "date": "2025-03-25",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.9616755294376
+    },
+    {
+      "date": "2025-03-26",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.8279320320848
+    },
+    {
+      "date": "2025-03-30",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.6722588037364
+    },
+    {
+      "date": "2025-04-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.707255272059
+    },
+    {
+      "date": "2025-04-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1272.6671685483805
+    },
+    {
+      "date": "2025-04-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1271.410838172489
+    },
+    {
+      "date": "2025-04-23",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1270.774244358075
+    },
+    {
+      "date": "2025-05-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.8089634360017
+    },
+    {
+      "date": "2025-05-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.1297505676553
+    },
+    {
+      "date": "2025-05-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.7778995956176
+    },
+    {
+      "date": "2025-05-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1266.449817839483
+    },
+    {
+      "date": "2025-05-22",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1266.3890281509393
+    },
+    {
+      "date": "2025-06-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1279.9783240489426
+    },
+    {
+      "date": "2025-06-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1279.8396470230555
+    },
+    {
+      "date": "2025-06-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1281.6872076395389
+    },
+    {
+      "date": "2025-06-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.7610438306544
+    },
+    {
+      "date": "2025-06-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.9516888101764
+    },
+    {
+      "date": "2025-06-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.1978683421073
+    },
+    {
+      "date": "2025-06-24",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.9473369301807
+    },
+    {
+      "date": "2025-07-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.8110293119787
+    },
+    {
+      "date": "2025-07-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.562367468064
+    },
+    {
+      "date": "2025-07-15",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.7626789275469
+    },
+    {
+      "date": "2025-07-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.8698160997305
+    },
+    {
+      "date": "2025-07-25",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.0552032701212
+    },
+    {
+      "date": "2025-07-28",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.6376564773095
+    },
+    {
+      "date": "2025-08-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.9695110818082
+    },
+    {
+      "date": "2025-08-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.034686261166
+    },
+    {
+      "date": "2025-08-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.650981034667
+    },
+    {
+      "date": "2025-08-14",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1290.953671750312
+    },
+    {
+      "date": "2025-08-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.8101340418675
+    },
+    {
+      "date": "2025-08-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1290.39789213002
+    },
+    {
+      "date": "2025-08-27",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5960077031646
+    },
+    {
+      "date": "2025-08-28",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.7343645899375
+    },
+    {
+      "date": "2025-09-08",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1289.3083951426902
+    },
+    {
+      "date": "2025-09-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.731114032165
+    },
+    {
+      "date": "2025-09-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.644552815727
+    },
+    {
+      "date": "2025-09-30",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5350946889175
+    },
+    {
+      "date": "2025-10-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.746239001394
+    },
+    {
+      "date": "2025-10-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.709371331796
+    },
+    {
+      "date": "2025-10-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.7861329344137
+    },
+    {
+      "date": "2025-10-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.553391738897
+    },
+    {
+      "date": "2025-10-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.52857694188
+    },
+    {
+      "date": "2025-11-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7771990891183
+    },
+    {
+      "date": "2025-11-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.813316875131
+    },
+    {
+      "date": "2025-11-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7961707541326
+    },
+    {
+      "date": "2025-11-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9193107375386
+    },
+    {
+      "date": "2025-11-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.938690513476
+    },
+    {
+      "date": "2025-11-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9009455374926
+    },
+    {
+      "date": "2025-11-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9028223718783
+    },
+    {
+      "date": "2025-11-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7796555640134
+    },
+    {
+      "date": "2025-12-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.741420952093
+    },
+    {
+      "date": "2025-12-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.6426224868028
+    },
+    {
+      "date": "2025-12-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.6699938129873
+    },
+    {
+      "date": "2025-12-08",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7393186220424
+    },
+    {
+      "date": "2025-12-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7399330860635
+    },
+    {
+      "date": "2025-12-15",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.219443641413
+    },
+    {
+      "date": "2025-12-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.272619357162
+    },
+    {
+      "date": "2025-12-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.252296974624
+    },
+    {
+      "date": "2025-12-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2003627538504
+    },
+    {
+      "date": "2025-12-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.202455323477
+    },
+    {
+      "date": "2025-12-23",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.360924527601
+    },
+    {
+      "date": "2025-12-30",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3415448741766
+    },
+    {
+      "date": "2026-01-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.4371535699163
+    },
+    {
+      "date": "2026-01-27",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2721097208455
+    },
+    {
+      "date": "2026-01-29",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.249614692791
+    },
+    {
+      "date": "2026-02-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.320341488212
+    },
+    {
+      "date": "2026-02-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.294579466684
+    },
+    {
+      "date": "2026-02-10",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.320863282168
+    },
+    {
+      "date": "2026-02-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3544426349165
+    },
+    {
+      "date": "2026-02-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.345502872909
+    },
+    {
+      "date": "2026-02-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3087467190333
+    },
+    {
+      "date": "2026-02-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2846293905764
+    },
+    {
+      "date": "2026-02-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.286392510938
+    },
+    {
+      "date": "2026-02-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3337550316223
+    },
+    {
+      "date": "2026-02-24",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.316793307261
+    },
+    {
+      "date": "2026-02-25",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3337504624285
+    },
+    {
+      "date": "2026-02-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3477249477442
+    },
+    {
+      "date": "2026-03-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2666333033126
+    },
+    {
+      "date": "2026-03-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.26777763156
+    },
+    {
+      "date": "2026-03-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2651047408426
+    },
+    {
+      "date": "2026-03-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.285152566543
+    },
+    {
+      "date": "2026-03-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.291544802407
+    },
+    {
+      "date": "2026-03-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.8465813649082
+    },
+    {
+      "date": "2026-03-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5539157159858
+    },
+    {
+      "date": "2026-03-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5557652253674
+    },
+    {
+      "date": "2026-03-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5598441914508
+    },
+    {
+      "date": "2026-03-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.4638721982567
+    },
+    {
+      "date": "2026-03-31",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.541378623862
+    },
+    {
+      "date": "2026-04-02",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5064191370461
+    },
+    {
+      "date": "2026-04-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.4188910587231
+    },
+    {
+      "date": "2026-04-09",
+      "model_name": "muse-spark",
+      "rating": 1472.8134412606678
+    },
+    {
+      "date": "2026-04-10",
+      "model_name": "muse-spark",
+      "rating": 1478.5920873796936
+    },
+    {
+      "date": "2026-04-14",
+      "model_name": "muse-spark",
+      "rating": 1481.167254862183
+    },
+    {
+      "date": "2026-04-17",
+      "model_name": "muse-spark",
+      "rating": 1481.41705524154
+    },
+    {
+      "date": "2026-04-20",
+      "model_name": "muse-spark",
+      "rating": 1478.4444909431013
+    },
+    {
+      "date": "2026-04-22",
+      "model_name": "muse-spark",
+      "rating": 1475.5382197455415
+    },
+    {
+      "date": "2026-04-23",
+      "model_name": "muse-spark",
+      "rating": 1477.3279175652244
+    },
+    {
+      "date": "2026-04-27",
+      "model_name": "muse-spark",
+      "rating": 1474.7815439818755
+    },
+    {
+      "date": "2026-04-29",
+      "model_name": "muse-spark",
+      "rating": 1475.1339598703994
+    },
+    {
+      "date": "2026-04-30",
+      "model_name": "muse-spark",
+      "rating": 1475.9362230005881
+    },
+    {
+      "date": "2026-05-01",
+      "model_name": "muse-spark",
+      "rating": 1476.6959004256084
+    },
+    {
+      "date": "2026-05-06",
+      "model_name": "muse-spark",
+      "rating": 1475.6728554452022
+    },
+    {
+      "date": "2026-05-07",
+      "model_name": "muse-spark",
+      "rating": 1476.002570638424
+    },
+    {
+      "date": "2026-05-12",
+      "model_name": "muse-spark",
+      "rating": 1476.369084496796
+    },
+    {
+      "date": "2026-05-14",
+      "model_name": "muse-spark",
+      "rating": 1475.6817722643996
+    },
+    {
+      "date": "2026-05-18",
+      "model_name": "muse-spark",
+      "rating": 1475.0419321856193
+    },
+    {
+      "date": "2026-05-19",
+      "model_name": "muse-spark",
+      "rating": 1475.0193908940637
+    },
+    {
+      "date": "2026-05-27",
+      "model_name": "muse-spark",
+      "rating": 1474.0831938110816
+    },
+    {
+      "date": "2026-06-03",
+      "model_name": "muse-spark",
+      "rating": 1473.8970846465566
+    },
+    {
+      "date": "2026-06-04",
+      "model_name": "muse-spark",
+      "rating": 1473.886152721535
+    },
+    {
+      "date": "2026-06-05",
+      "model_name": "muse-spark",
+      "rating": 1473.4965517024946
+    },
+    {
+      "date": "2026-06-10",
+      "model_name": "muse-spark",
+      "rating": 1472.1003239950103
+    },
+    {
+      "date": "2026-06-16",
+      "model_name": "muse-spark",
+      "rating": 1472.0189612602355
+    },
+    {
+      "date": "2026-06-25",
+      "model_name": "muse-spark",
+      "rating": 1472.396606630936
+    },
+    {
+      "date": "2026-07-02",
+      "model_name": "muse-spark",
+      "rating": 1472.522206088543
+    },
+    {
+      "date": "2026-07-10",
+      "model_name": "muse-spark-1.1",
+      "rating": 1477.8613493807384
+    },
+    {
+      "date": "2026-07-12",
+      "model_name": "muse-spark-1.1",
+      "rating": 1479.4782779499142
+    },
+    {
+      "date": "2026-07-14",
+      "model_name": "muse-spark-1.1",
+      "rating": 1478.7760062150435
+    },
+    {
+      "date": "2026-07-16",
+      "model_name": "muse-spark-1.1",
+      "rating": 1481.0300494891976
+    },
+    {
+      "date": "2026-07-20",
+      "model_name": "muse-spark-1.1",
+      "rating": 1482.9426030651302
+    },
+    {
+      "date": "2026-07-21",
+      "model_name": "muse-spark-1.1",
+      "rating": 1482.746403060997
+    },
+    {
+      "date": "2026-07-26",
+      "model_name": "muse-spark-1.1",
+      "rating": 1480.3871989971599
+    },
+    {
+      "date": "2026-07-27",
+      "model_name": "muse-spark-1.1",
+      "rating": 1479.076682127853
+    },
+    {
+      "date": "2026-08-02",
+      "model_name": "muse-spark-1.1",
+      "rating": 1477.5435334111787
+    },
+    {
+      "date": "2026-08-06",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.792137725642
+    },
+    {
+      "date": "2026-08-10",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.1903203479544
+    },
+    {
+      "date": "2026-08-11",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.0410962246387
+    },
+    {
+      "date": "2026-08-12",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.2728190318169
+    },
+    {
+      "date": "2026-08-19",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.5624905572286
+    },
+    {
+      "date": "2026-08-21",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.3676516651792
+    },
+    {
+      "date": "2026-08-27",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.1139786692765
+    },
+    {
+      "date": "2026-09-01",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.4701058817836
+    },
+    {
+      "date": "2026-09-02",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.8235924115597
+    },
+    {
+      "date": "2026-09-11",
+      "model_name": "muse-spark-1.2",
+      "rating": 1489.3057883267306
+    },
+    {
+      "date": "2026-09-13",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.7405893263447
+    },
+    {
+      "date": "2026-09-25",
+      "model_name": "muse-spark-1.3",
+      "rating": 1490.0082182120964
+    },
+    {
+      "date": "2026-09-30",
+      "model_name": "muse-spark-1.3",
+      "rating": 1490.2269304427268
+    },
+    {
+      "date": "2026-10-02",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.8769068864158
+    },
+    {
+      "date": "2026-10-08",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.5691717948016
+    },
+    {
+      "date": "2026-10-13",
+      "model_name": "muse-wonder",
+      "rating": 1503.8711863062053
+    },
+    {
+      "date": "2026-10-15",
+      "model_name": "Muse Wonder",
+      "rating": 1500.9554786587114
+    },
+    {
+      "date": "2026-10-20",
+      "model_name": "Muse Wonder",
+      "rating": 1501.6949006218686
+    },
+    {
+      "date": "2026-10-22",
+      "model_name": "Muse Wonder",
+      "rating": 1500.524015074398
+    },
+    {
+      "date": "2026-10-28",
+      "model_name": "Muse Wonder",
+      "rating": 1499.1665529054426
+    },
+    {
+      "date": "2026-11-06",
+      "model_name": "Muse Wonder",
+      "rating": 1505.1195618761026
+    },
+    {
+      "date": "2026-11-08",
+      "model_name": "Muse Wonder",
+      "rating": 1504.2564148335252
+    },
+    {
+      "date": "2026-11-09",
+      "model_name": "Muse Wonder",
+      "rating": 1503.0484713809174
+    },
+    {
+      "date": "2026-11-11",
+      "model_name": "Muse Wonder",
+      "rating": 1502.9696785411802
+    },
+    {
+      "date": "2026-11-18",
+      "model_name": "Muse Wonder",
+      "rating": 1502.5652797794717
+    },
+    {
+      "date": "2026-11-19",
+      "model_name": "Muse Wonder",
+      "rating": 1503.3155733721408
+    },
+    {
+      "date": "2026-11-22",
+      "model_name": "Muse Wonder",
+      "rating": 1503.6619735295121
+    }
+  ],
+  "DeepSeek": [
+    {
+      "date": "2024-02-02",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1081.7333719339758
+    },
+    {
+      "date": "2024-02-15",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.971769484046
+    },
+    {
+      "date": "2024-03-05",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.7936453002458
+    },
+    {
+      "date": "2024-03-07",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.4731751170925
+    },
+    {
+      "date": "2024-03-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1072.945825941898
+    },
+    {
+      "date": "2024-03-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1073.6080001560133
+    },
+    {
+      "date": "2024-03-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.857716457415
+    },
+    {
+      "date": "2024-04-03",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.2093846022158
+    },
+    {
+      "date": "2024-04-09",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1078.7571002836094
+    },
+    {
+      "date": "2024-04-10",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.0537921881255
+    },
+    {
+      "date": "2024-04-11",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.3785317264967
+    },
+    {
+      "date": "2024-04-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4518759223365
+    },
+    {
+      "date": "2024-04-18",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4256665494104
+    },
+    {
+      "date": "2024-04-19",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4033354437356
+    },
+    {
+      "date": "2024-04-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.2911944904645
+    },
+    {
+      "date": "2024-04-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4218215299247
+    },
+    {
+      "date": "2024-05-01",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.7362777221456
+    },
+    {
+      "date": "2024-05-08",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.6555686499069
+    },
+    {
+      "date": "2024-05-15",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.911635716414
+    },
+    {
+      "date": "2024-05-16",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.8833058484033
+    },
+    {
+      "date": "2024-05-19",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.9523484282254
+    },
+    {
+      "date": "2024-05-20",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.0700582831812
+    },
+    {
+      "date": "2024-05-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.4653284722267
+    },
+    {
+      "date": "2024-06-02",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.399861937713
+    },
+    {
+      "date": "2024-06-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.464903597377
+    },
+    {
+      "date": "2024-06-11",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.3841400067317
+    },
+    {
+      "date": "2024-06-17",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.4322542919872
+    },
+    {
+      "date": "2024-06-21",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.439828862724
+    },
+    {
+      "date": "2024-06-23",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.3554966713987
+    },
+    {
+      "date": "2024-06-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9009964944341
+    },
+    {
+      "date": "2024-06-29",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7786632801913
+    },
+    {
+      "date": "2024-07-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1077.3019093146881
+    },
+    {
+      "date": "2024-07-08",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1077.363389989379
+    },
+    {
+      "date": "2024-07-16",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.4881291137137
+    },
+    {
+      "date": "2024-07-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6946383330883
+    },
+    {
+      "date": "2024-07-25",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.5945259388054
+    },
+    {
+      "date": "2024-07-30",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7126032544438
+    },
+    {
+      "date": "2024-07-31",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.66228778292
+    },
+    {
+      "date": "2024-08-01",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.5779095021435
+    },
+    {
+      "date": "2024-08-05",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6964635864765
+    },
+    {
+      "date": "2024-08-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6377111762552
+    },
+    {
+      "date": "2024-08-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.8043052164885
+    },
+    {
+      "date": "2024-08-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.865539798971
+    },
+    {
+      "date": "2024-08-23",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.8778995460762
+    },
+    {
+      "date": "2024-08-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9050893918147
+    },
+    {
+      "date": "2024-08-28",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9095023495074
+    },
+    {
+      "date": "2024-09-04",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7920515864555
+    },
+    {
+      "date": "2024-09-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1251.1699956569
+    },
+    {
+      "date": "2024-09-17",
+      "model_name": "deepseek-v2.5",
+      "rating": 1247.8048064362995
+    },
+    {
+      "date": "2024-09-27",
+      "model_name": "deepseek-v2.5",
+      "rating": 1251.8165738973762
+    },
+    {
+      "date": "2024-10-07",
+      "model_name": "deepseek-v2.5",
+      "rating": 1252.4203331145022
+    },
+    {
+      "date": "2024-10-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.4616844360507
+    },
+    {
+      "date": "2024-10-23",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.5219487010472
+    },
+    {
+      "date": "2024-10-28",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.7390923345943
+    },
+    {
+      "date": "2024-11-04",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.477793246961
+    },
+    {
+      "date": "2024-11-12",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7208611201686
+    },
+    {
+      "date": "2024-11-13",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.859741145333
+    },
+    {
+      "date": "2024-11-20",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.4820040121144
+    },
+    {
+      "date": "2024-11-21",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.5383417311511
+    },
+    {
+      "date": "2024-11-22",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.5043055943197
+    },
+    {
+      "date": "2024-12-01",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7442072674917
+    },
+    {
+      "date": "2024-12-05",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.8031311669356
+    },
+    {
+      "date": "2024-12-10",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.772811147203
+    },
+    {
+      "date": "2024-12-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7802181536345
+    },
+    {
+      "date": "2024-12-18",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7281960358669
+    },
+    {
+      "date": "2024-12-22",
+      "model_name": "deepseek-v2.5-1210",
+      "rating": 1277.9895109990034
+    },
+    {
+      "date": "2024-12-30",
+      "model_name": "deepseek-v3",
+      "rating": 1315.0723047750498
+    },
+    {
+      "date": "2025-01-05",
+      "model_name": "deepseek-v3",
+      "rating": 1318.7278377280381
+    },
+    {
+      "date": "2025-01-15",
+      "model_name": "deepseek-v3",
+      "rating": 1319.436443618939
+    },
+    {
+      "date": "2025-01-19",
+      "model_name": "deepseek-v3",
+      "rating": 1319.6160767180468
+    },
+    {
+      "date": "2025-01-21",
+      "model_name": "deepseek-v3",
+      "rating": 1319.6740048742377
+    },
+    {
+      "date": "2025-01-24",
+      "model_name": "deepseek-r1",
+      "rating": 1356.9995558195956
+    },
+    {
+      "date": "2025-01-28",
+      "model_name": "deepseek-r1",
+      "rating": 1357.653476112198
+    },
+    {
+      "date": "2025-02-03",
+      "model_name": "deepseek-r1",
+      "rating": 1360.7664210738599
+    },
+    {
+      "date": "2025-02-05",
+      "model_name": "deepseek-r1",
+      "rating": 1361.3548521433563
+    },
+    {
+      "date": "2025-02-06",
+      "model_name": "deepseek-r1",
+      "rating": 1361.623644176449
+    },
+    {
+      "date": "2025-02-09",
+      "model_name": "deepseek-r1",
+      "rating": 1361.0206060335531
+    },
+    {
+      "date": "2025-02-11",
+      "model_name": "deepseek-r1",
+      "rating": 1361.3474741831574
+    },
+    {
+      "date": "2025-02-14",
+      "model_name": "deepseek-r1",
+      "rating": 1361.4525375245998
+    },
+    {
+      "date": "2025-02-17",
+      "model_name": "deepseek-r1",
+      "rating": 1361.4706455955147
+    },
+    {
+      "date": "2025-02-21",
+      "model_name": "deepseek-r1",
+      "rating": 1361.8593855228855
+    },
+    {
+      "date": "2025-02-27",
+      "model_name": "deepseek-r1",
+      "rating": 1362.6585823066584
+    },
+    {
+      "date": "2025-03-03",
+      "model_name": "deepseek-r1",
+      "rating": 1362.9151529699084
+    },
+    {
+      "date": "2025-03-11",
+      "model_name": "deepseek-r1",
+      "rating": 1361.0392475602305
+    },
+    {
+      "date": "2025-03-15",
+      "model_name": "deepseek-r1",
+      "rating": 1359.7369863723152
+    },
+    {
+      "date": "2025-03-17",
+      "model_name": "deepseek-r1",
+      "rating": 1359.6880164498286
+    },
+    {
+      "date": "2025-03-20",
+      "model_name": "deepseek-r1",
+      "rating": 1359.7204426544827
+    },
+    {
+      "date": "2025-03-25",
+      "model_name": "deepseek-r1",
+      "rating": 1359.5506201323337
+    },
+    {
+      "date": "2025-03-26",
+      "model_name": "deepseek-r1",
+      "rating": 1359.5173378545483
+    },
+    {
+      "date": "2025-03-30",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1369.8646424774106
+    },
+    {
+      "date": "2025-04-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1369.426506261897
+    },
+    {
+      "date": "2025-04-09",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1370.1261169099669
+    },
+    {
+      "date": "2025-04-16",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1371.8528345602435
+    },
+    {
+      "date": "2025-04-23",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.669867874757
+    },
+    {
+      "date": "2025-05-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1371.879753208273
+    },
+    {
+      "date": "2025-05-06",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.1614175279547
+    },
+    {
+      "date": "2025-05-11",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.5954110042665
+    },
+    {
+      "date": "2025-05-19",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1368.5159654935185
+    },
+    {
+      "date": "2025-05-22",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1367.7974715822286
+    },
+    {
+      "date": "2025-06-01",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1374.3895503699039
+    },
+    {
+      "date": "2025-06-03",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1374.4924676387377
+    },
+    {
+      "date": "2025-06-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1376.9630912440512
+    },
+    {
+      "date": "2025-06-11",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1382.2705532500108
+    },
+    {
+      "date": "2025-06-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1420.0357454337359
+    },
+    {
+      "date": "2025-06-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1420.8873181957533
+    },
+    {
+      "date": "2025-06-24",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.5072475317088
+    },
+    {
+      "date": "2025-07-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.4270604038245
+    },
+    {
+      "date": "2025-07-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.8097579247376
+    },
+    {
+      "date": "2025-07-15",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.9714498058336
+    },
+    {
+      "date": "2025-07-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.9478703772425
+    },
+    {
+      "date": "2025-07-25",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.6030991001567
+    },
+    {
+      "date": "2025-07-28",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.2025572354514
+    },
+    {
+      "date": "2025-08-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.3372063821914
+    },
+    {
+      "date": "2025-08-04",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.1406837153995
+    },
+    {
+      "date": "2025-08-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.9066889466626
+    },
+    {
+      "date": "2025-08-14",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.0135664771171
+    },
+    {
+      "date": "2025-08-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.584955383972
+    },
+    {
+      "date": "2025-08-21",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.2567519935833
+    },
+    {
+      "date": "2025-08-27",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.689980123352
+    },
+    {
+      "date": "2025-08-28",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.4999204731864
+    },
+    {
+      "date": "2025-09-08",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.5655414878283
+    },
+    {
+      "date": "2025-09-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.7370685451742
+    },
+    {
+      "date": "2025-09-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.601295559234
+    },
+    {
+      "date": "2025-09-30",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1530618682264
+    },
+    {
+      "date": "2025-10-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.125357705476
+    },
+    {
+      "date": "2025-10-03",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1692618738923
+    },
+    {
+      "date": "2025-10-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1264068585865
+    },
+    {
+      "date": "2025-10-16",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.659290243102
+    },
+    {
+      "date": "2025-10-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.6342946656416
+    },
+    {
+      "date": "2025-11-05",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.522614556513
+    },
+    {
+      "date": "2025-11-06",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1431.8758943895757
+    },
+    {
+      "date": "2025-11-09",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1428.826405554687
+    },
+    {
+      "date": "2025-11-16",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1429.1864924319843
+    },
+    {
+      "date": "2025-11-17",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1430.1924538323942
+    },
+    {
+      "date": "2025-11-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.497905712432
+    },
+    {
+      "date": "2025-11-20",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.5967997329026
+    },
+    {
+      "date": "2025-11-26",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.582974059066
+    },
+    {
+      "date": "2025-12-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.588021518072
+    },
+    {
+      "date": "2025-12-04",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.6213120129514
+    },
+    {
+      "date": "2025-12-05",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.6228386214937
+    },
+    {
+      "date": "2025-12-08",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.6349375454954
+    },
+    {
+      "date": "2025-12-11",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.687769938833
+    },
+    {
+      "date": "2025-12-15",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.4437926328153
+    },
+    {
+      "date": "2025-12-16",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.5038832905968
+    },
+    {
+      "date": "2025-12-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.487579336263
+    },
+    {
+      "date": "2025-12-19",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.4847775627868
+    },
+    {
+      "date": "2025-12-21",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.462849285093
+    },
+    {
+      "date": "2025-12-23",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.585277339018
+    },
+    {
+      "date": "2025-12-30",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.608118611618
+    },
+    {
+      "date": "2026-01-09",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.6262250148388
+    },
+    {
+      "date": "2026-01-27",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.618736397248
+    },
+    {
+      "date": "2026-01-29",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.6226318784768
+    },
+    {
+      "date": "2026-02-06",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.5911594369138
+    },
+    {
+      "date": "2026-02-09",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.5843263967315
+    },
+    {
+      "date": "2026-02-10",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.5292574484884
+    },
+    {
+      "date": "2026-02-11",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.644958552938
+    },
+    {
+      "date": "2026-02-16",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.710818322631
+    },
+    {
+      "date": "2026-02-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.6777213764217
+    },
+    {
+      "date": "2026-02-19",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.746911160588
+    },
+    {
+      "date": "2026-02-20",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.748409170651
+    },
+    {
+      "date": "2026-02-21",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.746519781438
+    },
+    {
+      "date": "2026-02-24",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1120547309438
+    },
+    {
+      "date": "2026-02-25",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1312191928
+    },
+    {
+      "date": "2026-02-26",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.0917805841425
+    },
+    {
+      "date": "2026-03-03",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1560382022672
+    },
+    {
+      "date": "2026-03-04",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.1816340695789
+    },
+    {
+      "date": "2026-03-05",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.182686155373
+    },
+    {
+      "date": "2026-03-06",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.2032042942496
+    },
+    {
+      "date": "2026-03-11",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.172324215674
+    },
+    {
+      "date": "2026-03-16",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.0995794949342
+    },
+    {
+      "date": "2026-03-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.6617881153447
+    },
+    {
+      "date": "2026-03-19",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.6628067211027
+    },
+    {
+      "date": "2026-03-20",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.8107562216617
+    },
+    {
+      "date": "2026-03-26",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.3436056484957
+    },
+    {
+      "date": "2026-03-31",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.3148151459006
+    },
+    {
+      "date": "2026-04-02",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.32702849674
+    },
+    {
+      "date": "2026-04-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.3339465726162
+    },
+    {
+      "date": "2026-04-09",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.2330301645734
+    },
+    {
+      "date": "2026-04-10",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.2448947794717
+    },
+    {
+      "date": "2026-04-14",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.2966858514237
+    },
+    {
+      "date": "2026-04-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.6550320036072
+    },
+    {
+      "date": "2026-04-20",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.6501332334276
+    },
+    {
+      "date": "2026-04-22",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.6271817310244
+    },
+    {
+      "date": "2026-04-23",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1447.183832211532
+    },
+    {
+      "date": "2026-04-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1447.0085566916678
+    },
+    {
+      "date": "2026-04-29",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9240398092804
+    },
+    {
+      "date": "2026-04-30",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.8221130877623
+    },
+    {
+      "date": "2026-05-01",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.669693163658
+    },
+    {
+      "date": "2026-05-06",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9905875587103
+    },
+    {
+      "date": "2026-05-07",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9845394117513
+    },
+    {
+      "date": "2026-05-12",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.5959563866475
+    },
+    {
+      "date": "2026-05-14",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.3285209346975
+    },
+    {
+      "date": "2026-05-18",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.273587062047
+    },
+    {
+      "date": "2026-05-19",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.181793549347
+    },
+    {
+      "date": "2026-05-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.4377494669338
+    },
+    {
+      "date": "2026-06-03",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.5782764258513
+    },
+    {
+      "date": "2026-06-04",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.737223683686
+    },
+    {
+      "date": "2026-06-05",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.3497574719656
+    },
+    {
+      "date": "2026-06-10",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.0754593068586
+    },
+    {
+      "date": "2026-06-16",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.28218129088
+    },
+    {
+      "date": "2026-06-25",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.2017886015897
+    },
+    {
+      "date": "2026-07-02",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.9345399461436
+    },
+    {
+      "date": "2026-07-10",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.2518226691113
+    },
+    {
+      "date": "2026-07-12",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.9402645398754
+    },
+    {
+      "date": "2026-07-14",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.5832228548018
+    },
+    {
+      "date": "2026-07-16",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.4447125896445
+    },
+    {
+      "date": "2026-07-20",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.0184444763943
+    },
+    {
+      "date": "2026-07-21",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.4941810965029
+    },
+    {
+      "date": "2026-07-26",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.070144159713
+    },
+    {
+      "date": "2026-07-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.0776443762425
+    },
+    {
+      "date": "2026-08-02",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.9069792170098
+    },
+    {
+      "date": "2026-08-06",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.9892093799008
+    },
+    {
+      "date": "2026-08-10",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.111290758734
+    },
+    {
+      "date": "2026-08-11",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.0528847473204
+    },
+    {
+      "date": "2026-08-12",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.1932624814526
+    },
+    {
+      "date": "2026-08-19",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.940603373714
+    },
+    {
+      "date": "2026-08-21",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.8668626687377
+    },
+    {
+      "date": "2026-08-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.0473462245209
+    },
+    {
+      "date": "2026-09-01",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.997465989673
+    },
+    {
+      "date": "2026-09-02",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.0713096812992
+    },
+    {
+      "date": "2026-09-11",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.7658352057572
+    },
+    {
+      "date": "2026-09-13",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.6296556657103
+    },
+    {
+      "date": "2026-09-25",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.8111450407316
+    },
+    {
+      "date": "2026-09-30",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.9757219330718
+    },
+    {
+      "date": "2026-10-02",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.9975108009407
+    },
+    {
+      "date": "2026-10-08",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.108274661325
+    },
+    {
+      "date": "2026-10-13",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.225210370205
+    },
+    {
+      "date": "2026-10-15",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1451.1584212632322
+    },
+    {
+      "date": "2026-10-20",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.3452341889415
+    },
+    {
+      "date": "2026-10-22",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.261480951831
+    },
+    {
+      "date": "2026-10-28",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.127948896642
+    },
+    {
+      "date": "2026-11-06",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.2508812011422
+    },
+    {
+      "date": "2026-11-08",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.374424305418
+    },
+    {
+      "date": "2026-11-09",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.4484068250058
+    },
+    {
+      "date": "2026-11-11",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.2618828032569
+    },
+    {
+      "date": "2026-11-18",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.2516195277612
+    },
+    {
+      "date": "2026-11-19",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.3376975029041
+    },
+    {
+      "date": "2026-11-22",
+      "model_name": "DeepSeek-V4-Pro",
+      "rating": 1451.3484307730323
+    }
   ]
 };
 const CHART_DATA_LATEST = {
@@ -8940,28 +11429,28 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2024-08-22",
-      "model_name": "gpt-4o-2024-08-06",
-      "rating": 1262.0344021101141
+      "model_name": "chatgpt-4o",
+      "rating": 1316.7861206214911
     },
     {
       "date": "2024-08-23",
-      "model_name": "gpt-4o-2024-08-06",
-      "rating": 1262.3274719396022
+      "model_name": "chatgpt-4o",
+      "rating": 1316.8023351337524
     },
     {
       "date": "2024-08-27",
-      "model_name": "gpt-4o-2024-08-06",
-      "rating": 1262.4569586215557
+      "model_name": "chatgpt-4o",
+      "rating": 1316.1231754354546
     },
     {
       "date": "2024-08-28",
-      "model_name": "gpt-4o-2024-08-06",
-      "rating": 1262.2672273976052
+      "model_name": "chatgpt-4o",
+      "rating": 1316.1559008799543
     },
     {
       "date": "2024-09-04",
-      "model_name": "gpt-4o-2024-08-06",
-      "rating": 1263.2828242269297
+      "model_name": "chatgpt-4o",
+      "rating": 1315.6201862465268
     },
     {
       "date": "2024-09-15",
@@ -9170,28 +11659,28 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2025-03-26",
-      "model_name": "gpt-4.5-preview-2025-02-27",
-      "rating": 1397.6133948303618
+      "model_name": "chatgpt-4o-latest-20250326",
+      "rating": 1407.8553257475915
     },
     {
       "date": "2025-03-30",
-      "model_name": "gpt-4.5-preview-2025-02-27",
-      "rating": 1397.821811758914
+      "model_name": "chatgpt-4o-latest-20250326",
+      "rating": 1405.897310370929
     },
     {
       "date": "2025-04-05",
-      "model_name": "gpt-4.5-preview-2025-02-27",
-      "rating": 1397.968469822926
+      "model_name": "chatgpt-4o-latest-20250326",
+      "rating": 1409.7691769032017
     },
     {
       "date": "2025-04-09",
-      "model_name": "gpt-4.5-preview-2025-02-27",
-      "rating": 1397.2297519637584
+      "model_name": "chatgpt-4o-latest-20250326",
+      "rating": 1406.0450307501299
     },
     {
       "date": "2025-04-16",
-      "model_name": "gpt-4.5-preview-2025-02-27",
-      "rating": 1397.8312990306772
+      "model_name": "chatgpt-4o-latest-20250326",
+      "rating": 1406.5266843115135
     },
     {
       "date": "2025-04-23",
@@ -9920,6 +12409,51 @@ const CHART_DATA_LATEST = {
     }
   ],
   "Google": [
+    {
+      "date": "2023-05-22",
+      "model_name": "palm-2",
+      "rating": 1059
+    },
+    {
+      "date": "2023-06-19",
+      "model_name": "palm-2",
+      "rating": 1038
+    },
+    {
+      "date": "2023-07-17",
+      "model_name": "palm-2",
+      "rating": 1019
+    },
+    {
+      "date": "2023-08-02",
+      "model_name": "palm-2",
+      "rating": 1015
+    },
+    {
+      "date": "2023-09-05",
+      "model_name": "palm-2",
+      "rating": 1008
+    },
+    {
+      "date": "2023-10-02",
+      "model_name": "palm-2",
+      "rating": 1002
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "palm-2",
+      "rating": 996
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "palm-2",
+      "rating": 991
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "palm-2",
+      "rating": 973.2936725320465
+    },
     {
       "date": "2023-12-15",
       "model_name": "gemini-pro",
@@ -12114,203 +14648,203 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-06-10",
-      "model_name": "claude-opus-4-8",
-      "rating": 1464.1601543787865
+      "model_name": "claude-fable-5",
+      "rating": 1496.711625485764
     },
     {
       "date": "2026-06-16",
-      "model_name": "claude-opus-4-8",
-      "rating": 1461.9471258979124
+      "model_name": "claude-fable-5",
+      "rating": 1493.657010405268
     },
     {
       "date": "2026-06-25",
-      "model_name": "claude-opus-4-8",
-      "rating": 1462.6188129144487
+      "model_name": "claude-fable-5",
+      "rating": 1494.4534584733174
     },
     {
       "date": "2026-07-02",
-      "model_name": "claude-opus-4-8",
-      "rating": 1462.6535093901743
+      "model_name": "claude-fable-5",
+      "rating": 1494.9542543203788
     },
     {
       "date": "2026-07-10",
-      "model_name": "claude-opus-4-8",
-      "rating": 1460.6947574079072
+      "model_name": "claude-fable-5",
+      "rating": 1495.077293617358
     },
     {
       "date": "2026-07-12",
-      "model_name": "claude-opus-4-8",
-      "rating": 1461.3315463776974
+      "model_name": "claude-fable-5",
+      "rating": 1493.456540012086
     },
     {
       "date": "2026-07-14",
-      "model_name": "claude-opus-4-8",
-      "rating": 1461.2604151428923
+      "model_name": "claude-fable-5",
+      "rating": 1493.5170728887074
     },
     {
       "date": "2026-07-16",
-      "model_name": "claude-opus-4-8",
-      "rating": 1461.8409299874938
+      "model_name": "claude-fable-5",
+      "rating": 1493.4429120707998
     },
     {
       "date": "2026-07-20",
-      "model_name": "claude-opus-4-8",
-      "rating": 1463.7245930251913
+      "model_name": "claude-fable-5",
+      "rating": 1492.9323707672017
     },
     {
       "date": "2026-07-21",
-      "model_name": "claude-opus-4-8",
-      "rating": 1462.801810039189
+      "model_name": "claude-fable-5",
+      "rating": 1493.3010108517556
     },
     {
       "date": "2026-07-26",
-      "model_name": "claude-opus-5",
-      "rating": 1505.9987402903253
+      "model_name": "claude-fable-5",
+      "rating": 1494.4584794211646
     },
     {
       "date": "2026-07-27",
-      "model_name": "claude-opus-5",
-      "rating": 1511.5966036132436
+      "model_name": "claude-fable-5",
+      "rating": 1494.0859880167309
     },
     {
       "date": "2026-08-02",
-      "model_name": "claude-opus-5",
-      "rating": 1507.2592252461232
+      "model_name": "claude-fable-5",
+      "rating": 1495.5598826752046
     },
     {
       "date": "2026-08-06",
-      "model_name": "claude-opus-5",
-      "rating": 1505.6687477416358
+      "model_name": "claude-fable-5",
+      "rating": 1494.2855367823083
     },
     {
       "date": "2026-08-10",
-      "model_name": "claude-opus-5",
-      "rating": 1507.79465292019
+      "model_name": "claude-fable-5",
+      "rating": 1492.5261556157425
     },
     {
       "date": "2026-08-11",
-      "model_name": "claude-opus-5",
-      "rating": 1507.0628755705427
+      "model_name": "claude-fable-5",
+      "rating": 1493.0849001113152
     },
     {
       "date": "2026-08-12",
-      "model_name": "claude-opus-5",
-      "rating": 1507.7846352769857
+      "model_name": "claude-fable-5",
+      "rating": 1493.2971849859214
     },
     {
       "date": "2026-08-19",
-      "model_name": "claude-opus-5",
-      "rating": 1505.09747419529
+      "model_name": "claude-fable-5",
+      "rating": 1494.3328628325512
     },
     {
       "date": "2026-08-21",
-      "model_name": "claude-opus-5",
-      "rating": 1504.2025661543232
+      "model_name": "claude-fable-5",
+      "rating": 1494.684788253507
     },
     {
       "date": "2026-08-27",
-      "model_name": "claude-opus-5",
-      "rating": 1504.746936752586
+      "model_name": "claude-fable-5",
+      "rating": 1494.571730571793
     },
     {
       "date": "2026-09-01",
-      "model_name": "claude-opus-5",
-      "rating": 1504.9649479357804
+      "model_name": "claude-fable-5",
+      "rating": 1494.4040175365171
     },
     {
       "date": "2026-09-02",
-      "model_name": "claude-opus-5",
-      "rating": 1505.0213139748148
+      "model_name": "claude-fable-5.1",
+      "rating": 1513.6991395858593
     },
     {
       "date": "2026-09-11",
-      "model_name": "claude-opus-5",
-      "rating": 1505.270739631221
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.4631272211782
     },
     {
       "date": "2026-09-13",
-      "model_name": "claude-opus-5",
-      "rating": 1504.959276878543
+      "model_name": "claude-fable-5.1",
+      "rating": 1507.5817496991563
     },
     {
       "date": "2026-09-25",
-      "model_name": "claude-opus-5.5",
-      "rating": 1517.7921223112396
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.8335549676824
     },
     {
       "date": "2026-09-30",
-      "model_name": "claude-opus-5.5",
-      "rating": 1511.952359638075
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.749714361697
     },
     {
       "date": "2026-10-02",
-      "model_name": "claude-opus-5.5",
-      "rating": 1511.6842591617774
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.6237393441697
     },
     {
       "date": "2026-10-08",
-      "model_name": "claude-opus-5.5",
-      "rating": 1514.8395928693265
+      "model_name": "claude-fable-5.1",
+      "rating": 1510.0200778498338
     },
     {
       "date": "2026-10-13",
-      "model_name": "claude-opus-5.5",
-      "rating": 1515.5352642973353
+      "model_name": "claude-fable-5.1",
+      "rating": 1509.938542834051
     },
     {
       "date": "2026-10-15",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1515.7614452392686
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.5534589044762
     },
     {
       "date": "2026-10-20",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1516.214193109078
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.9418886616315
     },
     {
       "date": "2026-10-22",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1516.16649584179
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.546971666733
     },
     {
       "date": "2026-10-28",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1515.7998278195173
+      "model_name": "Claude Fable 5.1",
+      "rating": 1513.833920367425
     },
     {
       "date": "2026-11-06",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1512.2748674596626
+      "model_name": "Claude Fable 5.1",
+      "rating": 1513.45871924281
     },
     {
       "date": "2026-11-08",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1512.7109060811044
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.7322323422916
     },
     {
       "date": "2026-11-09",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.0021399366474
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.3784035606031
     },
     {
       "date": "2026-11-11",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.6568986729217
+      "model_name": "Claude Fable 5.1",
+      "rating": 1512.0447118627767
     },
     {
       "date": "2026-11-18",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1513.9997379477963
+      "model_name": "Claude Fable 5.1",
+      "rating": 1511.9232964210828
     },
     {
       "date": "2026-11-19",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1512.865228413885
+      "model_name": "Claude Fable 5.2",
+      "rating": 1478.3425849167008
     },
     {
       "date": "2026-11-22",
-      "model_name": "Claude Opus 5.5",
-      "rating": 1514.1182801107798
+      "model_name": "Claude Fable 5.2",
+      "rating": 1477.2239486461922
     }
   ],
   "xAI": [
@@ -13613,43 +16147,43 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2024-12-22",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1277.5857075950971
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3858555657976
     },
     {
       "date": "2024-12-30",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1278.9328050320828
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4829975921853
     },
     {
       "date": "2025-01-05",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.370278773572
+      "model_name": "qwen-max-0919",
+      "rating": 1263.5106322156157
     },
     {
       "date": "2025-01-15",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.8496499863627
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4645289762775
     },
     {
       "date": "2025-01-19",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.6126048614094
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3447981957324
     },
     {
       "date": "2025-01-21",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1281.7771456569014
+      "model_name": "qwen-max-0919",
+      "rating": 1263.316392896392
     },
     {
       "date": "2025-01-24",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.7853691563382
+      "model_name": "qwen-max-0919",
+      "rating": 1263.3174400987823
     },
     {
       "date": "2025-01-28",
-      "model_name": "qwen2.5-plus-1127",
-      "rating": 1282.3112729099023
+      "model_name": "qwen-max-0919",
+      "rating": 1263.4660472102878
     },
     {
       "date": "2025-02-03",
@@ -13678,213 +16212,213 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2025-02-14",
-      "model_name": "qwen-plus-0125",
-      "rating": 1315.9952148591346
+      "model_name": "qwen2.5-max",
+      "rating": 1331.7081718574923
     },
     {
       "date": "2025-02-17",
-      "model_name": "qwen-plus-0125",
-      "rating": 1313.3909707502607
+      "model_name": "qwen2.5-max",
+      "rating": 1332.2144993344596
     },
     {
       "date": "2025-02-21",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.8929489136733
+      "model_name": "qwen2.5-max",
+      "rating": 1334.4807891439311
     },
     {
       "date": "2025-02-27",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9738149579548
+      "model_name": "qwen2.5-max",
+      "rating": 1335.2652559132202
     },
     {
       "date": "2025-03-03",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.1120448344518
+      "model_name": "qwen2.5-max",
+      "rating": 1335.8191173352793
     },
     {
       "date": "2025-03-11",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.0462920867851
+      "model_name": "qwen2.5-max",
+      "rating": 1338.1847091991638
     },
     {
       "date": "2025-03-15",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9969233347142
+      "model_name": "qwen2.5-max",
+      "rating": 1338.8323329630405
     },
     {
       "date": "2025-03-17",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.023766473774
+      "model_name": "qwen2.5-max",
+      "rating": 1339.1038922086075
     },
     {
       "date": "2025-03-20",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.8164782791405
+      "model_name": "qwen2.5-max",
+      "rating": 1339.7678480273057
     },
     {
       "date": "2025-03-25",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9807549382567
+      "model_name": "qwen2.5-max",
+      "rating": 1339.7051090001532
     },
     {
       "date": "2025-03-26",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9654471691597
+      "model_name": "qwen2.5-max",
+      "rating": 1339.8519881430088
     },
     {
       "date": "2025-03-30",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9967717244872
+      "model_name": "qwen2.5-max",
+      "rating": 1340.1749584853796
     },
     {
       "date": "2025-04-05",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.845612579257
+      "model_name": "qwen2.5-max",
+      "rating": 1340.314734445665
     },
     {
       "date": "2025-04-09",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.749440801021
+      "model_name": "qwen2.5-max",
+      "rating": 1339.9699910280065
     },
     {
       "date": "2025-04-16",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.9733773467315
+      "model_name": "qwen2.5-max",
+      "rating": 1340.3191752889759
     },
     {
       "date": "2025-04-23",
-      "model_name": "qwen-plus-0125",
-      "rating": 1309.961588779896
+      "model_name": "qwen2.5-max",
+      "rating": 1340.480604701439
     },
     {
       "date": "2025-05-05",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.157539439775
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1342.4403878660764
     },
     {
       "date": "2025-05-06",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.2897700969502
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1341.9875959731226
     },
     {
       "date": "2025-05-11",
-      "model_name": "qwen-plus-0125",
-      "rating": 1310.404959413882
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1342.7855224111065
     },
     {
       "date": "2025-05-19",
-      "model_name": "qwen-plus-0125",
-      "rating": 1307.3507359508035
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1338.6037996550056
     },
     {
       "date": "2025-05-22",
-      "model_name": "qwen-plus-0125",
-      "rating": 1306.9302940641428
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1336.8351196768551
     },
     {
       "date": "2025-06-01",
-      "model_name": "qwen-plus-0125",
-      "rating": 1316.9334737019744
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1354.1801695517925
     },
     {
       "date": "2025-06-03",
-      "model_name": "qwen-plus-0125",
-      "rating": 1316.8850265309882
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1353.2572755000288
     },
     {
       "date": "2025-06-05",
-      "model_name": "qwen-plus-0125",
-      "rating": 1318.69979045453
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1356.1118766038674
     },
     {
       "date": "2025-06-11",
-      "model_name": "qwen-plus-0125",
-      "rating": 1323.9119929302544
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1360.4855173167302
     },
     {
       "date": "2025-06-17",
-      "model_name": "qwen-plus-0125",
-      "rating": 1325.4365548712947
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1385.863941780267
     },
     {
       "date": "2025-06-18",
-      "model_name": "qwen-plus-0125",
-      "rating": 1325.6063755039777
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1386.5421840984527
     },
     {
       "date": "2025-06-24",
-      "model_name": "qwen-plus-0125",
-      "rating": 1327.8236594177242
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1388.37208224932
     },
     {
       "date": "2025-07-01",
-      "model_name": "qwen-plus-0125",
-      "rating": 1327.8165181665481
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1389.4351138376792
     },
     {
       "date": "2025-07-07",
-      "model_name": "qwen-plus-0125",
-      "rating": 1326.2257445404728
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.6336371425677
     },
     {
       "date": "2025-07-15",
-      "model_name": "qwen-plus-0125",
-      "rating": 1325.4315336314733
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.6313903768607
     },
     {
       "date": "2025-07-17",
-      "model_name": "qwen-plus-0125",
-      "rating": 1325.3943732220303
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.8447322564712
     },
     {
       "date": "2025-07-25",
-      "model_name": "qwen-plus-0125",
-      "rating": 1327.6611030776844
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1391.4211261070623
     },
     {
       "date": "2025-07-28",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1367.9503860989137
+      "model_name": "qwen3-235b-a22b",
+      "rating": 1390.000590524144
     },
     {
       "date": "2025-08-01",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1356.988531342954
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1430.523940833396
     },
     {
       "date": "2025-08-04",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1357.6721314397707
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1427.3807851101542
     },
     {
       "date": "2025-08-07",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1356.5250534959202
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1426.4638485604014
     },
     {
       "date": "2025-08-14",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1354.49287817114
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1424.7909497233477
     },
     {
       "date": "2025-08-18",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1355.120492638564
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1421.4742104677812
     },
     {
       "date": "2025-08-21",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1356.1295701251142
+      "model_name": "qwen3-235b-a22b-instruct-2507",
+      "rating": 1419.7338043679056
     },
     {
       "date": "2025-08-27",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1355.0370094091352
+      "model_name": "qwen3-235b-a22b-thinking-2507",
+      "rating": 1415.8657253934646
     },
     {
       "date": "2025-08-28",
-      "model_name": "qwen3-coder-480b-a35b-instruct",
-      "rating": 1354.6141791678654
+      "model_name": "qwen3-235b-a22b-thinking-2507",
+      "rating": 1415.1205175013808
     },
     {
       "date": "2025-09-08",
@@ -14193,28 +16727,28 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-04-20",
-      "model_name": "qwen3.6-plus",
-      "rating": 1442.435793844681
+      "model_name": "qwen3.5-max-preview",
+      "rating": 1471.5212687281687
     },
     {
       "date": "2026-04-22",
-      "model_name": "qwen3.6-plus",
-      "rating": 1440.3068512105472
+      "model_name": "qwen3.5-max-preview",
+      "rating": 1472.5833522668697
     },
     {
       "date": "2026-04-23",
-      "model_name": "qwen3.6-plus",
-      "rating": 1440.7430329952292
+      "model_name": "qwen3.5-max-preview",
+      "rating": 1472.0191299661947
     },
     {
       "date": "2026-04-27",
-      "model_name": "qwen3.6-plus",
-      "rating": 1440.6762269651053
+      "model_name": "qwen3.5-max-preview",
+      "rating": 1471.3671057274755
     },
     {
       "date": "2026-04-29",
-      "model_name": "qwen3.6-plus",
-      "rating": 1439.8234744063711
+      "model_name": "qwen3.5-max-preview",
+      "rating": 1469.2264557325423
     },
     {
       "date": "2026-04-30",
@@ -14288,53 +16822,53 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-06-25",
-      "model_name": "qwen3.7-plus",
-      "rating": 1463.0100707952893
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.0269990622703
     },
     {
       "date": "2026-07-02",
-      "model_name": "qwen3.7-plus",
-      "rating": 1461.6000720931297
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.125953954364
     },
     {
       "date": "2026-07-10",
-      "model_name": "qwen3.7-plus",
-      "rating": 1458.5452572917934
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.3774095336244
     },
     {
       "date": "2026-07-12",
-      "model_name": "qwen3.7-plus",
-      "rating": 1457.9010998359427
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.6172688153995
     },
     {
       "date": "2026-07-14",
-      "model_name": "qwen3.7-plus",
-      "rating": 1458.381665305196
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.34005052316
     },
     {
       "date": "2026-07-16",
-      "model_name": "qwen3.7-plus",
-      "rating": 1459.029817231694
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.5712969500885
     },
     {
       "date": "2026-07-20",
-      "model_name": "qwen3.7-plus",
-      "rating": 1459.917677695727
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.727177469708
     },
     {
       "date": "2026-07-21",
-      "model_name": "qwen3.7-plus",
-      "rating": 1458.8641072547387
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.5459547542555
     },
     {
       "date": "2026-07-26",
-      "model_name": "qwen3.7-plus",
-      "rating": 1456.4598599647638
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.122538365545
     },
     {
       "date": "2026-07-27",
-      "model_name": "qwen3.7-plus",
-      "rating": 1456.4535089156243
+      "model_name": "qwen3.7-max-preview",
+      "rating": 1475.1190710286041
     },
     {
       "date": "2026-08-02",
@@ -14478,6 +17012,36 @@ const CHART_DATA_LATEST = {
     }
   ],
   "Mistral": [
+    {
+      "date": "2023-10-02",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1031
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1013
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "mistral-7b-instruct",
+      "rating": 1008
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "mistral-7b-instruct",
+      "rating": 996.1418599821088
+    },
+    {
+      "date": "2023-12-15",
+      "model_name": "mixtral-8x7b-instruct-v0.1",
+      "rating": 1068.306004744059
+    },
+    {
+      "date": "2023-12-20",
+      "model_name": "mixtral-8x7b-instruct-v0.1",
+      "rating": 1059.1924556312222
+    },
     {
       "date": "2024-01-09",
       "model_name": "mistral-medium",
@@ -14980,203 +17544,203 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2025-05-19",
-      "model_name": "mistral-medium-2505",
-      "rating": 1338.954252212574
+      "model_name": "mistral-large-2411",
+      "rating": 1245.848225756334
     },
     {
       "date": "2025-05-22",
-      "model_name": "mistral-medium-2505",
-      "rating": 1343.318391519037
+      "model_name": "mistral-large-2411",
+      "rating": 1245.361169119832
     },
     {
       "date": "2025-06-01",
-      "model_name": "mistral-medium-2505",
-      "rating": 1353.358452273569
+      "model_name": "mistral-large-2411",
+      "rating": 1255.5294067114005
     },
     {
       "date": "2025-06-03",
-      "model_name": "mistral-medium-2505",
-      "rating": 1353.179530433087
+      "model_name": "mistral-large-2411",
+      "rating": 1255.4025754845975
     },
     {
       "date": "2025-06-05",
-      "model_name": "mistral-medium-2505",
-      "rating": 1355.0318573224808
+      "model_name": "mistral-large-2411",
+      "rating": 1257.2280212125902
     },
     {
       "date": "2025-06-11",
-      "model_name": "mistral-medium-2505",
-      "rating": 1362.9328599325834
+      "model_name": "mistral-large-2411",
+      "rating": 1262.4512092987516
     },
     {
       "date": "2025-06-17",
-      "model_name": "mistral-medium-2505",
-      "rating": 1365.1565959724078
+      "model_name": "mistral-large-2411",
+      "rating": 1263.9670789833317
     },
     {
       "date": "2025-06-18",
-      "model_name": "mistral-medium-2505",
-      "rating": 1365.3355130993448
+      "model_name": "mistral-large-2411",
+      "rating": 1264.1319454483876
     },
     {
       "date": "2025-06-24",
-      "model_name": "magistral-medium-2506",
-      "rating": 1262.7398471614697
+      "model_name": "mistral-large-2411",
+      "rating": 1266.354184203025
     },
     {
       "date": "2025-07-01",
-      "model_name": "magistral-medium-2506",
-      "rating": 1261.7347135918963
+      "model_name": "mistral-large-2411",
+      "rating": 1266.340379548335
     },
     {
       "date": "2025-07-07",
-      "model_name": "magistral-medium-2506",
-      "rating": 1257.7045416111005
+      "model_name": "mistral-large-2411",
+      "rating": 1264.8439370261272
     },
     {
       "date": "2025-07-15",
-      "model_name": "magistral-medium-2506",
-      "rating": 1254.4127770250884
+      "model_name": "mistral-large-2411",
+      "rating": 1264.143978309592
     },
     {
       "date": "2025-07-17",
-      "model_name": "magistral-medium-2506",
-      "rating": 1253.39932762936
+      "model_name": "mistral-large-2411",
+      "rating": 1264.0425934244508
     },
     {
       "date": "2025-07-25",
-      "model_name": "magistral-medium-2506",
-      "rating": 1251.3881184954098
+      "model_name": "mistral-large-2411",
+      "rating": 1268.9248204833157
     },
     {
       "date": "2025-07-28",
-      "model_name": "magistral-medium-2506",
-      "rating": 1257.3591471497766
+      "model_name": "mistral-large-2411",
+      "rating": 1270.5437319829102
     },
     {
       "date": "2025-08-01",
-      "model_name": "magistral-medium-2506",
-      "rating": 1252.1686302990029
+      "model_name": "mistral-large-2411",
+      "rating": 1268.8377048043035
     },
     {
       "date": "2025-08-04",
-      "model_name": "magistral-medium-2506",
-      "rating": 1252.773239450883
+      "model_name": "mistral-large-2411",
+      "rating": 1268.8085575342043
     },
     {
       "date": "2025-08-07",
-      "model_name": "magistral-medium-2506",
-      "rating": 1253.8629477241566
+      "model_name": "mistral-large-2411",
+      "rating": 1268.9597137371
     },
     {
       "date": "2025-08-14",
-      "model_name": "magistral-medium-2506",
-      "rating": 1254.149786780813
+      "model_name": "mistral-large-2411",
+      "rating": 1268.6442863765094
     },
     {
       "date": "2025-08-18",
-      "model_name": "magistral-medium-2506",
-      "rating": 1254.33434233051
+      "model_name": "mistral-large-2411",
+      "rating": 1268.8462933691703
     },
     {
       "date": "2025-08-21",
-      "model_name": "mistral-medium-2508",
-      "rating": 1436.1213520842027
+      "model_name": "mistral-large-2411",
+      "rating": 1268.8563570191282
     },
     {
       "date": "2025-08-27",
-      "model_name": "mistral-medium-2508",
-      "rating": 1433.9624788675476
+      "model_name": "mistral-large-2411",
+      "rating": 1269.1026603945063
     },
     {
       "date": "2025-08-28",
-      "model_name": "mistral-medium-2508",
-      "rating": 1434.4752827214486
+      "model_name": "mistral-large-2411",
+      "rating": 1269.056781263752
     },
     {
       "date": "2025-09-08",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.9192395338748
+      "model_name": "mistral-large-2411",
+      "rating": 1269.1168598728696
     },
     {
       "date": "2025-09-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.6101337459545
+      "model_name": "mistral-large-2411",
+      "rating": 1265.5437112692064
     },
     {
       "date": "2025-09-18",
-      "model_name": "mistral-medium-2508",
-      "rating": 1426.9926807014183
+      "model_name": "mistral-large-2411",
+      "rating": 1265.4488123997462
     },
     {
       "date": "2025-09-30",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2671529523184
+      "model_name": "mistral-large-2411",
+      "rating": 1265.6917706976478
     },
     {
       "date": "2025-10-01",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2337726664507
+      "model_name": "mistral-large-2411",
+      "rating": 1265.677271876286
     },
     {
       "date": "2025-10-03",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.6646549443506
+      "model_name": "mistral-large-2411",
+      "rating": 1265.7332781521463
     },
     {
       "date": "2025-10-07",
-      "model_name": "mistral-medium-2508",
-      "rating": 1429.2289930718862
+      "model_name": "mistral-large-2411",
+      "rating": 1265.556858723047
     },
     {
       "date": "2025-10-16",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.1693710416334
+      "model_name": "mistral-large-2411",
+      "rating": 1265.9384331594763
     },
     {
       "date": "2025-10-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1427.273501091668
+      "model_name": "mistral-large-2411",
+      "rating": 1265.8912974904542
     },
     {
       "date": "2025-11-05",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.6331792568342
+      "model_name": "mistral-large-2411",
+      "rating": 1265.857043809879
     },
     {
       "date": "2025-11-06",
-      "model_name": "mistral-medium-2508",
-      "rating": 1431.324922060726
+      "model_name": "mistral-large-2411",
+      "rating": 1265.925793767968
     },
     {
       "date": "2025-11-09",
-      "model_name": "mistral-medium-2508",
-      "rating": 1431.261087510895
+      "model_name": "mistral-large-2411",
+      "rating": 1265.9054544578748
     },
     {
       "date": "2025-11-16",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.268008960439
+      "model_name": "mistral-large-2411",
+      "rating": 1266.1179546179071
     },
     {
       "date": "2025-11-17",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.3155756329677
+      "model_name": "mistral-large-2411",
+      "rating": 1266.0974382002703
     },
     {
       "date": "2025-11-18",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.3820863968172
+      "model_name": "mistral-large-2411",
+      "rating": 1266.0898995339537
     },
     {
       "date": "2025-11-20",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.1730956854265
+      "model_name": "mistral-large-2411",
+      "rating": 1266.1827784680254
     },
     {
       "date": "2025-11-26",
-      "model_name": "mistral-medium-2508",
-      "rating": 1430.169614101061
+      "model_name": "mistral-large-2411",
+      "rating": 1266.1095239521433
     },
     {
       "date": "2025-12-01",
@@ -15470,153 +18034,153 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-06-03",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1417.7398378189332
+      "model_name": "mistral-large-3",
+      "rating": 1430.057307162486
     },
     {
       "date": "2026-06-04",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1416.9311674502935
+      "model_name": "mistral-large-3",
+      "rating": 1429.8184239513416
     },
     {
       "date": "2026-06-05",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1417.7303913507442
+      "model_name": "mistral-large-3",
+      "rating": 1429.8875536934788
     },
     {
       "date": "2026-06-10",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.8799993259506
+      "model_name": "mistral-large-3",
+      "rating": 1430.285271764889
     },
     {
       "date": "2026-06-16",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1419.3885738386987
+      "model_name": "mistral-large-3",
+      "rating": 1430.450967903015
     },
     {
       "date": "2026-06-25",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.0665677541465
+      "model_name": "mistral-large-3",
+      "rating": 1430.4742022172347
     },
     {
       "date": "2026-07-02",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1419.5252097840203
+      "model_name": "mistral-large-3",
+      "rating": 1430.3728682507003
     },
     {
       "date": "2026-07-10",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.8257076911696
+      "model_name": "mistral-large-3",
+      "rating": 1430.6016174980332
     },
     {
       "date": "2026-07-12",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.7456148786025
+      "model_name": "mistral-large-3",
+      "rating": 1430.5068800687761
     },
     {
       "date": "2026-07-14",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.716287045508
+      "model_name": "mistral-large-3",
+      "rating": 1430.6158241197554
     },
     {
       "date": "2026-07-16",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.8865868351802
+      "model_name": "mistral-large-3",
+      "rating": 1430.580775032024
     },
     {
       "date": "2026-07-20",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.191900820088
+      "model_name": "mistral-large-3",
+      "rating": 1429.7127157024267
     },
     {
       "date": "2026-07-21",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.014249408969
+      "model_name": "mistral-large-3",
+      "rating": 1429.660180308724
     },
     {
       "date": "2026-07-26",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.0791281000393
+      "model_name": "mistral-large-3",
+      "rating": 1429.4149974525294
     },
     {
       "date": "2026-07-27",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.0894012525305
+      "model_name": "mistral-large-3",
+      "rating": 1429.499787992313
     },
     {
       "date": "2026-08-02",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.9957426484543
+      "model_name": "mistral-large-3",
+      "rating": 1429.7881877851223
     },
     {
       "date": "2026-08-06",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.9026768466972
+      "model_name": "mistral-large-3",
+      "rating": 1429.4870547489634
     },
     {
       "date": "2026-08-10",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.7544538979016
+      "model_name": "mistral-large-3",
+      "rating": 1429.0301356763637
     },
     {
       "date": "2026-08-11",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.1329486516665
+      "model_name": "mistral-large-3",
+      "rating": 1428.8375289620128
     },
     {
       "date": "2026-08-12",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.943385793972
+      "model_name": "mistral-large-3",
+      "rating": 1428.9370786958982
     },
     {
       "date": "2026-08-19",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.8769438098689
+      "model_name": "mistral-large-3",
+      "rating": 1428.2306427698518
     },
     {
       "date": "2026-08-21",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.8801416887386
+      "model_name": "mistral-large-3",
+      "rating": 1428.306758477434
     },
     {
       "date": "2026-08-27",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.262450082108
+      "model_name": "mistral-large-3",
+      "rating": 1428.197824840213
     },
     {
       "date": "2026-09-01",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.1619262939985
+      "model_name": "mistral-large-3",
+      "rating": 1427.6213585203795
     },
     {
       "date": "2026-09-02",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.028659948435
+      "model_name": "mistral-large-3",
+      "rating": 1427.6806395521808
     },
     {
       "date": "2026-09-11",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.7302008740846
+      "model_name": "mistral-large-3",
+      "rating": 1427.3364435311219
     },
     {
       "date": "2026-09-13",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.579205033804
+      "model_name": "mistral-large-3",
+      "rating": 1427.0440267157855
     },
     {
       "date": "2026-09-25",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1420.6366071482803
+      "model_name": "mistral-large-3",
+      "rating": 1427.1790620558513
     },
     {
       "date": "2026-09-30",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.2007375067042
+      "model_name": "mistral-large-3",
+      "rating": 1427.4813901065954
     },
     {
       "date": "2026-10-02",
-      "model_name": "mistral-medium-3.5",
-      "rating": 1421.198800930309
+      "model_name": "mistral-large-3",
+      "rating": 1427.6497661041415
     },
     {
       "date": "2026-10-08",
@@ -17391,6 +19955,2420 @@ const CHART_DATA_LATEST = {
       "date": "2026-11-22",
       "model_name": "GLM-5.3",
       "rating": 1474.5716420587655
+    }
+  ],
+  "Meta": [
+    {
+      "date": "2023-09-05",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1060
+    },
+    {
+      "date": "2023-10-02",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1051
+    },
+    {
+      "date": "2023-11-08",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1072
+    },
+    {
+      "date": "2023-11-16",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1065
+    },
+    {
+      "date": "2023-12-06",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1005.4350271188827
+    },
+    {
+      "date": "2023-12-15",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1025.780542040794
+    },
+    {
+      "date": "2023-12-20",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1034.23658684774
+    },
+    {
+      "date": "2024-01-09",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1079.0267127663883
+    },
+    {
+      "date": "2024-01-18",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1080.7233655046316
+    },
+    {
+      "date": "2024-01-25",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1081.1757378870502
+    },
+    {
+      "date": "2024-02-02",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1082
+    },
+    {
+      "date": "2024-03-26",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1081.7732982783552
+    },
+    {
+      "date": "2024-03-27",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1082.2001948203808
+    },
+    {
+      "date": "2024-04-03",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1084.30077848822
+    },
+    {
+      "date": "2024-04-09",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.7909609102323
+    },
+    {
+      "date": "2024-04-10",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.8839195632386
+    },
+    {
+      "date": "2024-04-11",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1086.9910162185724
+    },
+    {
+      "date": "2024-04-13",
+      "model_name": "llama-2-70b-chat",
+      "rating": 1087.6963814838296
+    },
+    {
+      "date": "2024-04-18",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1190.1824143253402
+    },
+    {
+      "date": "2024-04-19",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1198.4709825023572
+    },
+    {
+      "date": "2024-04-22",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1209.5772896187236
+    },
+    {
+      "date": "2024-04-26",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.4975406512858
+    },
+    {
+      "date": "2024-05-01",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1209.6462958943152
+    },
+    {
+      "date": "2024-05-08",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1208.0289226114494
+    },
+    {
+      "date": "2024-05-15",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.7407017520395
+    },
+    {
+      "date": "2024-05-16",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.5510700565217
+    },
+    {
+      "date": "2024-05-19",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.5102667574736
+    },
+    {
+      "date": "2024-05-20",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.595838116573
+    },
+    {
+      "date": "2024-05-27",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.084376394307
+    },
+    {
+      "date": "2024-06-02",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.1482439766723
+    },
+    {
+      "date": "2024-06-06",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.1452482342863
+    },
+    {
+      "date": "2024-06-11",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0267134299306
+    },
+    {
+      "date": "2024-06-17",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0582054163976
+    },
+    {
+      "date": "2024-06-21",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0230265878522
+    },
+    {
+      "date": "2024-06-23",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1202.0207545645994
+    },
+    {
+      "date": "2024-06-26",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.1666246387244
+    },
+    {
+      "date": "2024-06-29",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.9251864842518
+    },
+    {
+      "date": "2024-07-06",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.2309074611026
+    },
+    {
+      "date": "2024-07-08",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1207.295002455859
+    },
+    {
+      "date": "2024-07-16",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.670027068951
+    },
+    {
+      "date": "2024-07-22",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.7715082803652
+    },
+    {
+      "date": "2024-07-25",
+      "model_name": "llama-3-70b-instruct",
+      "rating": 1206.4454455109053
+    },
+    {
+      "date": "2024-07-30",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1262.2346805459701
+    },
+    {
+      "date": "2024-07-31",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1261.715332584944
+    },
+    {
+      "date": "2024-08-01",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1261.6403521353036
+    },
+    {
+      "date": "2024-08-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.0791611288469
+    },
+    {
+      "date": "2024-08-06",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.5460382953906
+    },
+    {
+      "date": "2024-08-13",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1263.3053230596365
+    },
+    {
+      "date": "2024-08-22",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.3706276095168
+    },
+    {
+      "date": "2024-08-23",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.6839767341417
+    },
+    {
+      "date": "2024-08-27",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.2988059296758
+    },
+    {
+      "date": "2024-08-28",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.244657076764
+    },
+    {
+      "date": "2024-09-04",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.4847368118762
+    },
+    {
+      "date": "2024-09-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1265.7021065619306
+    },
+    {
+      "date": "2024-09-17",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.0208459829294
+    },
+    {
+      "date": "2024-09-27",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.4802171526385
+    },
+    {
+      "date": "2024-10-07",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.3878245979195
+    },
+    {
+      "date": "2024-10-15",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.6830097020224
+    },
+    {
+      "date": "2024-10-23",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.6359392467525
+    },
+    {
+      "date": "2024-10-28",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1266.7365398121265
+    },
+    {
+      "date": "2024-11-04",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.3919681950292
+    },
+    {
+      "date": "2024-11-12",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.410165967421
+    },
+    {
+      "date": "2024-11-13",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.4221002779527
+    },
+    {
+      "date": "2024-11-20",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.206296760136
+    },
+    {
+      "date": "2024-11-21",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.0715535861686
+    },
+    {
+      "date": "2024-11-22",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.169760857651
+    },
+    {
+      "date": "2024-12-01",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.5021102145192
+    },
+    {
+      "date": "2024-12-05",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.2472597993158
+    },
+    {
+      "date": "2024-12-10",
+      "model_name": "llama-3.1-405b-instruct",
+      "rating": 1267.0427939131912
+    },
+    {
+      "date": "2024-12-15",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.9193087332956
+    },
+    {
+      "date": "2024-12-18",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.7816071727984
+    },
+    {
+      "date": "2024-12-22",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.2010617069654
+    },
+    {
+      "date": "2024-12-30",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.8686001428005
+    },
+    {
+      "date": "2025-01-05",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.2755710210988
+    },
+    {
+      "date": "2025-01-15",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.6813936336575
+    },
+    {
+      "date": "2025-01-19",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.506890254255
+    },
+    {
+      "date": "2025-01-21",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.8896902299803
+    },
+    {
+      "date": "2025-01-24",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.1432726766907
+    },
+    {
+      "date": "2025-01-28",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.1662762987128
+    },
+    {
+      "date": "2025-02-03",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.8337262592875
+    },
+    {
+      "date": "2025-02-05",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.0357907855323
+    },
+    {
+      "date": "2025-02-06",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.9823707461837
+    },
+    {
+      "date": "2025-02-09",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.3512597674835
+    },
+    {
+      "date": "2025-02-11",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.2194348825979
+    },
+    {
+      "date": "2025-02-14",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.1434673827703
+    },
+    {
+      "date": "2025-02-17",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1255.2212946722302
+    },
+    {
+      "date": "2025-02-21",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.0120141294494
+    },
+    {
+      "date": "2025-02-27",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.6254129203899
+    },
+    {
+      "date": "2025-03-03",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.5095061596057
+    },
+    {
+      "date": "2025-03-11",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.0561034855816
+    },
+    {
+      "date": "2025-03-15",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.6720000187372
+    },
+    {
+      "date": "2025-03-17",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.6035418932574
+    },
+    {
+      "date": "2025-03-20",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1257.036962053076
+    },
+    {
+      "date": "2025-03-25",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1257.1701089618323
+    },
+    {
+      "date": "2025-03-26",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1257.0732668438345
+    },
+    {
+      "date": "2025-03-30",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1257.249111764042
+    },
+    {
+      "date": "2025-04-05",
+      "model_name": "llama-3.3-70b-instruct",
+      "rating": 1256.9608507701466
+    },
+    {
+      "date": "2025-04-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1272.6671685483805
+    },
+    {
+      "date": "2025-04-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1271.410838172489
+    },
+    {
+      "date": "2025-04-23",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1270.774244358075
+    },
+    {
+      "date": "2025-05-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.8089634360017
+    },
+    {
+      "date": "2025-05-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.1297505676553
+    },
+    {
+      "date": "2025-05-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1269.7778995956176
+    },
+    {
+      "date": "2025-05-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1266.449817839483
+    },
+    {
+      "date": "2025-05-22",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1266.3890281509393
+    },
+    {
+      "date": "2025-06-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1279.9783240489426
+    },
+    {
+      "date": "2025-06-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1279.8396470230555
+    },
+    {
+      "date": "2025-06-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1281.6872076395389
+    },
+    {
+      "date": "2025-06-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.7610438306544
+    },
+    {
+      "date": "2025-06-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.9516888101764
+    },
+    {
+      "date": "2025-06-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.1978683421073
+    },
+    {
+      "date": "2025-06-24",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.9473369301807
+    },
+    {
+      "date": "2025-07-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.8110293119787
+    },
+    {
+      "date": "2025-07-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.562367468064
+    },
+    {
+      "date": "2025-07-15",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.7626789275469
+    },
+    {
+      "date": "2025-07-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.8698160997305
+    },
+    {
+      "date": "2025-07-25",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.0552032701212
+    },
+    {
+      "date": "2025-07-28",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.6376564773095
+    },
+    {
+      "date": "2025-08-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.9695110818082
+    },
+    {
+      "date": "2025-08-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.034686261166
+    },
+    {
+      "date": "2025-08-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1292.650981034667
+    },
+    {
+      "date": "2025-08-14",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1290.953671750312
+    },
+    {
+      "date": "2025-08-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1291.8101340418675
+    },
+    {
+      "date": "2025-08-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1290.39789213002
+    },
+    {
+      "date": "2025-08-27",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5960077031646
+    },
+    {
+      "date": "2025-08-28",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.7343645899375
+    },
+    {
+      "date": "2025-09-08",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1289.3083951426902
+    },
+    {
+      "date": "2025-09-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.731114032165
+    },
+    {
+      "date": "2025-09-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1286.644552815727
+    },
+    {
+      "date": "2025-09-30",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5350946889175
+    },
+    {
+      "date": "2025-10-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.746239001394
+    },
+    {
+      "date": "2025-10-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.709371331796
+    },
+    {
+      "date": "2025-10-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.7861329344137
+    },
+    {
+      "date": "2025-10-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.553391738897
+    },
+    {
+      "date": "2025-10-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.52857694188
+    },
+    {
+      "date": "2025-11-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7771990891183
+    },
+    {
+      "date": "2025-11-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.813316875131
+    },
+    {
+      "date": "2025-11-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7961707541326
+    },
+    {
+      "date": "2025-11-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9193107375386
+    },
+    {
+      "date": "2025-11-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.938690513476
+    },
+    {
+      "date": "2025-11-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9009455374926
+    },
+    {
+      "date": "2025-11-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.9028223718783
+    },
+    {
+      "date": "2025-11-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7796555640134
+    },
+    {
+      "date": "2025-12-01",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.741420952093
+    },
+    {
+      "date": "2025-12-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.6426224868028
+    },
+    {
+      "date": "2025-12-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.6699938129873
+    },
+    {
+      "date": "2025-12-08",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7393186220424
+    },
+    {
+      "date": "2025-12-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.7399330860635
+    },
+    {
+      "date": "2025-12-15",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.219443641413
+    },
+    {
+      "date": "2025-12-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.272619357162
+    },
+    {
+      "date": "2025-12-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.252296974624
+    },
+    {
+      "date": "2025-12-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2003627538504
+    },
+    {
+      "date": "2025-12-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.202455323477
+    },
+    {
+      "date": "2025-12-23",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.360924527601
+    },
+    {
+      "date": "2025-12-30",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3415448741766
+    },
+    {
+      "date": "2026-01-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.4371535699163
+    },
+    {
+      "date": "2026-01-27",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2721097208455
+    },
+    {
+      "date": "2026-01-29",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.249614692791
+    },
+    {
+      "date": "2026-02-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.320341488212
+    },
+    {
+      "date": "2026-02-09",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.294579466684
+    },
+    {
+      "date": "2026-02-10",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.320863282168
+    },
+    {
+      "date": "2026-02-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3544426349165
+    },
+    {
+      "date": "2026-02-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.345502872909
+    },
+    {
+      "date": "2026-02-17",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3087467190333
+    },
+    {
+      "date": "2026-02-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2846293905764
+    },
+    {
+      "date": "2026-02-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.286392510938
+    },
+    {
+      "date": "2026-02-21",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3337550316223
+    },
+    {
+      "date": "2026-02-24",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.316793307261
+    },
+    {
+      "date": "2026-02-25",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3337504624285
+    },
+    {
+      "date": "2026-02-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.3477249477442
+    },
+    {
+      "date": "2026-03-03",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2666333033126
+    },
+    {
+      "date": "2026-03-04",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.26777763156
+    },
+    {
+      "date": "2026-03-05",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.2651047408426
+    },
+    {
+      "date": "2026-03-06",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.285152566543
+    },
+    {
+      "date": "2026-03-11",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.291544802407
+    },
+    {
+      "date": "2026-03-16",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1288.8465813649082
+    },
+    {
+      "date": "2026-03-18",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5539157159858
+    },
+    {
+      "date": "2026-03-19",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5557652253674
+    },
+    {
+      "date": "2026-03-20",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5598441914508
+    },
+    {
+      "date": "2026-03-26",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.4638721982567
+    },
+    {
+      "date": "2026-03-31",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.541378623862
+    },
+    {
+      "date": "2026-04-02",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.5064191370461
+    },
+    {
+      "date": "2026-04-07",
+      "model_name": "llama-4-maverick-17b-128e-instruct",
+      "rating": 1287.4188910587231
+    },
+    {
+      "date": "2026-04-09",
+      "model_name": "muse-spark",
+      "rating": 1472.8134412606678
+    },
+    {
+      "date": "2026-04-10",
+      "model_name": "muse-spark",
+      "rating": 1478.5920873796936
+    },
+    {
+      "date": "2026-04-14",
+      "model_name": "muse-spark",
+      "rating": 1481.167254862183
+    },
+    {
+      "date": "2026-04-17",
+      "model_name": "muse-spark",
+      "rating": 1481.41705524154
+    },
+    {
+      "date": "2026-04-20",
+      "model_name": "muse-spark",
+      "rating": 1478.4444909431013
+    },
+    {
+      "date": "2026-04-22",
+      "model_name": "muse-spark",
+      "rating": 1475.5382197455415
+    },
+    {
+      "date": "2026-04-23",
+      "model_name": "muse-spark",
+      "rating": 1477.3279175652244
+    },
+    {
+      "date": "2026-04-27",
+      "model_name": "muse-spark",
+      "rating": 1474.7815439818755
+    },
+    {
+      "date": "2026-04-29",
+      "model_name": "muse-spark",
+      "rating": 1475.1339598703994
+    },
+    {
+      "date": "2026-04-30",
+      "model_name": "muse-spark",
+      "rating": 1475.9362230005881
+    },
+    {
+      "date": "2026-05-01",
+      "model_name": "muse-spark",
+      "rating": 1476.6959004256084
+    },
+    {
+      "date": "2026-05-06",
+      "model_name": "muse-spark",
+      "rating": 1475.6728554452022
+    },
+    {
+      "date": "2026-05-07",
+      "model_name": "muse-spark",
+      "rating": 1476.002570638424
+    },
+    {
+      "date": "2026-05-12",
+      "model_name": "muse-spark",
+      "rating": 1476.369084496796
+    },
+    {
+      "date": "2026-05-14",
+      "model_name": "muse-spark",
+      "rating": 1475.6817722643996
+    },
+    {
+      "date": "2026-05-18",
+      "model_name": "muse-spark",
+      "rating": 1475.0419321856193
+    },
+    {
+      "date": "2026-05-19",
+      "model_name": "muse-spark",
+      "rating": 1475.0193908940637
+    },
+    {
+      "date": "2026-05-27",
+      "model_name": "muse-spark",
+      "rating": 1474.0831938110816
+    },
+    {
+      "date": "2026-06-03",
+      "model_name": "muse-spark",
+      "rating": 1473.8970846465566
+    },
+    {
+      "date": "2026-06-04",
+      "model_name": "muse-spark",
+      "rating": 1473.886152721535
+    },
+    {
+      "date": "2026-06-05",
+      "model_name": "muse-spark",
+      "rating": 1473.4965517024946
+    },
+    {
+      "date": "2026-06-10",
+      "model_name": "muse-spark",
+      "rating": 1472.1003239950103
+    },
+    {
+      "date": "2026-06-16",
+      "model_name": "muse-spark",
+      "rating": 1472.0189612602355
+    },
+    {
+      "date": "2026-06-25",
+      "model_name": "muse-spark",
+      "rating": 1472.396606630936
+    },
+    {
+      "date": "2026-07-02",
+      "model_name": "muse-spark",
+      "rating": 1472.522206088543
+    },
+    {
+      "date": "2026-07-10",
+      "model_name": "muse-spark-1.1",
+      "rating": 1477.8613493807384
+    },
+    {
+      "date": "2026-07-12",
+      "model_name": "muse-spark-1.1",
+      "rating": 1479.4782779499142
+    },
+    {
+      "date": "2026-07-14",
+      "model_name": "muse-spark-1.1",
+      "rating": 1478.7760062150435
+    },
+    {
+      "date": "2026-07-16",
+      "model_name": "muse-spark-1.1",
+      "rating": 1481.0300494891976
+    },
+    {
+      "date": "2026-07-20",
+      "model_name": "muse-spark-1.1",
+      "rating": 1482.9426030651302
+    },
+    {
+      "date": "2026-07-21",
+      "model_name": "muse-spark-1.1",
+      "rating": 1482.746403060997
+    },
+    {
+      "date": "2026-07-26",
+      "model_name": "muse-spark-1.1",
+      "rating": 1480.3871989971599
+    },
+    {
+      "date": "2026-07-27",
+      "model_name": "muse-spark-1.1",
+      "rating": 1479.076682127853
+    },
+    {
+      "date": "2026-08-02",
+      "model_name": "muse-spark-1.1",
+      "rating": 1477.5435334111787
+    },
+    {
+      "date": "2026-08-06",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.792137725642
+    },
+    {
+      "date": "2026-08-10",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.1903203479544
+    },
+    {
+      "date": "2026-08-11",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.0410962246387
+    },
+    {
+      "date": "2026-08-12",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.2728190318169
+    },
+    {
+      "date": "2026-08-19",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.5624905572286
+    },
+    {
+      "date": "2026-08-21",
+      "model_name": "muse-spark-1.2",
+      "rating": 1487.3676516651792
+    },
+    {
+      "date": "2026-08-27",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.1139786692765
+    },
+    {
+      "date": "2026-09-01",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.4701058817836
+    },
+    {
+      "date": "2026-09-02",
+      "model_name": "muse-spark-1.2",
+      "rating": 1488.8235924115597
+    },
+    {
+      "date": "2026-09-11",
+      "model_name": "muse-spark-1.2",
+      "rating": 1489.3057883267306
+    },
+    {
+      "date": "2026-09-13",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.7405893263447
+    },
+    {
+      "date": "2026-09-25",
+      "model_name": "muse-spark-1.3",
+      "rating": 1490.0082182120964
+    },
+    {
+      "date": "2026-09-30",
+      "model_name": "muse-spark-1.3",
+      "rating": 1490.2269304427268
+    },
+    {
+      "date": "2026-10-02",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.8769068864158
+    },
+    {
+      "date": "2026-10-08",
+      "model_name": "muse-spark-1.3",
+      "rating": 1489.5691717948016
+    },
+    {
+      "date": "2026-10-13",
+      "model_name": "muse-wonder",
+      "rating": 1503.8711863062053
+    },
+    {
+      "date": "2026-10-15",
+      "model_name": "Muse Wonder",
+      "rating": 1500.9554786587114
+    },
+    {
+      "date": "2026-10-20",
+      "model_name": "Muse Wonder",
+      "rating": 1501.6949006218686
+    },
+    {
+      "date": "2026-10-22",
+      "model_name": "Muse Wonder",
+      "rating": 1500.524015074398
+    },
+    {
+      "date": "2026-10-28",
+      "model_name": "Muse Wonder",
+      "rating": 1499.1665529054426
+    },
+    {
+      "date": "2026-11-06",
+      "model_name": "Muse Wonder",
+      "rating": 1505.1195618761026
+    },
+    {
+      "date": "2026-11-08",
+      "model_name": "Muse Wonder",
+      "rating": 1504.2564148335252
+    },
+    {
+      "date": "2026-11-09",
+      "model_name": "Muse Wonder",
+      "rating": 1503.0484713809174
+    },
+    {
+      "date": "2026-11-11",
+      "model_name": "Muse Wonder",
+      "rating": 1502.9696785411802
+    },
+    {
+      "date": "2026-11-18",
+      "model_name": "Muse Wonder",
+      "rating": 1502.5652797794717
+    },
+    {
+      "date": "2026-11-19",
+      "model_name": "Muse Wonder",
+      "rating": 1503.3155733721408
+    },
+    {
+      "date": "2026-11-22",
+      "model_name": "Muse Wonder",
+      "rating": 1503.6619735295121
+    }
+  ],
+  "DeepSeek": [
+    {
+      "date": "2024-02-02",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1081.7333719339758
+    },
+    {
+      "date": "2024-02-15",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.971769484046
+    },
+    {
+      "date": "2024-03-05",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.7936453002458
+    },
+    {
+      "date": "2024-03-07",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.4731751170925
+    },
+    {
+      "date": "2024-03-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1072.945825941898
+    },
+    {
+      "date": "2024-03-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1073.6080001560133
+    },
+    {
+      "date": "2024-03-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1074.857716457415
+    },
+    {
+      "date": "2024-04-03",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.2093846022158
+    },
+    {
+      "date": "2024-04-09",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1078.7571002836094
+    },
+    {
+      "date": "2024-04-10",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.0537921881255
+    },
+    {
+      "date": "2024-04-11",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.3785317264967
+    },
+    {
+      "date": "2024-04-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4518759223365
+    },
+    {
+      "date": "2024-04-18",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4256665494104
+    },
+    {
+      "date": "2024-04-19",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4033354437356
+    },
+    {
+      "date": "2024-04-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.2911944904645
+    },
+    {
+      "date": "2024-04-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.4218215299247
+    },
+    {
+      "date": "2024-05-01",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.7362777221456
+    },
+    {
+      "date": "2024-05-08",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.6555686499069
+    },
+    {
+      "date": "2024-05-15",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.911635716414
+    },
+    {
+      "date": "2024-05-16",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.8833058484033
+    },
+    {
+      "date": "2024-05-19",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1079.9523484282254
+    },
+    {
+      "date": "2024-05-20",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.0700582831812
+    },
+    {
+      "date": "2024-05-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.4653284722267
+    },
+    {
+      "date": "2024-06-02",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.399861937713
+    },
+    {
+      "date": "2024-06-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.464903597377
+    },
+    {
+      "date": "2024-06-11",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.3841400067317
+    },
+    {
+      "date": "2024-06-17",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.4322542919872
+    },
+    {
+      "date": "2024-06-21",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.439828862724
+    },
+    {
+      "date": "2024-06-23",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1080.3554966713987
+    },
+    {
+      "date": "2024-06-26",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9009964944341
+    },
+    {
+      "date": "2024-06-29",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7786632801913
+    },
+    {
+      "date": "2024-07-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1077.3019093146881
+    },
+    {
+      "date": "2024-07-08",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1077.363389989379
+    },
+    {
+      "date": "2024-07-16",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.4881291137137
+    },
+    {
+      "date": "2024-07-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6946383330883
+    },
+    {
+      "date": "2024-07-25",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.5945259388054
+    },
+    {
+      "date": "2024-07-30",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7126032544438
+    },
+    {
+      "date": "2024-07-31",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.66228778292
+    },
+    {
+      "date": "2024-08-01",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.5779095021435
+    },
+    {
+      "date": "2024-08-05",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6964635864765
+    },
+    {
+      "date": "2024-08-06",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.6377111762552
+    },
+    {
+      "date": "2024-08-13",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.8043052164885
+    },
+    {
+      "date": "2024-08-22",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.865539798971
+    },
+    {
+      "date": "2024-08-23",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.8778995460762
+    },
+    {
+      "date": "2024-08-27",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9050893918147
+    },
+    {
+      "date": "2024-08-28",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.9095023495074
+    },
+    {
+      "date": "2024-09-04",
+      "model_name": "deepseek-llm-67b-chat",
+      "rating": 1076.7920515864555
+    },
+    {
+      "date": "2024-09-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1251.1699956569
+    },
+    {
+      "date": "2024-09-17",
+      "model_name": "deepseek-v2.5",
+      "rating": 1247.8048064362995
+    },
+    {
+      "date": "2024-09-27",
+      "model_name": "deepseek-v2.5",
+      "rating": 1251.8165738973762
+    },
+    {
+      "date": "2024-10-07",
+      "model_name": "deepseek-v2.5",
+      "rating": 1252.4203331145022
+    },
+    {
+      "date": "2024-10-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.4616844360507
+    },
+    {
+      "date": "2024-10-23",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.5219487010472
+    },
+    {
+      "date": "2024-10-28",
+      "model_name": "deepseek-v2.5",
+      "rating": 1255.7390923345943
+    },
+    {
+      "date": "2024-11-04",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.477793246961
+    },
+    {
+      "date": "2024-11-12",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7208611201686
+    },
+    {
+      "date": "2024-11-13",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.859741145333
+    },
+    {
+      "date": "2024-11-20",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.4820040121144
+    },
+    {
+      "date": "2024-11-21",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.5383417311511
+    },
+    {
+      "date": "2024-11-22",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.5043055943197
+    },
+    {
+      "date": "2024-12-01",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7442072674917
+    },
+    {
+      "date": "2024-12-05",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.8031311669356
+    },
+    {
+      "date": "2024-12-10",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.772811147203
+    },
+    {
+      "date": "2024-12-15",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7802181536345
+    },
+    {
+      "date": "2024-12-18",
+      "model_name": "deepseek-v2.5",
+      "rating": 1257.7281960358669
+    },
+    {
+      "date": "2024-12-22",
+      "model_name": "deepseek-v2.5-1210",
+      "rating": 1277.9895109990034
+    },
+    {
+      "date": "2024-12-30",
+      "model_name": "deepseek-v3",
+      "rating": 1315.0723047750498
+    },
+    {
+      "date": "2025-01-05",
+      "model_name": "deepseek-v3",
+      "rating": 1318.7278377280381
+    },
+    {
+      "date": "2025-01-15",
+      "model_name": "deepseek-v3",
+      "rating": 1319.436443618939
+    },
+    {
+      "date": "2025-01-19",
+      "model_name": "deepseek-v3",
+      "rating": 1319.6160767180468
+    },
+    {
+      "date": "2025-01-21",
+      "model_name": "deepseek-v3",
+      "rating": 1319.6740048742377
+    },
+    {
+      "date": "2025-01-24",
+      "model_name": "deepseek-r1",
+      "rating": 1356.9995558195956
+    },
+    {
+      "date": "2025-01-28",
+      "model_name": "deepseek-r1",
+      "rating": 1357.653476112198
+    },
+    {
+      "date": "2025-02-03",
+      "model_name": "deepseek-r1",
+      "rating": 1360.7664210738599
+    },
+    {
+      "date": "2025-02-05",
+      "model_name": "deepseek-r1",
+      "rating": 1361.3548521433563
+    },
+    {
+      "date": "2025-02-06",
+      "model_name": "deepseek-r1",
+      "rating": 1361.623644176449
+    },
+    {
+      "date": "2025-02-09",
+      "model_name": "deepseek-r1",
+      "rating": 1361.0206060335531
+    },
+    {
+      "date": "2025-02-11",
+      "model_name": "deepseek-r1",
+      "rating": 1361.3474741831574
+    },
+    {
+      "date": "2025-02-14",
+      "model_name": "deepseek-r1",
+      "rating": 1361.4525375245998
+    },
+    {
+      "date": "2025-02-17",
+      "model_name": "deepseek-r1",
+      "rating": 1361.4706455955147
+    },
+    {
+      "date": "2025-02-21",
+      "model_name": "deepseek-r1",
+      "rating": 1361.8593855228855
+    },
+    {
+      "date": "2025-02-27",
+      "model_name": "deepseek-r1",
+      "rating": 1362.6585823066584
+    },
+    {
+      "date": "2025-03-03",
+      "model_name": "deepseek-r1",
+      "rating": 1362.9151529699084
+    },
+    {
+      "date": "2025-03-11",
+      "model_name": "deepseek-r1",
+      "rating": 1361.0392475602305
+    },
+    {
+      "date": "2025-03-15",
+      "model_name": "deepseek-r1",
+      "rating": 1359.7369863723152
+    },
+    {
+      "date": "2025-03-17",
+      "model_name": "deepseek-r1",
+      "rating": 1359.6880164498286
+    },
+    {
+      "date": "2025-03-20",
+      "model_name": "deepseek-r1",
+      "rating": 1359.7204426544827
+    },
+    {
+      "date": "2025-03-25",
+      "model_name": "deepseek-r1",
+      "rating": 1359.5506201323337
+    },
+    {
+      "date": "2025-03-26",
+      "model_name": "deepseek-r1",
+      "rating": 1359.5173378545483
+    },
+    {
+      "date": "2025-03-30",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1369.8646424774106
+    },
+    {
+      "date": "2025-04-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1369.426506261897
+    },
+    {
+      "date": "2025-04-09",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1370.1261169099669
+    },
+    {
+      "date": "2025-04-16",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1371.8528345602435
+    },
+    {
+      "date": "2025-04-23",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.669867874757
+    },
+    {
+      "date": "2025-05-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1371.879753208273
+    },
+    {
+      "date": "2025-05-06",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.1614175279547
+    },
+    {
+      "date": "2025-05-11",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1372.5954110042665
+    },
+    {
+      "date": "2025-05-19",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1368.5159654935185
+    },
+    {
+      "date": "2025-05-22",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1367.7974715822286
+    },
+    {
+      "date": "2025-06-01",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1374.3895503699039
+    },
+    {
+      "date": "2025-06-03",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1374.4924676387377
+    },
+    {
+      "date": "2025-06-05",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1376.9630912440512
+    },
+    {
+      "date": "2025-06-11",
+      "model_name": "deepseek-v3-0324",
+      "rating": 1382.2705532500108
+    },
+    {
+      "date": "2025-06-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1420.0357454337359
+    },
+    {
+      "date": "2025-06-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1420.8873181957533
+    },
+    {
+      "date": "2025-06-24",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.5072475317088
+    },
+    {
+      "date": "2025-07-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.4270604038245
+    },
+    {
+      "date": "2025-07-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.8097579247376
+    },
+    {
+      "date": "2025-07-15",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.9714498058336
+    },
+    {
+      "date": "2025-07-17",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1423.9478703772425
+    },
+    {
+      "date": "2025-07-25",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.6030991001567
+    },
+    {
+      "date": "2025-07-28",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.2025572354514
+    },
+    {
+      "date": "2025-08-01",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.3372063821914
+    },
+    {
+      "date": "2025-08-04",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1427.1406837153995
+    },
+    {
+      "date": "2025-08-07",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1424.9066889466626
+    },
+    {
+      "date": "2025-08-14",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1426.0135664771171
+    },
+    {
+      "date": "2025-08-18",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.584955383972
+    },
+    {
+      "date": "2025-08-21",
+      "model_name": "deepseek-r1-0528",
+      "rating": 1425.2567519935833
+    },
+    {
+      "date": "2025-08-27",
+      "model_name": "deepseek-v3.1",
+      "rating": 1420.2092259559818
+    },
+    {
+      "date": "2025-08-28",
+      "model_name": "deepseek-v3.1",
+      "rating": 1419.3413351427828
+    },
+    {
+      "date": "2025-09-08",
+      "model_name": "deepseek-v3.1",
+      "rating": 1420.289894972868
+    },
+    {
+      "date": "2025-09-17",
+      "model_name": "deepseek-v3.1",
+      "rating": 1419.5245577700036
+    },
+    {
+      "date": "2025-09-18",
+      "model_name": "deepseek-v3.1",
+      "rating": 1419.724226181262
+    },
+    {
+      "date": "2025-09-30",
+      "model_name": "deepseek-v3.1-terminus",
+      "rating": 1418.8658463126692
+    },
+    {
+      "date": "2025-10-01",
+      "model_name": "deepseek-v3.1-terminus",
+      "rating": 1418.919995113099
+    },
+    {
+      "date": "2025-10-03",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1420.1896259108623
+    },
+    {
+      "date": "2025-10-07",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1418.8671197929632
+    },
+    {
+      "date": "2025-10-16",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1419.992322686824
+    },
+    {
+      "date": "2025-10-17",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1420.152679838938
+    },
+    {
+      "date": "2025-11-05",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1421.4893785975216
+    },
+    {
+      "date": "2025-11-06",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1431.8758943895757
+    },
+    {
+      "date": "2025-11-09",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1428.826405554687
+    },
+    {
+      "date": "2025-11-16",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1429.1864924319843
+    },
+    {
+      "date": "2025-11-17",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1430.1924538323942
+    },
+    {
+      "date": "2025-11-18",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1422.144551975604
+    },
+    {
+      "date": "2025-11-20",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1422.0866147592194
+    },
+    {
+      "date": "2025-11-26",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1425.4873063473558
+    },
+    {
+      "date": "2025-12-01",
+      "model_name": "deepseek-v3.2-exp",
+      "rating": 1423.9668274698388
+    },
+    {
+      "date": "2025-12-04",
+      "model_name": "deepseek-v3.2",
+      "rating": 1414.1198230329662
+    },
+    {
+      "date": "2025-12-05",
+      "model_name": "deepseek-v3.2",
+      "rating": 1416.4650414030314
+    },
+    {
+      "date": "2025-12-08",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.3637772170146
+    },
+    {
+      "date": "2025-12-11",
+      "model_name": "deepseek-v3.2",
+      "rating": 1416.935901984832
+    },
+    {
+      "date": "2025-12-15",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.4278910606745
+    },
+    {
+      "date": "2025-12-16",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.5341914080984
+    },
+    {
+      "date": "2025-12-18",
+      "model_name": "deepseek-v3.2",
+      "rating": 1418.4226006551896
+    },
+    {
+      "date": "2025-12-19",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.367548081314
+    },
+    {
+      "date": "2025-12-21",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.915551619641
+    },
+    {
+      "date": "2025-12-23",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.2476644538915
+    },
+    {
+      "date": "2025-12-30",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.699049358228
+    },
+    {
+      "date": "2026-01-09",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.0213441306769
+    },
+    {
+      "date": "2026-01-27",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.5684176682712
+    },
+    {
+      "date": "2026-01-29",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.6022765527368
+    },
+    {
+      "date": "2026-02-06",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.305588730129
+    },
+    {
+      "date": "2026-02-09",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.945794956874
+    },
+    {
+      "date": "2026-02-10",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.54894365083
+    },
+    {
+      "date": "2026-02-11",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.75000193924
+    },
+    {
+      "date": "2026-02-16",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.6223771178798
+    },
+    {
+      "date": "2026-02-17",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.4904800560823
+    },
+    {
+      "date": "2026-02-19",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.096624469169
+    },
+    {
+      "date": "2026-02-20",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.2586652580608
+    },
+    {
+      "date": "2026-02-21",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.108854829681
+    },
+    {
+      "date": "2026-02-24",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.531865953849
+    },
+    {
+      "date": "2026-02-25",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.32303183582
+    },
+    {
+      "date": "2026-02-26",
+      "model_name": "deepseek-v3.2",
+      "rating": 1419.9453387105286
+    },
+    {
+      "date": "2026-03-03",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.728998199242
+    },
+    {
+      "date": "2026-03-04",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.998266354277
+    },
+    {
+      "date": "2026-03-05",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.8478565438843
+    },
+    {
+      "date": "2026-03-06",
+      "model_name": "deepseek-v3.2",
+      "rating": 1420.7532476520464
+    },
+    {
+      "date": "2026-03-11",
+      "model_name": "deepseek-v3.2",
+      "rating": 1422.8906037833272
+    },
+    {
+      "date": "2026-03-16",
+      "model_name": "deepseek-v3.2",
+      "rating": 1422.023074276568
+    },
+    {
+      "date": "2026-03-18",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.5624975542826
+    },
+    {
+      "date": "2026-03-19",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.5680224852847
+    },
+    {
+      "date": "2026-03-20",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.9575999664387
+    },
+    {
+      "date": "2026-03-26",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.2538405300495
+    },
+    {
+      "date": "2026-03-31",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.2001251644404
+    },
+    {
+      "date": "2026-04-02",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.222187219666
+    },
+    {
+      "date": "2026-04-07",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.5527145264098
+    },
+    {
+      "date": "2026-04-09",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.2917711311866
+    },
+    {
+      "date": "2026-04-10",
+      "model_name": "deepseek-v3.2",
+      "rating": 1422.9210305335992
+    },
+    {
+      "date": "2026-04-14",
+      "model_name": "deepseek-v3.2",
+      "rating": 1422.468592174982
+    },
+    {
+      "date": "2026-04-17",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.2854929913692
+    },
+    {
+      "date": "2026-04-20",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.3116486696345
+    },
+    {
+      "date": "2026-04-22",
+      "model_name": "deepseek-v3.2",
+      "rating": 1423.2986501839248
+    },
+    {
+      "date": "2026-04-23",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1447.183832211532
+    },
+    {
+      "date": "2026-04-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1447.0085566916678
+    },
+    {
+      "date": "2026-04-29",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9240398092804
+    },
+    {
+      "date": "2026-04-30",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.8221130877623
+    },
+    {
+      "date": "2026-05-01",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.669693163658
+    },
+    {
+      "date": "2026-05-06",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9905875587103
+    },
+    {
+      "date": "2026-05-07",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.9845394117513
+    },
+    {
+      "date": "2026-05-12",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.5959563866475
+    },
+    {
+      "date": "2026-05-14",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.3285209346975
+    },
+    {
+      "date": "2026-05-18",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.273587062047
+    },
+    {
+      "date": "2026-05-19",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.181793549347
+    },
+    {
+      "date": "2026-05-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1446.4377494669338
+    },
+    {
+      "date": "2026-06-03",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.5782764258513
+    },
+    {
+      "date": "2026-06-04",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.737223683686
+    },
+    {
+      "date": "2026-06-05",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.3497574719656
+    },
+    {
+      "date": "2026-06-10",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.0754593068586
+    },
+    {
+      "date": "2026-06-16",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1448.28218129088
+    },
+    {
+      "date": "2026-06-25",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.2017886015897
+    },
+    {
+      "date": "2026-07-02",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.9345399461436
+    },
+    {
+      "date": "2026-07-10",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.2518226691113
+    },
+    {
+      "date": "2026-07-12",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.9402645398754
+    },
+    {
+      "date": "2026-07-14",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.5832228548018
+    },
+    {
+      "date": "2026-07-16",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.4447125896445
+    },
+    {
+      "date": "2026-07-20",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.0184444763943
+    },
+    {
+      "date": "2026-07-21",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1449.4941810965029
+    },
+    {
+      "date": "2026-07-26",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.070144159713
+    },
+    {
+      "date": "2026-07-27",
+      "model_name": "deepseek-v4-pro",
+      "rating": 1450.0776443762425
+    },
+    {
+      "date": "2026-08-02",
+      "model_name": "deepseek-v4-pro-high-preview",
+      "rating": 1444.165350372841
+    },
+    {
+      "date": "2026-08-06",
+      "model_name": "deepseek-v4-pro-high-preview",
+      "rating": 1445.4781360240395
+    },
+    {
+      "date": "2026-08-10",
+      "model_name": "deepseek-v4-pro-high-preview",
+      "rating": 1446.0578471170809
+    },
+    {
+      "date": "2026-08-11",
+      "model_name": "deepseek-v4-pro-high-preview",
+      "rating": 1445.6845018201063
+    },
+    {
+      "date": "2026-08-12",
+      "model_name": "deepseek-v4-pro-high-preview",
+      "rating": 1445.502539301411
+    },
+    {
+      "date": "2026-08-19",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1442.6117812890616
+    },
+    {
+      "date": "2026-08-21",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1439.1643609270914
+    },
+    {
+      "date": "2026-08-27",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1441.4994142351811
+    },
+    {
+      "date": "2026-09-01",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1440.1526741997532
+    },
+    {
+      "date": "2026-09-02",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1439.8117306205547
+    },
+    {
+      "date": "2026-09-11",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1442.6701485941892
+    },
+    {
+      "date": "2026-09-13",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1443.9463526493378
+    },
+    {
+      "date": "2026-09-25",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.2591347159573
+    },
+    {
+      "date": "2026-09-30",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.0283787901294
+    },
+    {
+      "date": "2026-10-02",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.147059669966
+    },
+    {
+      "date": "2026-10-08",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.5052600782296
+    },
+    {
+      "date": "2026-10-13",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.3906900271186
+    },
+    {
+      "date": "2026-10-15",
+      "model_name": "deepseek-v4-pro-high-20260813",
+      "rating": 1445.550155825083
+    },
+    {
+      "date": "2026-10-20",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1445.558129330793
+    },
+    {
+      "date": "2026-10-22",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1445.5827574281452
+    },
+    {
+      "date": "2026-10-28",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1446.041560619321
+    },
+    {
+      "date": "2026-11-06",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1445.2177763254376
+    },
+    {
+      "date": "2026-11-08",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.8725487135355
+    },
+    {
+      "date": "2026-11-09",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.9491138023054
+    },
+    {
+      "date": "2026-11-11",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.8613026282296
+    },
+    {
+      "date": "2026-11-18",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.585923047899
+    },
+    {
+      "date": "2026-11-19",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.711203317859
+    },
+    {
+      "date": "2026-11-22",
+      "model_name": "DeepSeek-V4-Pro (20260813)",
+      "rating": 1444.5607293394455
     }
   ]
 };
