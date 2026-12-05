@@ -131,19 +131,36 @@ const LAB_CONFIGS = {
     }
 };
 
+const round = (x, d) => Math.round(x * 10 ** d) / 10 ** d;
+// One data point per line: readable diffs without the size of fully indented JSON.
+const serialize = (data) => '{\n' + Object.entries(data).map(([lab, rows]) =>
+    '  ' + JSON.stringify(lab) + ': [\n' + rows.map(r => '    ' + JSON.stringify(r)).join(',\n') + '\n  ]'
+).join(',\n') + '\n}';
+
 db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
     if (err) throw err;
     
     console.log("Fetching dataset...");
-    const query = `
-        SELECT leaderboard_publish_date as date, model_name, organization, rating
-        FROM '${process.env.ARENA_PARQUET || 'https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text/full-00000-of-00001.parquet?download=true'}'
-        WHERE category = 'overall'
+    // Style-controlled ratings (Arena's default view on arena.ai, corrected for answer length and
+    // formatting) from their first publication (2024-08-28); raw ratings only before that,
+    // flagged `raw` so the page can mark that period. ARENA_SC / ARENA_RAW point at local copies.
+    const HF = 'https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/';
+    const SC = process.env.ARENA_SC || HF + 'text_style_control/full-00000-of-00001.parquet?download=true';
+    const RAW = process.env.ARENA_RAW || HF + 'text/full-00000-of-00001.parquet?download=true';
+    const COLS = `leaderboard_publish_date as date, model_name, organization, rating,
+                  rating_lower as lo, rating_upper as hi, vote_count as votes`;
+    const VALID = `category = 'overall'
           AND leaderboard_publish_date IS NOT NULL
           AND model_name IS NOT NULL
           AND rating IS NOT NULL
-          AND NOT isnan(rating)
-        ORDER BY leaderboard_publish_date ASC
+          AND NOT isnan(rating)`;
+    const query = `
+        WITH sc AS (SELECT ${COLS}, false AS raw FROM '${SC}' WHERE ${VALID}),
+             raw AS (SELECT ${COLS}, true AS raw FROM '${RAW}' WHERE ${VALID})
+        SELECT * FROM sc
+        UNION ALL
+        SELECT * FROM raw WHERE date < (SELECT min(date) FROM sc)
+        ORDER BY date ASC
     `;
     
     db.all(query, (err, res) => {
@@ -286,7 +303,8 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
                 byDate[date].forEach(r => {
                     const key = canonKey(r.model_name);
                     if (!byBase[key] || r.rating > byBase[key].rating) {
-                        byBase[key] = { key: key, name: baseModelName(r.model_name), rating: r.rating };
+                        byBase[key] = { key: key, name: baseModelName(r.model_name), rating: r.rating,
+                                        lo: r.lo, hi: r.hi, votes: r.votes, raw: r.raw };
                     }
                 });
                 let groups = Object.values(byBase);
@@ -300,8 +318,15 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
                 if (best) {
                     // Skip rows identical to the prior one — no information added, just bloat.
                     const last = series[series.length - 1];
-                    if (!last || last.model_name !== best.name || last.rating !== best.rating) {
-                        series.push({ date: date, model_name: best.name, rating: best.rating });
+                    if (!last || last.model_name !== best.name || last.rating !== round(best.rating, 2)) {
+                        const row = {
+                            date: date, model_name: best.name, rating: round(best.rating, 2),
+                            since: firstSeen[best.key]                      // first on the leaderboard
+                        };
+                        if (best.votes > 0) row.votes = Math.round(best.votes);
+                        if (best.lo != null && !isNaN(best.lo)) { row.lo = round(best.lo, 1); row.hi = round(best.hi, 1); }
+                        if (best.raw) row.raw = true;
+                        series.push(row);
                     }
                 }
             }
@@ -345,8 +370,8 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
         // Emit both series sets. `CHART_DATA` aliases the active one (highest-Elo by default); the
         // frontend reassigns it to CHART_DATA_LATEST when the user flips the on-chart mode toggle.
         fs.writeFileSync('data.js',
-            'const CHART_DATA_HIGHEST = ' + JSON.stringify(finalChartData, null, 2) + ';\n' +
-            'const CHART_DATA_LATEST = ' + JSON.stringify(latestChartData, null, 2) + ';\n' +
+            'const CHART_DATA_HIGHEST = ' + serialize(finalChartData) + ';\n' +
+            'const CHART_DATA_LATEST = ' + serialize(latestChartData) + ';\n' +
             'var CHART_DATA = CHART_DATA_HIGHEST;\n');
         console.log("data.js generated successfully.");
     });

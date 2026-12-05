@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arena AI Model Elo History</title>
-    <meta name="description" content="Visualizing AI flagship model degradation and progression over time.">
+    <meta name="description" content="How each AI lab's flagship model has ranked on Arena over time.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
@@ -389,7 +389,7 @@
             <span id="theme-label" class="theme-label">Auto</span>
         </button>
         <h1>Arena AI Model Elo History</h1>
-        <p class="subtitle">Tracking the public Elo lifecycle of flagship AI models over time to reveal potential nerfing.</p>
+        <p class="subtitle">How each AI lab's flagship model has ranked on Arena over time.</p>
     </header>
 
     <main>
@@ -397,52 +397,56 @@
             <button id="show-all-btn">Show All Models</button>
             <div id="chart-container"></div>
             <div id="mode-toggle" role="group" aria-label="Flagship selection mode">
-                <button type="button" class="mode-btn active" data-mode="highest" aria-pressed="true"
-                        title="Each lab's highest-rated flagship at every point in time">Highest Elo</button>
-                <button type="button" class="mode-btn" data-mode="latest" aria-pressed="false"
-                        title="Each lab's most recently released flagship, even when its Elo dipped below a predecessor">Latest release</button>
+                <button type="button" class="mode-btn active" data-mode="latest" aria-pressed="true"
+                        title="Each lab's most recently released flagship, even when it rates below a predecessor">Latest release</button>
+                <button type="button" class="mode-btn" data-mode="highest" aria-pressed="false"
+                        title="Each lab's highest-rated flagship at every point in time, whatever its age">Highest Elo</button>
             </div>
         </div>
 
         <div class="section-stack">
             <section class="intro-grid">
                 <div class="card">
-                    <h2>Why this exists</h2>
-                    <p>AI labs frequently update their models post-launch, and users regularly report perceived "nerfs": excessive quantization (to save compute costs), aggressive censorship, or behavioral degradation. This chart plots each flagship's public Elo lifecycle on one timeline, so any such trend would be visible at a glance.</p>
-                    <p>Data is fetched daily from the official <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset" target="_blank" rel="noopener">Arena AI Leaderboard Dataset</a> on Hugging Face, built from thousands of blind, crowdsourced head-to-head human votes. It's an imperfect lens (see caveats below) but the most consistent long-running signal currently available.</p>
+                    <h2>What this shows</h2>
+                    <p>One line per AI lab, following its flagship model on the Arena leaderboard: who leads, how big each release's jump was, and how labs compare over time.</p>
+                    <p>Data comes daily from the official <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset" target="_blank" rel="noopener">Arena leaderboard dataset</a> on Hugging Face, built from blind head-to-head votes by Arena users. Ratings are Arena's <strong>style-controlled</strong> scores, the default on arena.ai, which correct for answer length and formatting. They start on 2024-08-28; the shaded period before that uses the raw scores.</p>
                 </div>
                 <div class="card">
                     <h2>How the chart works</h2>
-                    <p>Each lab gets exactly <strong>one curve</strong>. The toggle above the chart switches how that curve picks the lab's active model at each point in time.</p>
+                    <p>Each lab gets <strong>one line</strong>. The toggle above the chart chooses which of its flagships that line follows.</p>
                     <ul>
                         <li>Only <strong>flagships</strong> are plotted: each lab's top model tier, never a mid or cheap tier, even one that rates higher (Sonnet, Gemini Flash, GPT Terra, DeepSeek Flash). When a lab adds a new top tier, it takes over that generation (e.g. Claude Fable over Opus 5.x, GPT-6 Astra over GPT-6 Sol).</li>
-                        <li><strong>Highest Elo</strong> (default): tracks the lab's highest-rated flagship, not just the most recently announced one, so an older flagship that still outranks its successor stays on the curve.</li>
-                        <li><strong>Latest release</strong>: tracks the lab's newest flagship instead, even when its Elo dipped below a predecessor (e.g. <code>claude-opus-4-8</code> below <code>4-6</code>) — the clearest view of post-release degradation.</li>
-                        <li>Inference-mode variants (<code>-thinking</code>, <code>-reasoning</code>, <code>-high</code>, <code>(Max)</code>...) are merged into the parent so the curve doesn't flip-flop between modes.</li>
-                        <li>New releases appear as labeled marker points, often with a jump in score.</li>
-                        <li>Downward trends between releases are visible too, but read the caveats below before treating them as proof.</li>
+                        <li><strong>Latest release</strong> (default): the lab's newest flagship, even when it rates below the one before it.</li>
+                        <li><strong>Highest Elo</strong>: the lab's best-rated flagship, which can be an older model.</li>
+                        <li>The shaded band is Arena's confidence interval. Labels show when each model first appeared, and models with fewer than 10,000 votes are marked <em>provisional</em>: their rating still moves.</li>
+                        <li>Effort and thinking variants (<code>-thinking</code>, <code>(High)</code>, <code>(Max)</code>...) count as one model, using the best-rated variant.</li>
                     </ul>
                 </div>
             </section>
 
             <section class="caveats-block">
-                <h3 class="section-heading">Caveats</h3>
+                <h3 class="section-heading">What this can't tell you</h3>
                 <div class="caveats-grid">
                     <div class="card caveat-card">
                         <span class="caveat-number">01</span>
-                        <h2>Web UIs vs. API</h2>
-                        <p>Arena tests models via API endpoints, i.e. the "raw" model. Consumer chat interfaces (gemini.com, chatgpt.com, etc.) add system prompts, safety filters, and UI wrappers not present in the raw API, and providers may silently switch to <strong>quantized (lower-precision)</strong> versions under load. Perceived "nerfing" in those products may not show up here.</p>
+                        <h2>Whether a model got "nerfed"</h2>
+                        <p>Each rating is fitted on every vote a model has received since launch. Claude Opus 4.6 had about 2,800 votes when first listed and 89,000 nine months later, so a change in the model months after launch barely moves its rating. A flat line does not prove a model is unchanged, and a dip is not proof that it got worse.</p>
                     </div>
                     <div class="card caveat-card">
                         <span class="caveat-number">02</span>
-                        <h2>Elo is relative</h2>
-                        <p>Ratings shift against the rest of the leaderboard. When stronger models enter (or peers improve), an unchanged model's Elo can drift down anyway; conversely, if every model regresses in parallel, Elo won't reveal it. A fixed-benchmark longitudinal dataset would be cleaner, but no such public archive seems to exist.</p>
+                        <h2>What the apps serve</h2>
+                        <p>Arena calls the providers' APIs, often pinned to a dated model version. Consumer apps (chatgpt.com, gemini.google.com, claude.ai...) add system prompts and can change thinking effort, routing or quantization without notice. None of that reaches this chart.</p>
+                    </div>
+                    <div class="card caveat-card">
+                        <span class="caveat-number">03</span>
+                        <h2>Absolute quality</h2>
+                        <p>Ratings are relative: an unchanged model drifts down as stronger ones join, and the mix of voters and prompts changes over time. They measure which chat answer people prefer, not coding, agent or long-task ability, where a lower-rated model can be the better one.</p>
                     </div>
                 </div>
             </section>
 
             <section class="related-band">
-                <p><strong>Related:</strong> for a Claude-only view, <a href="https://marginlab.ai/trackers/claude-code/" target="_blank" rel="noopener">marginlab.ai's Claude Code tracker</a> follows Claude specifically and can surface signals an Arena-wide Elo view misses. <a href="https://github.com/mayerwin/AI-Arena-History" target="_blank" rel="noopener"><strong>PRs welcome</strong></a> for web-interface evaluations or other longitudinal trackers worth linking.</p>
+                <p><strong>Looking for degradation tracking?</strong> That needs the same fixed tests re-run on a schedule against the live model. <a href="https://github.com/ninjahawk/livenerf" target="_blank" rel="noopener">Livenerf</a> runs a frozen question panel daily against Claude, and <a href="https://marginlab.ai/trackers/claude-code/" target="_blank" rel="noopener">marginlab.ai's Claude Code tracker</a> follows Claude Code's performance over time. <a href="https://github.com/mayerwin/AI-Arena-History" target="_blank" rel="noopener"><strong>PRs welcome</strong></a> for other trackers worth linking.</p>
             </section>
         </div>
     </main>
@@ -463,7 +467,41 @@
         let labRank = {};
         let clickedSeries = new Set();
         let hoveredSeries = null;
-        let flagshipMode = 'highest'; // 'highest' (top-rated flagship) | 'latest' (newest release)
+        let flagshipMode = 'latest'; // 'latest' (newest release, default) | 'highest' (top-rated flagship)
+        const PROVISIONAL_VOTES = 10000;  // below this, a model's rating is still settling
+
+        function fmtMonth(iso) {
+            if (!iso) return '';
+            const d = new Date(iso + 'T00:00:00Z');
+            return isNaN(d.getTime()) ? '' : d.toLocaleDateString(undefined, { month: 'short', year: 'numeric', timeZone: 'UTC' });
+        }
+        function isProvisional(row) {
+            return row && typeof row.votes === 'number' && row.votes < PROVISIONAL_VOTES;
+        }
+        // First date with style-controlled ratings (earlier points are raw scores).
+        function styleControlStart(data) {
+            let start = null;
+            Object.keys(data).forEach(function(lab) {
+                (data[lab] || []).forEach(function(r) {
+                    if (!r.raw && (start === null || r.date < start)) start = r.date;
+                });
+            });
+            return start;
+        }
+        // Confidence band: an invisible lower line plus a stacked, filled (upper - lower) line.
+        function makeBandSeries(lab, rows, opacity) {
+            const lo = rows.map(function(r) { return [r.date, r.lo != null ? r.lo : '-']; });
+            const width = rows.map(function(r) { return [r.date, r.lo != null ? r.hi - r.lo : '-']; });
+            const common = {
+                type: 'line', smooth: 0.2, symbol: 'none', silent: true, stack: lab + '|band',
+                tooltip: { show: false }, z: 1, lineStyle: { opacity: 0, width: 0 }
+            };
+            return [
+                Object.assign({ name: lab + '|lo', data: lo }, common),
+                Object.assign({ name: lab + '|band', data: width,
+                                areaStyle: { color: labColors[lab], opacity: 0.13 * opacity } }, common)
+            ];
+        }
         let currentMaxDate = Infinity;
         let currentTheme = 'dark';
         let resizeObserver = null;
@@ -649,6 +687,7 @@
                 const point = {
                     value: [row.date, row.rating],
                     modelName: row.model_name,
+                    row: row,
                     symbolSize: 0,
                     symbol: 'circle'
                 };
@@ -872,7 +911,8 @@
                 return {
                     lab: lab,
                     displayName: getDisplayName(lab),
-                    modelName: row.model_name,
+                    modelName: row.model_name + (row.since ? ' · since ' + fmtMonth(row.since) : '') +
+                               (isProvisional(row) ? ' · provisional' : ''),
                     anchorX: pixel[0],
                     anchorY: pixel[1],
                     color: labColors[lab],
@@ -1060,15 +1100,19 @@
                 opacityMap[lab] = isDimmed ? 0.1 : 1;
             });
 
-            const seriesUpdates = Object.keys(CHART_DATA).map(function(lab) {
+            const seriesUpdates = [];
+            Object.keys(CHART_DATA).forEach(function(lab) {
                 const opacity = opacityMap[lab];
                 const rows = CHART_DATA[lab];
-                return {
+                seriesUpdates.push({
                     name: lab,
                     lineStyle: { width: 3, opacity: opacity },
                     itemStyle: { color: labColors[lab], opacity: opacity },
                     data: makeSeriesData(lab, rows, opacity, isDark)
-                };
+                });
+                // Bands: only for highlighted labs once any is hovered/selected, to keep it readable.
+                const bandOpacity = activeSet.size > 0 ? (activeSet.has(lab) ? 1 : 0) : 1;
+                seriesUpdates.push({ name: lab + '|band', areaStyle: { color: labColors[lab], opacity: 0.13 * bandOpacity } });
             });
 
             const gridRect = getGridRect();
@@ -1184,11 +1228,13 @@
             // Bake initial opacities from clickedSeries so a preselected lab doesn't flash all
             // curves at full opacity before updateInteraction's first run dims the others.
             const initialActive = new Set(clickedSeries);
+            const bandSeries = [];
             const series = Object.keys(data).map(function(lab) {
                 const rows = data[lab];
                 const isActive = initialActive.has(lab);
                 const isDimmed = initialActive.size > 0 && !isActive;
                 const opacity = isDimmed ? 0.1 : 1;
+                Array.prototype.push.apply(bandSeries, makeBandSeries(lab, rows, opacity));
                 return {
                     name: lab,
                     type: 'line',
@@ -1202,6 +1248,21 @@
                     z: 2
                 };
             });
+
+            const scStart = styleControlStart(data);
+            if (scStart) {
+                bandSeries.push({
+                    name: '|raw-period', type: 'line', data: [], silent: true,
+                    markArea: {
+                        silent: true,
+                        itemStyle: { color: isDark ? 'rgba(148, 163, 184, 0.08)' : 'rgba(100, 116, 139, 0.08)' },
+                        label: { show: true, position: 'insideTop', fontFamily: 'Outfit', fontSize: 10,
+                                 color: isDark ? '#9ca3af' : '#64748b', formatter: 'Raw scores (before style control)' },
+                        data: [[{ xAxis: 'min' }, { xAxis: scStart }]]
+                    }
+                });
+            }
+            const allSeries = series.concat(bandSeries);
 
             const portrait = isMobilePortrait();
 
@@ -1219,10 +1280,16 @@
                         const date = new Date(params.value[0]).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
                         const model = (params.data && params.data.modelName) || '';
                         const rating = typeof params.value[1] === 'number' ? params.value[1].toFixed(1) : params.value[1];
-                        return '<div style="font-weight:bold;color:' + params.color + ';margin-bottom:4px;">' + params.seriesName + '</div>' +
-                               '<div>Model: ' + model + '</div>' +
-                               '<div>Date: ' + date + '</div>' +
-                               '<div>Elo: ' + rating + '</div>';
+                        const row = (params.data && params.data.row) || {};
+                        let html = '<div style="font-weight:bold;color:' + params.color + ';margin-bottom:4px;">' + getDisplayName(params.seriesName) + '</div>' +
+                                   '<div>Model: ' + model + '</div>' +
+                                   (row.since ? '<div>On Arena since: ' + fmtMonth(row.since) + '</div>' : '') +
+                                   '<div>Date: ' + date + '</div>' +
+                                   '<div>Elo: ' + rating + (row.lo != null ? ' (' + Math.round(row.lo) + '–' + Math.round(row.hi) + ')' : '') + '</div>';
+                        if (typeof row.votes === 'number') html += '<div>Votes: ' + row.votes.toLocaleString() + '</div>';
+                        if (isProvisional(row)) html += '<div style="opacity:0.8">Provisional: under ' + PROVISIONAL_VOTES.toLocaleString() + ' votes</div>';
+                        if (row.raw) html += '<div style="opacity:0.8">Raw score (before style control)</div>';
+                        return html;
                     }
                 },
                 legend: { show: false },
@@ -1257,7 +1324,7 @@
                     }
                 },
                 dataZoom: getCurrentDataZoom(isDark, preservedZoom),
-                series: series
+                series: allSeries
             };
 
             myChart.setOption(option, true);
@@ -1354,7 +1421,7 @@
             }
 
             try {
-                const saved = localStorage.getItem('flagship-mode');
+                const saved = localStorage.getItem('flagship-mode-v2');
                 if (saved === 'latest' || saved === 'highest') flagshipMode = saved;
             } catch (e) { /* ignore */ }
             if (flagshipMode === 'latest' && !hasLatest) flagshipMode = 'highest';
@@ -1411,7 +1478,7 @@
                 if (mode !== 'highest' && mode !== 'latest') return;
                 if (mode === flagshipMode) return;
                 flagshipMode = mode;
-                try { localStorage.setItem('flagship-mode', mode); } catch (e) { /* ignore */ }
+                try { localStorage.setItem('flagship-mode-v2', mode); } catch (e) { /* ignore */ }
                 CHART_DATA = dataForMode(mode);
                 cleanData(CHART_DATA);
                 computeLabRank();

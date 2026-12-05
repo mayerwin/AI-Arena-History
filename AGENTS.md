@@ -1,7 +1,11 @@
 # Agent Instructions
 
 ## Purpose
-This repository visualizes the Elo trajectory and flagship progression of major AI labs on the Arena AI Leaderboard. It tracks a single continuum (curve) per lab, and the frontend lets the viewer pick **how** that curve chooses the lab's active model at each date (see *Two selection modes* below).
+This repository shows how each major AI lab's flagship model has ranked on the Arena leaderboard over time. It tracks a single continuum (curve) per lab, and the frontend lets the viewer pick **how** that curve chooses the lab's active model at each date (see *Two selection modes* below).
+
+**It is not a nerf detector** (Erwin, 2026-12-04). Arena ratings are fitted on every vote since a model's launch (Opus 4.6: about 2,800 votes when first listed, 89,000 nine months later), so later changes barely move them; Arena also calls pinned API versions, not the consumer apps. Never word the page, README or posts as if dips prove degradation; point to fixed-test trackers (Livenerf, marginlab) for that.
+
+**Data:** Arena's style-controlled ratings (`text_style_control`, the arena.ai default) from 2024-08-28; raw `text` ratings only before that, flagged `raw: true` and shaded on the chart. Each data point carries `since` (first date on the leaderboard), `votes`, and `lo`/`hi` (Arena's confidence interval); the page marks models under 10,000 votes as provisional.
 
 ## The Challenge: Identifying Flagship Models
 With many models appearing on the leaderboard (e.g., test versions, small-parameter versions, quantized variants), we must reliably identify the **flagship** models for each major lab (OpenAI, Anthropic, Google, Meta, DeepSeek, Qwen, Mistral, xAI, Moonshot, Zhipu/Z.ai). **Flagship means the lab's top model tier**, never a mid or cheap tier, even when one rates higher (Sonnet, Gemini Flash, GPT Terra, DeepSeek Flash, Mistral Medium once Large exists). Erwin, 2026-12-04: the whole timeline must always represent flagship models.
@@ -20,10 +24,10 @@ Two shared helpers shape the curve:
 
 ## Two selection modes
 `update_data.js` emits **two** datasets, built with two different `pick` functions:
-- **`CHART_DATA_HIGHEST`** (default) uses `pickHighestElo` — the highest-rated flagship present on each date (an older flagship that still outranks its successor stays on the curve).
-- **`CHART_DATA_LATEST`** uses `pickLatestRelease` — the most recently introduced flagship present on each date, surfacing Elo regressions when a newer flagship ranks below its predecessor.
+- **`CHART_DATA_HIGHEST`** uses `pickHighestElo` — the highest-rated flagship present on each date (an older flagship that still outranks its successor stays on the curve).
+- **`CHART_DATA_LATEST`** (default on the page) uses `pickLatestRelease` — the most recently introduced flagship present on each date, even when it rates below its predecessor.
 
-`var CHART_DATA = CHART_DATA_HIGHEST` is the active alias; the on-chart toggle in `index.html` reassigns it. Both datasets share the same lab keys/order.
+`var CHART_DATA = CHART_DATA_HIGHEST` is the alias in `data.js`; `index.html` starts on "Latest release" (saved choice key `flagship-mode-v2`) and the toggle reassigns it. Both datasets share the same lab keys/order.
 
 ## When Things Go Wrong
 If a lab releases a new naming convention (e.g., Anthropic ships "Claude 5 Pinnacle" instead of "Opus"), or a new lab/model line should be tracked, the heuristics in `update_data.js` might miss it.
@@ -33,7 +37,7 @@ If a lab releases a new naming convention (e.g., Anthropic ships "Claude 5 Pinna
 2. **New flagship name, existing lab:** add the token (e.g. `n.includes('pinnacle')`) to that lab's `isFlagship`, still excluding smaller/distilled tiers (e.g. `!n.includes('haiku')`).
 3. **New top tier:** if the new model sits above an existing flagship line (as Fable did over Opus), give it a higher `rank` in the lab's `tier`, with the same `gen` as the models it replaces.
 4. **Brand-new lab:** add a `LAB_CONFIGS` entry (`orgMatch`, `isFlagship`, optional `tier`), then wire the new lab key into `index.html` — it needs an entry in `labColors` (or its line renders with no color) and, if the legend should show a parent-lab name, in `LAB_DISPLAY` (e.g. `Qwen → Alibaba`, `GLM → Z.ai`).
-5. Regenerate and sanity-check: the daily workflow does this automatically. Locally, `ARENA_PARQUET=<local copy of the parquet> node update_data.js` avoids re-downloading; list each lab's model transitions in both modes and check every step is a flagship.
+5. Regenerate and sanity-check: the daily workflow does this automatically. Locally, `ARENA_SC=<style-control parquet> ARENA_RAW=<raw parquet> node update_data.js` avoids re-downloading; list each lab's model transitions in both modes and check every step is a flagship.
 
 ## Using Basic Agents in GitHub Workflows
 Yes, **GitHub Actions can utilize basic agents (LLMs)**! You do not need a massive model (like GPT-4 or Claude 3.5 Sonnet) for data mapping tasks. A basic or cheaper LLM (like GPT-4o-mini or Claude Haiku) is perfectly capable of maintaining this mapping.
