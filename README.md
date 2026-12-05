@@ -28,7 +28,7 @@ Each lab gets exactly **one curve**. A toggle at the **top-right of the chart** 
 
 Common to both modes:
 
-- **Inference modes merged.** Variants suffixed `-thinking`, `-reasoning`, `-high`, etc. are merged into their parent so the curve doesn't flip-flop between modes.
+- **Inference modes merged.** Variants tagged `-thinking`, `-reasoning`, `-high`, `(Max)`, etc. are merged into their parent so the curve doesn't flip-flop between modes.
 - **New releases** appear as labeled marker points, often with a jump in score.
 - **Possible degradation.** Downward trends between releases are visible too, but read Caveat 2 before treating them as proof: a drop can also reflect stronger competitors entering the leaderboard rather than the model itself changing.
 

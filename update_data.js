@@ -8,21 +8,29 @@ const LAB_CONFIGS = {
         orgMatch: ['openai'],
         isFlagship: (name) => {
             const n = name.toLowerCase();
-            return (n.includes('gpt-4') || n.includes('gpt-5') || n.includes('o1') || n.includes('o3') || n.includes('o4'))
-                && !n.includes('mini') && !n.includes('nano') && !n.includes('lite');
+            const m = n.match(/gpt-(\d+)/);   // gpt-4, gpt-5, gpt-6... (not gpt-3.5, not gpt-oss)
+            return ((m && +m[1] >= 4) || n.includes('o1') || n.includes('o3') || n.includes('o4'))
+                && !n.includes('mini') && !n.includes('nano') && !n.includes('lite')
+                && !n.includes('luna');      // GPT-5.6/6.x entry tier (Astra > Sol > Terra > Luna)
         },
-        // "Latest release" mode only: drop the fast ('instant') and chat-tuned variants so the
-        // newest-by-date pick stays on the core reasoning flagship (e.g. gpt-5.5, not gpt-5.5-instant).
+        // "Latest release" mode only: drop the fast ('instant'), chat-tuned and mid-tier ('terra')
+        // variants so the newest-by-date pick stays on the core flagship (e.g. gpt-5.5, not gpt-5.5-instant).
+        // From GPT-6 on, Astra is the top tier above Sol, so only Astra counts there.
         flagshipLine: (name) => {
             const n = name.toLowerCase();
-            return !n.includes('instant') && !n.includes('chat');
+            const m = n.match(/gpt-(\d+)/);
+            if (m && +m[1] >= 6 && !n.includes('astra')) return false;
+            return !n.includes('instant') && !n.includes('chat') && !n.includes('terra');
         }
     },
     'Google': {
         orgMatch: ['google'],
         isFlagship: (name) => {
             const n = name.toLowerCase();
-            return (n.includes('pro') || n.includes('ultra') || n.includes('advanced')) 
+            // Gemini 4+ drops Pro/Flash for element names: Carbon, Argon, Neon are flagship-class,
+            // Hydrogen is the cheap/fast default (the old Flash role).
+            const gen4 = /gemini[\s-](?:[4-9]|\d\d)\b/.test(n) && !n.includes('hydrogen');
+            return (gen4 || n.includes('pro') || n.includes('ultra') || n.includes('advanced'))
                 && !n.includes('flash') && !n.includes('lite') && !n.includes('nano') && !n.includes('8b');
         }
     },
@@ -40,7 +48,7 @@ const LAB_CONFIGS = {
         orgMatch: ['xai'],
         isFlagship: (name) => {
             const n = name.toLowerCase();
-            return n.includes('grok') && !n.includes('mini');
+            return n.includes('grok') && !n.includes('mini') && !n.includes('fast');
         }
     },
     'Qwen': {
@@ -74,7 +82,7 @@ const LAB_CONFIGS = {
                 && !n.includes('chatglm')  // legacy 6B-class ChatGLM
                 && !n.includes('air')      // lightweight/distilled tier
                 && !n.includes('flash')    // fast/small tier
-                && !n.endsWith('v')        // vision variants (e.g. glm-4.6v)
+                && !/\dv\b/.test(n)        // vision variants (e.g. glm-4.6v, glm-5v-turbo)
                 && !/-\d+b\b/.test(n);      // explicit small param counts (e.g. -9b)
         }
     }
@@ -86,7 +94,7 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
     console.log("Fetching dataset...");
     const query = `
         SELECT leaderboard_publish_date as date, model_name, organization, rating
-        FROM 'https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text/full-00000-of-00001.parquet?download=true'
+        FROM '${process.env.ARENA_PARQUET || 'https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text/full-00000-of-00001.parquet?download=true'}'
         WHERE category = 'overall'
           AND leaderboard_publish_date IS NOT NULL
           AND model_name IS NOT NULL
@@ -131,16 +139,66 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
         // -high / -medium / -low are OpenAI reasoning-effort tags; we only strip them when the
         // name follows OpenAI's identifier shape (gpt-*, o<digit>-*) to avoid mangling unrelated
         // product names like `mistral-medium`.
+        //
+        // Since 2026-10-15 the dataset uses display names ("Claude Opus 4.6 (High)") instead of
+        // ids ("claude-opus-4-6-high"); the effort / thinking tag now sits in parentheses.
+        // An effort / inference-mode word, unless it is part of the product name for that lab
+        // ("Qwen3.8-Max", "Mistral Medium").
+        const EFFORT_WORD = /^(?:thinking|reasoning|no-thinking|x?high|medium|low|minimal|max|latest|\d+k)$/i;
+        function isEffort(word, name) {
+            const w = word.toLowerCase();
+            if (w === 'max' && /qwen/i.test(name)) return false;
+            if (w === 'medium' && /mistral/i.test(name)) return false;
+            return EFFORT_WORD.test(w) || /^(?:thinking|reasoning)/.test(w);   // "Thinking 16K", "thinking-minimal"
+        }
+        // Since 2026-10-15 the dataset uses display names ("Claude Opus 4.6 (High)") instead of
+        // ids ("claude-opus-4-6-high"): the effort tag moved into parentheses next to dates
+        // ("(High, 32K, 20251101)", "(Reasoning, 0309)"). Keep the parts that are not effort tags.
+        function dropEffortParens(name) {
+            return name.replace(/\s*\(([^)]*)\)/g, (m, inner) => {
+                const keep = inner.split(',').map(p => p.trim()).filter(p => p && !isEffort(p, name));
+                return keep.length ? ` (${keep.join(', ')})` : '';
+            }).trim();
+        }
         function baseModelName(name) {
             if (!name) return name;
-            let n = name;
-            n = n.replace(/-thinking(?:-\d+k)?$/i, '');
-            n = n.replace(/-(?:fast-)?reasoning(?:-\d+)?$/i, '');
-            if (/^(?:gpt-|o\d)/i.test(n)) {
-                n = n.replace(/-(?:high|medium|low)$/i, '');
-            }
+            let n = dropEffortParens(name), prev;
+            do {
+                prev = n;
+                n = n.replace(/-(?:fast-)?reasoning(?:-\d+)?$/i, '').replace(/-no-thinking$/i, '');
+                const m = n.match(/-([a-z0-9]+)$/i);
+                if (m && isEffort(m[1], n)) n = n.slice(0, -m[0].length);
+            } while (n !== prev);
             return n;
         }
+
+        // Identity key that is the same for a model's old id and its new display name, and for
+        // all its effort / thinking variants (e.g. "claude-opus-4-5-20251101-thinking-32k" and
+        // "Claude Opus 4.5 (High, 32K, 20251101)" -> "claudeopus4520251101"). Used to group
+        // variants and to date a model's first appearance across the renaming.
+        function canonKey(name) {
+            let n = dropEffortParens(name).toLowerCase().replace(/[()]/g, ' ').trim();
+            n = n.replace(/[\s._,]+/g, '-').replace(/-+$/, '');
+            let prev;
+            do {
+                prev = n;
+                n = n.replace(/-no-thinking$/, '');
+                const m = n.match(/-([a-z0-9]+)$/);
+                if (m && isEffort(m[1], n)) n = n.slice(0, -m[0].length);
+            } while (n !== prev);
+            return n.replace(/-/g, '');
+        }
+
+        // On 2026-10-15/20 every model was republished under its display name. Where canonKey
+        // can't link the two spellings (e.g. "kimi-k2-0905-preview" vs "Kimi K2 Preview (0905)",
+        // "mistral-medium-2508" vs "Mistral Medium 3.1 (2508)"), match a name that first appears
+        // in that window to an older id that stopped appearing before it did, when one's word set
+        // contains the other's and their ratings agree.
+        const RENAME_FROM = '2026-10-15', RENAME_TO = '2026-10-20';
+        function nameTokens(name) {
+            return new Set(name.toLowerCase().split(/[^a-z0-9.]+/).filter(t => t && !isEffort(t, name)));
+        }
+        const isSubset = (a, b) => [...a].every(t => b.has(t));
 
         // Build a single per-lab continuum. `pick(groups, firstSeen)` chooses the active base among
         // the flagship-eligible models present on each date; the two pickers below give the two modes.
@@ -153,21 +211,39 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
 
             const sortedDates = Object.keys(byDate).sort();
 
-            // Earliest date each base model appears (used by the "latest release" picker).
-            const firstSeen = {};
+            // Earliest date each model appears, by canonical key (used by the "latest release" picker).
+            const firstSeen = {}, info = {};
             sortedDates.forEach(date => byDate[date].forEach(r => {
-                const base = baseModelName(r.model_name);
-                if (!(base in firstSeen)) firstSeen[base] = date; // dates iterated ascending
+                const key = canonKey(r.model_name);
+                if (!(key in firstSeen)) {                      // dates iterated ascending
+                    firstSeen[key] = date;
+                    info[key] = { tokens: nameTokens(r.model_name), firstRating: r.rating };
+                }
+                info[key].last = date;
+                info[key].lastRating = r.rating;
             }));
+            const claimed = new Set();
+            Object.keys(firstSeen)
+                .filter(k => firstSeen[k] >= RENAME_FROM && firstSeen[k] <= RENAME_TO)
+                .forEach(k => {
+                    let best = null, bestGap = 15;   // Elo points
+                    for (const o of Object.keys(firstSeen)) {
+                        if (claimed.has(o) || info[o].last >= firstSeen[k] || firstSeen[o] >= RENAME_FROM) continue;
+                        if (!isSubset(info[o].tokens, info[k].tokens) && !isSubset(info[k].tokens, info[o].tokens)) continue;
+                        const gap = Math.abs(info[o].lastRating - info[k].firstRating);
+                        if (gap < bestGap) { best = o; bestGap = gap; }
+                    }
+                    if (best) { claimed.add(best); firstSeen[k] = firstSeen[best]; }
+                });
 
             const series = [];
             for (const date of sortedDates) {
-                // Group records by base name; keep the best variant per base.
+                // Group records by canonical key; keep the best variant per model.
                 const byBase = {};
                 byDate[date].forEach(r => {
-                    const base = baseModelName(r.model_name);
-                    if (!byBase[base] || r.rating > byBase[base].rating) {
-                        byBase[base] = { name: base, rating: r.rating };
+                    const key = canonKey(r.model_name);
+                    if (!byBase[key] || r.rating > byBase[key].rating) {
+                        byBase[key] = { key: key, name: baseModelName(r.model_name), rating: r.rating };
                     }
                 });
                 const best = pick(Object.values(byBase), firstSeen);
@@ -199,7 +275,7 @@ db.exec("INSTALL httpfs; LOAD httpfs;", (err) => {
             let best = null;
             for (const g of groups) {
                 if (!best) { best = g; continue; }
-                const fg = firstSeen[g.name], fb = firstSeen[best.name];
+                const fg = firstSeen[g.key], fb = firstSeen[best.key];
                 if (fg > fb || (fg === fb && g.rating > best.rating)) best = g;
             }
             return best;

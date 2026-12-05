@@ -242,27 +242,27 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2024-08-22",
-      "model_name": "chatgpt-4o-latest",
+      "model_name": "chatgpt-4o",
       "rating": 1316.7861206214911
     },
     {
       "date": "2024-08-23",
-      "model_name": "chatgpt-4o-latest",
+      "model_name": "chatgpt-4o",
       "rating": 1316.8023351337524
     },
     {
       "date": "2024-08-27",
-      "model_name": "chatgpt-4o-latest",
+      "model_name": "chatgpt-4o",
       "rating": 1316.1231754354546
     },
     {
       "date": "2024-08-28",
-      "model_name": "chatgpt-4o-latest",
+      "model_name": "chatgpt-4o",
       "rating": 1316.1559008799543
     },
     {
       "date": "2024-09-04",
-      "model_name": "chatgpt-4o-latest",
+      "model_name": "chatgpt-4o",
       "rating": 1315.6201862465268
     },
     {
@@ -1172,52 +1172,52 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-10-20",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.3531520551614
     },
     {
       "date": "2026-10-22",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.521595977525
     },
     {
       "date": "2026-10-28",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.5686765564028
     },
     {
       "date": "2026-11-06",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.4245164694507
     },
     {
       "date": "2026-11-08",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.1078282567403
     },
     {
       "date": "2026-11-09",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.1840548978962
     },
     {
       "date": "2026-11-11",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.1466425995563
     },
     {
       "date": "2026-11-18",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1471.0263329163326
     },
     {
       "date": "2026-11-19",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1470.8881882912563
     },
     {
       "date": "2026-11-22",
-      "model_name": "GPT-5.5 (High)",
+      "model_name": "GPT-5.5",
       "rating": 1470.9784998199061
     }
   ],
@@ -2364,78 +2364,78 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-09-30",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.1536088054595
+      "model_name": "gemini-4-argon",
+      "rating": 1533.0887688463727
     },
     {
       "date": "2026-10-02",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.2178536734543
+      "model_name": "gemini-4-argon",
+      "rating": 1533.4609832971757
     },
     {
       "date": "2026-10-08",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.5347251523401
+      "model_name": "gemini-4-argon",
+      "rating": 1533.8551230242795
     },
     {
       "date": "2026-10-13",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.320882531884
+      "model_name": "gemini-4-argon",
+      "rating": 1533.2387792498728
     },
     {
       "date": "2026-10-15",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.1516865475448
+      "model_name": "Gemini 4 Argon",
+      "rating": 1532.3375436695164
     },
     {
       "date": "2026-10-20",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.065736470125
+      "model_name": "Gemini 4 Argon",
+      "rating": 1532.3049251071352
     },
     {
       "date": "2026-10-22",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.2323298033084
+      "model_name": "Gemini 4 Argon",
+      "rating": 1525.7265988779627
     },
     {
       "date": "2026-10-28",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.106155285645
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1540.042092301771
     },
     {
       "date": "2026-11-06",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.03117267829
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1539.077948051864
     },
     {
       "date": "2026-11-08",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.0886475362138
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.9225817731053
     },
     {
       "date": "2026-11-09",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1479.9928559278965
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.2768191996465
     },
     {
       "date": "2026-11-11",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.0628067665934
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.3770199723876
     },
     {
       "date": "2026-11-18",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.1431939074223
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.2356025956585
     },
     {
       "date": "2026-11-19",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.085619154786
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1539.3081974827726
     },
     {
       "date": "2026-11-22",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.0053904777624
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.8733656178997
     }
   ],
   "Anthropic": [
@@ -3466,152 +3466,152 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-07-26",
-      "model_name": "claude-opus-5-high",
+      "model_name": "claude-opus-5",
       "rating": 1505.9987402903253
     },
     {
       "date": "2026-07-27",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1511.5966036132436
     },
     {
       "date": "2026-08-02",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.2592252461232
     },
     {
       "date": "2026-08-06",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1505.6687477416358
     },
     {
       "date": "2026-08-10",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.79465292019
     },
     {
       "date": "2026-08-11",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.0628755705427
     },
     {
       "date": "2026-08-12",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.7846352769857
     },
     {
       "date": "2026-08-19",
-      "model_name": "claude-opus-5-high",
+      "model_name": "claude-opus-5",
       "rating": 1505.09747419529
     },
     {
       "date": "2026-08-21",
-      "model_name": "claude-opus-5-high",
+      "model_name": "claude-opus-5",
       "rating": 1504.2025661543232
     },
     {
       "date": "2026-08-27",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1504.746936752586
     },
     {
       "date": "2026-09-01",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1504.9649479357804
     },
     {
       "date": "2026-09-02",
-      "model_name": "claude-fable-5.1-max",
+      "model_name": "claude-fable-5.1",
       "rating": 1513.6991395858593
     },
     {
       "date": "2026-09-11",
-      "model_name": "claude-fable-5.1-max",
+      "model_name": "claude-fable-5.1",
       "rating": 1510.4631272211782
     },
     {
       "date": "2026-09-13",
-      "model_name": "claude-fable-5.1-max",
+      "model_name": "claude-fable-5.1",
       "rating": 1507.5817496991563
     },
     {
       "date": "2026-09-25",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1517.7921223112396
     },
     {
       "date": "2026-09-30",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1511.952359638075
     },
     {
       "date": "2026-10-02",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1511.6842591617774
     },
     {
       "date": "2026-10-08",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1514.8395928693265
     },
     {
       "date": "2026-10-13",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1515.5352642973353
     },
     {
       "date": "2026-10-15",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1515.7614452392686
     },
     {
       "date": "2026-10-20",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1516.214193109078
     },
     {
       "date": "2026-10-22",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1516.16649584179
     },
     {
       "date": "2026-10-28",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1515.7998278195173
     },
     {
       "date": "2026-11-06",
-      "model_name": "Claude Fable 5.1 (Max)",
+      "model_name": "Claude Fable 5.1",
       "rating": 1513.45871924281
     },
     {
       "date": "2026-11-08",
-      "model_name": "Claude Fable 5.1 (Max)",
+      "model_name": "Claude Fable 5.1",
       "rating": 1512.7322323422916
     },
     {
       "date": "2026-11-09",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1513.0021399366474
     },
     {
       "date": "2026-11-11",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1513.6568986729217
     },
     {
       "date": "2026-11-18",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1513.9997379477963
     },
     {
       "date": "2026-11-19",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1512.865228413885
     },
     {
       "date": "2026-11-22",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1514.1182801107798
     }
   ],
@@ -4543,52 +4543,52 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-10-20",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1450.8013118515314
     },
     {
       "date": "2026-10-22",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1450.9448086753482
     },
     {
       "date": "2026-10-28",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1450.982542691227
     },
     {
       "date": "2026-11-06",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1450.9245438020862
     },
     {
       "date": "2026-11-08",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.1948190233265
     },
     {
       "date": "2026-11-09",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.2779689603399
     },
     {
       "date": "2026-11-11",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.1381273758238
     },
     {
       "date": "2026-11-18",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.2599524408147
     },
     {
       "date": "2026-11-19",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.2545039059594
     },
     {
       "date": "2026-11-22",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "model_name": "Grok 4.20 Beta (0309)",
       "rating": 1451.2981230600003
     }
   ],
@@ -7484,17 +7484,17 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-07-26",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.9250974938263
     },
     {
       "date": "2026-07-27",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1473.330386057985
     },
     {
       "date": "2026-08-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.9595730288056
     },
     {
@@ -7504,137 +7504,137 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-08-06",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1473.5173989960565
     },
     {
       "date": "2026-08-10",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.3116494626572
     },
     {
       "date": "2026-08-11",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1474.7282526795575
     },
     {
       "date": "2026-08-12",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.289357710311
     },
     {
       "date": "2026-08-19",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.9377532843223
     },
     {
       "date": "2026-08-21",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.2899572288309
     },
     {
       "date": "2026-08-27",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.060717551361
     },
     {
       "date": "2026-09-01",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.3121084452441
     },
     {
       "date": "2026-09-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.9659418010938
     },
     {
       "date": "2026-09-11",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1471.9304023822447
     },
     {
       "date": "2026-09-13",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.272610174843
     },
     {
       "date": "2026-09-25",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.598307414497
     },
     {
       "date": "2026-09-30",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.596718212716
     },
     {
       "date": "2026-10-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.9175088156658
     },
     {
       "date": "2026-10-08",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.5009935402409
     },
     {
       "date": "2026-10-13",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.5711600333398
     },
     {
       "date": "2026-10-15",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.6645918511683
     },
     {
       "date": "2026-10-20",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1475.7102938150656
     },
     {
       "date": "2026-10-22",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1475.0467849850384
     },
     {
       "date": "2026-10-28",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1475.6886282072523
     },
     {
       "date": "2026-11-06",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1475.436486575478
     },
     {
       "date": "2026-11-08",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.5239846727418
     },
     {
       "date": "2026-11-09",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.3298939995852
     },
     {
       "date": "2026-11-11",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.5888242361389
     },
     {
       "date": "2026-11-18",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.2917435976033
     },
     {
       "date": "2026-11-19",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.7285632225366
     },
     {
       "date": "2026-11-22",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.7761478917705
     }
   ],
@@ -8561,137 +8561,137 @@ const CHART_DATA_HIGHEST = {
     },
     {
       "date": "2026-08-06",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.7009586508577
     },
     {
       "date": "2026-08-10",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1464.5641800117417
     },
     {
       "date": "2026-08-11",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.2860529984457
     },
     {
       "date": "2026-08-12",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.495517926463
     },
     {
       "date": "2026-08-19",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.0046897010106
     },
     {
       "date": "2026-08-21",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1476.929093287472
     },
     {
       "date": "2026-08-27",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.6651366326478
     },
     {
       "date": "2026-09-01",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.491187162242
     },
     {
       "date": "2026-09-02",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1473.5421478844326
     },
     {
       "date": "2026-09-11",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1477.4688483792743
     },
     {
       "date": "2026-09-13",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1475.0836598142798
     },
     {
       "date": "2026-09-25",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1472.4698932322244
     },
     {
       "date": "2026-09-30",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1472.204296084015
     },
     {
       "date": "2026-10-02",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.4035122399898
     },
     {
       "date": "2026-10-08",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.1967264365755
     },
     {
       "date": "2026-10-13",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.3878691263853
     },
     {
       "date": "2026-10-15",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.4560297864737
     },
     {
       "date": "2026-10-20",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.6920460876765
     },
     {
       "date": "2026-10-22",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.9275361436344
     },
     {
       "date": "2026-10-28",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.7757049962415
     },
     {
       "date": "2026-11-06",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.8955432898135
     },
     {
       "date": "2026-11-08",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.9656478095324
     },
     {
       "date": "2026-11-09",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.9274416653438
     },
     {
       "date": "2026-11-11",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1474.9344435222965
     },
     {
       "date": "2026-11-18",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.974778818226
     },
     {
       "date": "2026-11-19",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.4160178850827
     },
     {
       "date": "2026-11-22",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1474.5716420587655
     }
   ]
@@ -9740,188 +9740,183 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-07-10",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1457.8390166359582
     },
     {
       "date": "2026-07-12",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1455.2514522176045
     },
     {
       "date": "2026-07-14",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1455.2828194890164
     },
     {
       "date": "2026-07-16",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1457.1936541291157
     },
     {
       "date": "2026-07-20",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1456.774567883998
     },
     {
       "date": "2026-07-21",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1455.8478268012593
     },
     {
       "date": "2026-07-26",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1455.5088897432533
     },
     {
       "date": "2026-07-27",
-      "model_name": "gpt-5.6-sol-xhigh",
+      "model_name": "gpt-5.6-sol",
       "rating": 1455.2892466368594
     },
     {
-      "date": "2026-07-30",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1448.8252228749911
-    },
-    {
       "date": "2026-08-02",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1448.4104549091235
+      "model_name": "gpt-5.6-sol",
+      "rating": 1453.4769982140551
     },
     {
       "date": "2026-08-06",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1447.660003818866
+      "model_name": "gpt-5.6-sol",
+      "rating": 1453.0789561110864
     },
     {
       "date": "2026-08-10",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.136138007826
+      "model_name": "gpt-5.6-sol",
+      "rating": 1452.5531015616928
     },
     {
       "date": "2026-08-11",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1445.4524869706554
+      "model_name": "gpt-5.6-sol",
+      "rating": 1452.7973181738473
     },
     {
       "date": "2026-08-12",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1445.9030643691924
+      "model_name": "gpt-5.6-sol",
+      "rating": 1452.931176477933
     },
     {
       "date": "2026-08-19",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1445.2626070350807
+      "model_name": "gpt-5.6-sol",
+      "rating": 1453.564506400689
     },
     {
       "date": "2026-08-21",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.0343010991212
+      "model_name": "gpt-5.6-sol",
+      "rating": 1454.1709198249014
     },
     {
       "date": "2026-08-27",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.8631032394796
+      "model_name": "gpt-5.6-sol",
+      "rating": 1454.1182647452424
     },
     {
       "date": "2026-09-01",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.7161783590386
+      "model_name": "gpt-5.6-sol",
+      "rating": 1454.6922075698958
     },
     {
       "date": "2026-09-02",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.7825164673366
+      "model_name": "gpt-5.6-sol",
+      "rating": 1454.8662323760109
     },
     {
       "date": "2026-09-11",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.0272104487842
+      "model_name": "gpt-6-astra",
+      "rating": 1441.8292574056338
     },
     {
       "date": "2026-09-13",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.2198901916286
+      "model_name": "gpt-6-astra",
+      "rating": 1443.7243904445113
     },
     {
       "date": "2026-09-25",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.0613312755786
+      "model_name": "gpt-6-astra",
+      "rating": 1442.8889572695782
     },
     {
       "date": "2026-09-30",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1445.9958270347738
+      "model_name": "gpt-6-astra",
+      "rating": 1441.2187545761094
     },
     {
       "date": "2026-10-02",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.3091966601191
+      "model_name": "gpt-6-astra",
+      "rating": 1442.329427355902
     },
     {
       "date": "2026-10-08",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.536232387477
+      "model_name": "gpt-6-astra",
+      "rating": 1440.473402974347
     },
     {
       "date": "2026-10-13",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1446.8431694005033
+      "model_name": "gpt-6-astra",
+      "rating": 1442.0608371461649
     },
     {
       "date": "2026-10-15",
-      "model_name": "gpt-5.6-terra-xhigh",
-      "rating": 1447.3914205209428
+      "model_name": "gpt-6-astra",
+      "rating": 1442.6942201249342
     },
     {
       "date": "2026-10-20",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.3531520551614
+      "model_name": "GPT-6 Astra",
+      "rating": 1440.97967006192
     },
     {
       "date": "2026-10-22",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.521595977525
+      "model_name": "GPT-6 Astra",
+      "rating": 1442.028416127664
     },
     {
       "date": "2026-10-28",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.5686765564028
+      "model_name": "GPT-6 Astra",
+      "rating": 1441.1545927299408
     },
     {
       "date": "2026-11-06",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.4245164694507
+      "model_name": "GPT-6 Astra",
+      "rating": 1440.9374940126625
     },
     {
       "date": "2026-11-08",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.1078282567403
+      "model_name": "GPT-6 Astra",
+      "rating": 1440.0303088861085
     },
     {
       "date": "2026-11-09",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.1840548978962
+      "model_name": "GPT-6 Astra",
+      "rating": 1439.895953820857
     },
     {
       "date": "2026-11-11",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.1466425995563
+      "model_name": "GPT-6 Astra",
+      "rating": 1439.6141599762245
     },
     {
       "date": "2026-11-18",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1471.0263329163326
+      "model_name": "GPT-6 Astra",
+      "rating": 1440.590061134836
     },
     {
       "date": "2026-11-19",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1470.8881882912563
+      "model_name": "GPT-6.2 Astra",
+      "rating": 1414.1633904154094
     },
     {
       "date": "2026-11-22",
-      "model_name": "GPT-5.5 (High)",
-      "rating": 1470.9784998199061
+      "model_name": "GPT-6.2 Astra",
+      "rating": 1413.329882319853
     }
   ],
   "Google": [
@@ -11067,78 +11062,78 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-09-30",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.1536088054595
+      "model_name": "gemini-4-argon",
+      "rating": 1533.0887688463727
     },
     {
       "date": "2026-10-02",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.2178536734543
+      "model_name": "gemini-4-argon",
+      "rating": 1533.4609832971757
     },
     {
       "date": "2026-10-08",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.5347251523401
+      "model_name": "gemini-4-argon",
+      "rating": 1533.8551230242795
     },
     {
       "date": "2026-10-13",
-      "model_name": "gemini-3.1-pro-preview",
-      "rating": 1480.320882531884
+      "model_name": "gemini-4-argon",
+      "rating": 1533.2387792498728
     },
     {
       "date": "2026-10-15",
-      "model_name": "Gemini 3.1 Pro Preview",
-      "rating": 1480.1516865475448
+      "model_name": "Gemini 4 Argon",
+      "rating": 1532.3375436695164
     },
     {
       "date": "2026-10-20",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.7356179759422
+      "model_name": "Gemini 4 Argon",
+      "rating": 1532.3049251071352
     },
     {
       "date": "2026-10-22",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.7621598714277
+      "model_name": "Gemini 4 Argon",
+      "rating": 1525.7265988779627
     },
     {
       "date": "2026-10-28",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.7010209624614
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1540.042092301771
     },
     {
       "date": "2026-11-06",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.7514406896112
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1539.077948051864
     },
     {
       "date": "2026-11-08",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.8551041206883
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.9225817731053
     },
     {
       "date": "2026-11-09",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.8799629992895
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.2768191996465
     },
     {
       "date": "2026-11-11",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.8258141339948
+      "model_name": "Gemini 4 Carbon",
+      "rating": 1538.3770199723876
     },
     {
       "date": "2026-11-18",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.897432809259
+      "model_name": "Gemini 4 Neon",
+      "rating": 1529.6792212040723
     },
     {
       "date": "2026-11-19",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.8124567268414
+      "model_name": "Gemini 4 Neon",
+      "rating": 1523.5532166015744
     },
     {
       "date": "2026-11-22",
-      "model_name": "Gemini 2.5 Pro",
-      "rating": 1457.836193492526
+      "model_name": "Gemini 4 Neon",
+      "rating": 1522.8896905416118
     }
   ],
   "Anthropic": [
@@ -12169,153 +12164,153 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-07-26",
-      "model_name": "claude-opus-5-high",
+      "model_name": "claude-opus-5",
       "rating": 1505.9987402903253
     },
     {
       "date": "2026-07-27",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1511.5966036132436
     },
     {
       "date": "2026-08-02",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.2592252461232
     },
     {
       "date": "2026-08-06",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1505.6687477416358
     },
     {
       "date": "2026-08-10",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.79465292019
     },
     {
       "date": "2026-08-11",
-      "model_name": "claude-opus-5-max",
+      "model_name": "claude-opus-5",
       "rating": 1507.0628755705427
     },
     {
       "date": "2026-08-12",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1502.796905123493
+      "model_name": "claude-opus-5",
+      "rating": 1507.7846352769857
     },
     {
       "date": "2026-08-19",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1502.7649088495218
+      "model_name": "claude-opus-5",
+      "rating": 1505.09747419529
     },
     {
       "date": "2026-08-21",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1502.6783117818993
+      "model_name": "claude-opus-5",
+      "rating": 1504.2025661543232
     },
     {
       "date": "2026-08-27",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1503.166095346997
+      "model_name": "claude-opus-5",
+      "rating": 1504.746936752586
     },
     {
       "date": "2026-09-01",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1503.0405251734678
+      "model_name": "claude-opus-5",
+      "rating": 1504.9649479357804
     },
     {
       "date": "2026-09-02",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1503.14090507237
+      "model_name": "claude-opus-5",
+      "rating": 1505.0213139748148
     },
     {
       "date": "2026-09-11",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1502.9378574707055
+      "model_name": "claude-opus-5",
+      "rating": 1505.270739631221
     },
     {
       "date": "2026-09-13",
-      "model_name": "claude-opus-4-6-high",
-      "rating": 1502.9605478102897
+      "model_name": "claude-opus-5",
+      "rating": 1504.959276878543
     },
     {
       "date": "2026-09-25",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1517.7921223112396
     },
     {
       "date": "2026-09-30",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1511.952359638075
     },
     {
       "date": "2026-10-02",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1511.6842591617774
     },
     {
       "date": "2026-10-08",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1514.8395928693265
     },
     {
       "date": "2026-10-13",
-      "model_name": "claude-opus-5.5-high",
+      "model_name": "claude-opus-5.5",
       "rating": 1515.5352642973353
     },
     {
       "date": "2026-10-15",
-      "model_name": "Claude Opus 5.5 (High)",
+      "model_name": "Claude Opus 5.5",
       "rating": 1515.7614452392686
     },
     {
       "date": "2026-10-20",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1460.8504622933615
+      "model_name": "Claude Opus 5.5",
+      "rating": 1516.214193109078
     },
     {
       "date": "2026-10-22",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.0615505314654
+      "model_name": "Claude Opus 5.5",
+      "rating": 1516.16649584179
     },
     {
       "date": "2026-10-28",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.29505850546
+      "model_name": "Claude Opus 5.5",
+      "rating": 1515.7998278195173
     },
     {
       "date": "2026-11-06",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.362124586969
+      "model_name": "Claude Opus 5.5",
+      "rating": 1512.2748674596626
     },
     {
       "date": "2026-11-08",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.584419167588
+      "model_name": "Claude Opus 5.5",
+      "rating": 1512.7109060811044
     },
     {
       "date": "2026-11-09",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.4053139922758
+      "model_name": "Claude Opus 5.5",
+      "rating": 1513.0021399366474
     },
     {
       "date": "2026-11-11",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.5197235015044
+      "model_name": "Claude Opus 5.5",
+      "rating": 1513.6568986729217
     },
     {
       "date": "2026-11-18",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.5359661017283
+      "model_name": "Claude Opus 5.5",
+      "rating": 1513.9997379477963
     },
     {
       "date": "2026-11-19",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.5172041044875
+      "model_name": "Claude Opus 5.5",
+      "rating": 1512.865228413885
     },
     {
       "date": "2026-11-22",
-      "model_name": "Claude Opus 4.8 (High)",
-      "rating": 1461.5212096915589
+      "model_name": "Claude Opus 5.5",
+      "rating": 1514.1182801107798
     }
   ],
   "xAI": [
@@ -12721,48 +12716,48 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2025-09-30",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1415.3355212742692
+      "model_name": "grok-4-0709",
+      "rating": 1422.3471414092185
     },
     {
       "date": "2025-10-01",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1412.6374297046289
+      "model_name": "grok-4-0709",
+      "rating": 1421.9037299604638
     },
     {
       "date": "2025-10-03",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1413.3655485351962
+      "model_name": "grok-4-0709",
+      "rating": 1421.612443745404
     },
     {
       "date": "2025-10-07",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1408.970828403717
+      "model_name": "grok-4-0709",
+      "rating": 1419.0289946862572
     },
     {
       "date": "2025-10-16",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1407.9018748299648
+      "model_name": "grok-4-0709",
+      "rating": 1416.3365527940753
     },
     {
       "date": "2025-10-17",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1407.9012774892003
+      "model_name": "grok-4-0709",
+      "rating": 1416.2813160638675
     },
     {
       "date": "2025-11-05",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1407.480770168021
+      "model_name": "grok-4-0709",
+      "rating": 1410.8795110324777
     },
     {
       "date": "2025-11-06",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1407.457321204312
+      "model_name": "grok-4-0709",
+      "rating": 1410.2021151638776
     },
     {
       "date": "2025-11-09",
-      "model_name": "grok-4-fast-chat",
-      "rating": 1407.4416933727482
+      "model_name": "grok-4-0709",
+      "rating": 1410.3455553561648
     },
     {
       "date": "2025-11-16",
@@ -12786,113 +12781,113 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2025-11-26",
-      "model_name": "grok-4-1",
-      "rating": 1401.273289772657
+      "model_name": "grok-4.1",
+      "rating": 1454.6241309535526
     },
     {
       "date": "2025-12-01",
-      "model_name": "grok-4-1",
-      "rating": 1409.9638645228265
+      "model_name": "grok-4.1",
+      "rating": 1453.1628848865182
     },
     {
       "date": "2025-12-04",
-      "model_name": "grok-4-1",
-      "rating": 1408.1669286166918
+      "model_name": "grok-4.1",
+      "rating": 1452.7045389749578
     },
     {
       "date": "2025-12-05",
-      "model_name": "grok-4-1",
-      "rating": 1406.9136472853493
+      "model_name": "grok-4.1",
+      "rating": 1452.515877615572
     },
     {
       "date": "2025-12-08",
-      "model_name": "grok-4-1",
-      "rating": 1408.0520709217274
+      "model_name": "grok-4.1",
+      "rating": 1452.1375287049807
     },
     {
       "date": "2025-12-11",
-      "model_name": "grok-4-1",
-      "rating": 1408.6571037489905
+      "model_name": "grok-4.1",
+      "rating": 1451.1771141749737
     },
     {
       "date": "2025-12-15",
-      "model_name": "grok-4-1",
-      "rating": 1409.782227485759
+      "model_name": "grok-4.1",
+      "rating": 1451.8641010569393
     },
     {
       "date": "2025-12-16",
-      "model_name": "grok-4-1",
-      "rating": 1410.4130137731197
+      "model_name": "grok-4.1",
+      "rating": 1450.734444727801
     },
     {
       "date": "2025-12-18",
-      "model_name": "grok-4-1",
-      "rating": 1412.1668082042793
+      "model_name": "grok-4.1",
+      "rating": 1450.0119383820468
     },
     {
       "date": "2025-12-19",
-      "model_name": "grok-4-1",
-      "rating": 1410.9055942111167
+      "model_name": "grok-4.1",
+      "rating": 1449.7313416280867
     },
     {
       "date": "2025-12-21",
-      "model_name": "grok-4-1",
-      "rating": 1409.721752357358
+      "model_name": "grok-4.1",
+      "rating": 1449.989448908246
     },
     {
       "date": "2025-12-23",
-      "model_name": "grok-4-1",
-      "rating": 1409.567905170242
+      "model_name": "grok-4.1",
+      "rating": 1450.1382865069002
     },
     {
       "date": "2025-12-30",
-      "model_name": "grok-4-1",
-      "rating": 1409.8290330844154
+      "model_name": "grok-4.1",
+      "rating": 1449.5854088706424
     },
     {
       "date": "2026-01-09",
-      "model_name": "grok-4-1",
-      "rating": 1410.0975089671765
+      "model_name": "grok-4.1",
+      "rating": 1449.467308739257
     },
     {
       "date": "2026-01-27",
-      "model_name": "grok-4-1",
-      "rating": 1408.910773812221
+      "model_name": "grok-4.1",
+      "rating": 1447.7725578308396
     },
     {
       "date": "2026-01-29",
-      "model_name": "grok-4-1",
-      "rating": 1408.5289189627256
+      "model_name": "grok-4.1",
+      "rating": 1447.1177175608832
     },
     {
       "date": "2026-02-06",
-      "model_name": "grok-4-1",
-      "rating": 1408.358238850123
+      "model_name": "grok-4.1",
+      "rating": 1447.1809483393188
     },
     {
       "date": "2026-02-09",
-      "model_name": "grok-4-1",
-      "rating": 1409.4619555992324
+      "model_name": "grok-4.1",
+      "rating": 1447.463500880367
     },
     {
       "date": "2026-02-10",
-      "model_name": "grok-4-1",
-      "rating": 1409.2669741027012
+      "model_name": "grok-4.1",
+      "rating": 1447.160005274871
     },
     {
       "date": "2026-02-11",
-      "model_name": "grok-4-1",
-      "rating": 1409.3246740006905
+      "model_name": "grok-4.1",
+      "rating": 1447.3691685758129
     },
     {
       "date": "2026-02-16",
-      "model_name": "grok-4-1",
-      "rating": 1408.7861648183211
+      "model_name": "grok-4.1",
+      "rating": 1446.8536482450957
     },
     {
       "date": "2026-02-17",
-      "model_name": "grok-4-1",
-      "rating": 1408.5697622809269
+      "model_name": "grok-4.1",
+      "rating": 1446.6017456596687
     },
     {
       "date": "2026-02-19",
@@ -13176,27 +13171,27 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-08-12",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1446.35180952003
     },
     {
       "date": "2026-08-19",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1444.3740010022693
     },
     {
       "date": "2026-08-21",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1443.7345059556712
     },
     {
       "date": "2026-08-27",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1444.0350339927663
     },
     {
       "date": "2026-09-01",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1443.7460252539495
     },
     {
@@ -13206,93 +13201,93 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-09-11",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1430.1883118736755
     },
     {
       "date": "2026-09-13",
-      "model_name": "grok-4.6-high",
+      "model_name": "grok-4.6",
       "rating": 1429.8648410703747
     },
     {
       "date": "2026-09-25",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1397.2344693547072
     },
     {
       "date": "2026-09-30",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1399.8374244882102
     },
     {
       "date": "2026-10-02",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1399.8492021397637
     },
     {
       "date": "2026-10-08",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1399.344695615349
     },
     {
       "date": "2026-10-13",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1400.5739222994423
     },
     {
       "date": "2026-10-15",
-      "model_name": "grok-4.7-xhigh",
+      "model_name": "grok-4.7",
       "rating": 1400.5236699479146
     },
     {
       "date": "2026-10-20",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1450.8013118515314
+      "model_name": "Grok 4.7",
+      "rating": 1399.0031143536319
     },
     {
       "date": "2026-10-22",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1450.9448086753482
+      "model_name": "Grok 4.7",
+      "rating": 1397.9600189949438
     },
     {
       "date": "2026-10-28",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1450.982542691227
+      "model_name": "Grok 4.7",
+      "rating": 1398.1043581955046
     },
     {
       "date": "2026-11-06",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1450.9245438020862
+      "model_name": "Grok 4.7",
+      "rating": 1398.4662098726578
     },
     {
       "date": "2026-11-08",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.1948190233265
+      "model_name": "Grok 4.7",
+      "rating": 1398.2135140155006
     },
     {
       "date": "2026-11-09",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.2779689603399
+      "model_name": "Grok 4.7",
+      "rating": 1398.469600223421
     },
     {
       "date": "2026-11-11",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.1381273758238
+      "model_name": "Grok 4.7",
+      "rating": 1399.940088361005
     },
     {
       "date": "2026-11-18",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.2599524408147
+      "model_name": "Grok 4.7",
+      "rating": 1399.596567472175
     },
     {
       "date": "2026-11-19",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.2545039059594
+      "model_name": "Grok 4.7",
+      "rating": 1399.9502109580615
     },
     {
       "date": "2026-11-22",
-      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "rating": 1451.2981230600003
+      "model_name": "Grok 4.7",
+      "rating": 1400.5535384650093
     }
   ],
   "Qwen": [
@@ -15655,38 +15650,38 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-11-06",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.2996356491176
+      "model_name": "Mistral Large 4",
+      "rating": 1410.7979962701063
     },
     {
       "date": "2026-11-08",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.677692519944
+      "model_name": "Mistral Large 4",
+      "rating": 1409.8409383185306
     },
     {
       "date": "2026-11-09",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.6218230728227
+      "model_name": "Mistral Large 4",
+      "rating": 1414.2620056087549
     },
     {
       "date": "2026-11-11",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.659514719067
+      "model_name": "Mistral Large 4",
+      "rating": 1411.2956993888797
     },
     {
       "date": "2026-11-18",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.7131722413594
+      "model_name": "Mistral Large 4",
+      "rating": 1411.9871710799805
     },
     {
       "date": "2026-11-19",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.6779034538467
+      "model_name": "Mistral Large 4",
+      "rating": 1413.1053637963569
     },
     {
       "date": "2026-11-22",
-      "model_name": "Mistral Large 3",
-      "rating": 1428.6973379730562
+      "model_name": "Mistral Large 4",
+      "rating": 1413.6650228865892
     }
   ],
   "Moonshot (Kimi)": [
@@ -16187,17 +16182,17 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-07-26",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.9250974938263
     },
     {
       "date": "2026-07-27",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1473.330386057985
     },
     {
       "date": "2026-08-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.9595730288056
     },
     {
@@ -16207,137 +16202,137 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-08-06",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1473.5173989960565
     },
     {
       "date": "2026-08-10",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.3116494626572
     },
     {
       "date": "2026-08-11",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1474.7282526795575
     },
     {
       "date": "2026-08-12",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.289357710311
     },
     {
       "date": "2026-08-19",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.9377532843223
     },
     {
       "date": "2026-08-21",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.2899572288309
     },
     {
       "date": "2026-08-27",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.060717551361
     },
     {
       "date": "2026-09-01",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1476.3121084452441
     },
     {
       "date": "2026-09-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.9659418010938
     },
     {
       "date": "2026-09-11",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1471.9304023822447
     },
     {
       "date": "2026-09-13",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1472.272610174843
     },
     {
       "date": "2026-09-25",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.598307414497
     },
     {
       "date": "2026-09-30",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.596718212716
     },
     {
       "date": "2026-10-02",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.9175088156658
     },
     {
       "date": "2026-10-08",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.5009935402409
     },
     {
       "date": "2026-10-13",
-      "model_name": "kimi-k3-max",
+      "model_name": "kimi-k3",
       "rating": 1475.5711600333398
     },
     {
       "date": "2026-10-15",
-      "model_name": "Kimi K3 (Max)",
+      "model_name": "Kimi K3",
       "rating": 1474.6645918511683
     },
     {
       "date": "2026-10-20",
-      "model_name": "Kimi K2.6",
-      "rating": 1455.465643908377
+      "model_name": "Kimi K3",
+      "rating": 1475.7102938150656
     },
     {
       "date": "2026-10-22",
-      "model_name": "Kimi K2.6",
-      "rating": 1455.2690434537685
+      "model_name": "Kimi K3",
+      "rating": 1475.0467849850384
     },
     {
       "date": "2026-10-28",
-      "model_name": "Kimi K2.6",
-      "rating": 1455.5569844394659
+      "model_name": "Kimi K3",
+      "rating": 1475.6886282072523
     },
     {
       "date": "2026-11-06",
-      "model_name": "Kimi K2.6",
-      "rating": 1455.5146178933594
+      "model_name": "Kimi K3",
+      "rating": 1475.436486575478
     },
     {
       "date": "2026-11-08",
-      "model_name": "Kimi K2.6",
-      "rating": 1455.424112977452
+      "model_name": "Kimi K3",
+      "rating": 1474.5239846727418
     },
     {
       "date": "2026-11-09",
-      "model_name": "Kimi K3.1 Pro (Max)",
+      "model_name": "Kimi K3.1 Pro",
       "rating": 1457.3106116796416
     },
     {
       "date": "2026-11-11",
-      "model_name": "Kimi K3.1 Pro (Max)",
+      "model_name": "Kimi K3.1 Pro",
       "rating": 1459.1373497152172
     },
     {
       "date": "2026-11-18",
-      "model_name": "Kimi K3.1 Pro (Max)",
+      "model_name": "Kimi K3.1 Pro",
       "rating": 1461.8327334941791
     },
     {
       "date": "2026-11-19",
-      "model_name": "Kimi K3.1 Pro (Max)",
+      "model_name": "Kimi K3.1 Pro",
       "rating": 1457.7404297984228
     },
     {
       "date": "2026-11-22",
-      "model_name": "Kimi K3.1 Pro (Max)",
+      "model_name": "Kimi K3.1 Pro",
       "rating": 1458.934117265021
     }
   ],
@@ -17204,197 +17199,197 @@ const CHART_DATA_LATEST = {
     },
     {
       "date": "2026-06-16",
-      "model_name": "glm-5.2 (max)",
+      "model_name": "glm-5.2",
       "rating": 1466.6316444972363
     },
     {
       "date": "2026-06-25",
-      "model_name": "glm-5.2 (max)",
+      "model_name": "glm-5.2",
       "rating": 1464.7854165346075
     },
     {
       "date": "2026-07-02",
-      "model_name": "glm-5.2 (max)",
+      "model_name": "glm-5.2",
       "rating": 1463.4457653441268
     },
     {
       "date": "2026-07-10",
-      "model_name": "glm-5v-turbo",
-      "rating": 1443.2820148588785
+      "model_name": "glm-5.2",
+      "rating": 1460.4739803061448
     },
     {
       "date": "2026-07-12",
-      "model_name": "glm-5v-turbo",
-      "rating": 1444.4782285342167
+      "model_name": "glm-5.2",
+      "rating": 1459.3761160308618
     },
     {
       "date": "2026-07-14",
-      "model_name": "glm-5v-turbo",
-      "rating": 1441.383721460624
+      "model_name": "glm-5.2",
+      "rating": 1460.081215438445
     },
     {
       "date": "2026-07-16",
-      "model_name": "glm-5v-turbo",
-      "rating": 1441.7041445500627
+      "model_name": "glm-5.2",
+      "rating": 1463.427330352373
     },
     {
       "date": "2026-07-20",
-      "model_name": "glm-5v-turbo",
-      "rating": 1439.8070823718756
+      "model_name": "glm-5.2",
+      "rating": 1464.3004737237027
     },
     {
       "date": "2026-07-21",
-      "model_name": "glm-5v-turbo",
-      "rating": 1439.9177351973997
+      "model_name": "glm-5.2",
+      "rating": 1464.127869206823
     },
     {
       "date": "2026-07-26",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1464.3644390012137
     },
     {
       "date": "2026-07-27",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1464.3590810035835
     },
     {
       "date": "2026-08-02",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1464.4994368795624
     },
     {
       "date": "2026-08-06",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.7009586508577
     },
     {
       "date": "2026-08-10",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1464.5641800117417
     },
     {
       "date": "2026-08-11",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.2860529984457
     },
     {
       "date": "2026-08-12",
-      "model_name": "glm-5.2-max",
+      "model_name": "glm-5.2",
       "rating": 1465.495517926463
     },
     {
       "date": "2026-08-19",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.0046897010106
     },
     {
       "date": "2026-08-21",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1476.929093287472
     },
     {
       "date": "2026-08-27",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.6651366326478
     },
     {
       "date": "2026-09-01",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1474.491187162242
     },
     {
       "date": "2026-09-02",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1473.5421478844326
     },
     {
       "date": "2026-09-11",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1477.4688483792743
     },
     {
       "date": "2026-09-13",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1475.0836598142798
     },
     {
       "date": "2026-09-25",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1472.4698932322244
     },
     {
       "date": "2026-09-30",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1472.204296084015
     },
     {
       "date": "2026-10-02",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.4035122399898
     },
     {
       "date": "2026-10-08",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.1967264365755
     },
     {
       "date": "2026-10-13",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.3878691263853
     },
     {
       "date": "2026-10-15",
-      "model_name": "glm-5.3-max",
+      "model_name": "glm-5.3",
       "rating": 1471.4560297864737
     },
     {
       "date": "2026-10-20",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.6920460876765
     },
     {
       "date": "2026-10-22",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.9275361436344
     },
     {
       "date": "2026-10-28",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1473.7757049962415
     },
     {
       "date": "2026-11-06",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.8955432898135
     },
     {
       "date": "2026-11-08",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.9656478095324
     },
     {
       "date": "2026-11-09",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.9274416653438
     },
     {
       "date": "2026-11-11",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1474.9344435222965
     },
     {
       "date": "2026-11-18",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.974778818226
     },
     {
       "date": "2026-11-19",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1475.4160178850827
     },
     {
       "date": "2026-11-22",
-      "model_name": "GLM-5.3 (Max)",
+      "model_name": "GLM-5.3",
       "rating": 1474.5716420587655
     }
   ]

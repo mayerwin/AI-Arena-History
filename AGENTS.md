@@ -12,7 +12,9 @@ The pipeline is a Node.js script (`update_data.js`) driven by hardcoded heuristi
 - **`flagshipLine(name)`** *(optional)* — an **extra** narrowing predicate used **only** in "Latest release" mode (below). Set it when a lab's `isFlagship` set still contains more than one tier, so "newest" can't jump to a cheaper or side model. OpenAI uses it to drop `-instant`/`-chat`; Anthropic restricts to the Opus line (excluding Sonnet/Fable). Labs whose `isFlagship` set is already a single line omit it.
 
 Two shared helpers shape the curve:
-- **`baseModelName(name)`** collapses inference-mode variants (`-thinking`, `-reasoning`, and OpenAI's `-high`/`-medium`/`-low`) into the parent so the curve doesn't flip-flop between modes.
+- **`baseModelName(name)`** gives the display name with the inference-mode tag removed (`-thinking`, `-reasoning`, `-high`/`-xhigh`/`-max`..., or `(High)`, `(Max)`, `(Thinking 16K, ...)`).
+- **`canonKey(name)`** is the identity of a model across its effort variants **and** across the dataset's 2026-10-15/20 switch from ids (`claude-opus-4-6-high`) to display names (`Claude Opus 4.6 (High)`). Variants are grouped by it, and the "latest release" picker dates models by it. Names it can't link across that switch are matched by word set and rating (`RENAME_FROM`/`RENAME_TO`). `max` is kept for Qwen and `medium` for Mistral, where they are product names.
+- **Current naming (checked 2026-12-04):** Gemini 4 uses element names (Carbon, Argon, Neon flagship-class; Hydrogen is the cheap tier, excluded). GPT-5.6 and GPT-6.x use tiers Astra > Sol > Terra > Luna (Luna excluded; "Latest release" uses Astra from GPT-6 on, and drops Terra).
 - **`buildLabSeries(rows, pick)`** groups records by date, keeps the best-rated variant per base name, then calls `pick` to choose the active model for that date.
 
 ## Two selection modes
