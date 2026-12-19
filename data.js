@@ -243,7 +243,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"GPT-5.6 Sol","rating":1485.22,"since":"2026-07-10","votes":43809,"lo":1481,"hi":1489.5},
     {"date":"2026-11-19","model_name":"GPT-5.6 Sol","rating":1485.12,"since":"2026-07-10","votes":43782,"lo":1480.9,"hi":1489.4},
     {"date":"2026-11-22","model_name":"GPT-5.6 Sol","rating":1485.18,"since":"2026-07-10","votes":43730,"lo":1480.9,"hi":1489.4},
-    {"date":"2026-12-15","model_name":"GPT-6.3 Astra","rating":1549.19,"since":"2026-12-15","votes":2096,"lo":1534.5,"hi":1563.8}
+    {"date":"2026-12-15","model_name":"GPT-6.3 Astra","rating":1549.19,"since":"2026-12-15","votes":2096,"lo":1534.5,"hi":1563.8},
+    {"date":"2026-12-18","model_name":"GPT-6.3 Astra","rating":1549.64,"since":"2026-12-15","votes":4143,"lo":1538.6,"hi":1560.7}
   ],
   "Google": [
     {"date":"2023-05-22","model_name":"palm-2","rating":1059,"since":"2023-05-22","raw":true},
@@ -496,7 +497,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Gemini 4 Carbon","rating":1525.95,"since":"2026-10-28","votes":4266,"lo":1516.3,"hi":1535.6},
     {"date":"2026-11-19","model_name":"Gemini 4 Carbon","rating":1526.97,"since":"2026-10-28","votes":4262,"lo":1517.3,"hi":1536.6},
     {"date":"2026-11-22","model_name":"Gemini 4 Carbon","rating":1526.54,"since":"2026-10-28","votes":4255,"lo":1516.9,"hi":1536.2},
-    {"date":"2026-12-15","model_name":"Gemini 4 Carbon","rating":1528.01,"since":"2026-10-28","votes":11605,"lo":1521.3,"hi":1534.7}
+    {"date":"2026-12-15","model_name":"Gemini 4 Carbon","rating":1528.01,"since":"2026-10-28","votes":11605,"lo":1521.3,"hi":1534.7},
+    {"date":"2026-12-18","model_name":"Gemini 4 Carbon","rating":1527.01,"since":"2026-10-28","votes":12069,"lo":1520.4,"hi":1533.6}
   ],
   "Anthropic": [
     {"date":"2024-03-07","model_name":"claude-3-opus-20240229","rating":1233.02,"since":"2024-03-07","votes":5246,"lo":1225.7,"hi":1242.5,"raw":true},
@@ -732,7 +734,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Claude Fable 5","rating":1504.08,"since":"2026-06-10","votes":45336,"lo":1499.9,"hi":1508.3},
     {"date":"2026-11-19","model_name":"Claude Fable 5","rating":1504.14,"since":"2026-06-10","votes":45315,"lo":1500,"hi":1508.3},
     {"date":"2026-11-22","model_name":"Claude Fable 5","rating":1504.07,"since":"2026-06-10","votes":45277,"lo":1499.9,"hi":1508.2},
-    {"date":"2026-12-15","model_name":"Claude Fable 5.2","rating":1506.64,"since":"2026-11-19","votes":10105,"lo":1499.6,"hi":1513.7}
+    {"date":"2026-12-15","model_name":"Claude Fable 5.2","rating":1506.64,"since":"2026-11-19","votes":10105,"lo":1499.6,"hi":1513.7},
+    {"date":"2026-12-18","model_name":"Claude Fable 5.2","rating":1506.55,"since":"2026-11-19","votes":10305,"lo":1499.5,"hi":1513.6}
   ],
   "xAI": [
     {"date":"2024-08-23","model_name":"grok-2-2024-08-13","rating":1293.13,"since":"2024-08-23","votes":6686,"lo":1286.7,"hi":1300.5,"raw":true},
@@ -927,7 +930,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Grok 4.20 Beta 1","rating":1474.66,"since":"2026-02-19","votes":27609,"lo":1470.1,"hi":1479.3},
     {"date":"2026-11-19","model_name":"Grok 4.20 Beta 1","rating":1474.53,"since":"2026-02-19","votes":27577,"lo":1469.9,"hi":1479.1},
     {"date":"2026-11-22","model_name":"Grok 4.20 Beta 1","rating":1474.73,"since":"2026-02-19","votes":27570,"lo":1470.1,"hi":1479.3},
-    {"date":"2026-12-15","model_name":"Grok 4.20 Beta 1","rating":1474.86,"since":"2026-02-19","votes":27508,"lo":1470.3,"hi":1479.4}
+    {"date":"2026-12-15","model_name":"Grok 4.20 Beta 1","rating":1474.86,"since":"2026-02-19","votes":27508,"lo":1470.3,"hi":1479.4},
+    {"date":"2026-12-18","model_name":"Grok 4.20 Beta 1","rating":1474.79,"since":"2026-02-19","votes":27495,"lo":1470.2,"hi":1479.4}
   ],
   "Qwen": [
     {"date":"2024-02-15","model_name":"qwen1.5-72b-chat","rating":1146.59,"since":"2024-02-15","votes":5204,"lo":1138.9,"hi":1154.6,"raw":true},
@@ -1162,7 +1166,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Qwen3.8-Max","rating":1484.19,"since":"2026-08-02","votes":39457,"lo":1479.7,"hi":1488.7},
     {"date":"2026-11-19","model_name":"Qwen3.8-Max","rating":1484,"since":"2026-08-02","votes":40248,"lo":1479.6,"hi":1488.4},
     {"date":"2026-11-22","model_name":"Qwen3.8-Max","rating":1483.52,"since":"2026-08-02","votes":41147,"lo":1479.1,"hi":1487.9},
-    {"date":"2026-12-15","model_name":"Qwen3.8-Max","rating":1484.29,"since":"2026-08-02","votes":48276,"lo":1480.1,"hi":1488.5}
+    {"date":"2026-12-15","model_name":"Qwen3.8-Max","rating":1484.29,"since":"2026-08-02","votes":48276,"lo":1480.1,"hi":1488.5},
+    {"date":"2026-12-18","model_name":"Qwen3.8-Max","rating":1484.45,"since":"2026-08-02","votes":48751,"lo":1480.3,"hi":1488.6}
   ],
   "Mistral": [
     {"date":"2023-10-02","model_name":"mistral-7b-instruct","rating":1031,"since":"2023-10-02","raw":true},
@@ -1409,7 +1414,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Mistral Large 4","rating":1421.82,"since":"2026-10-08","votes":9078,"lo":1414.3,"hi":1429.4},
     {"date":"2026-11-19","model_name":"Mistral Large 4","rating":1422.74,"since":"2026-10-08","votes":9831,"lo":1415.3,"hi":1430.1},
     {"date":"2026-11-22","model_name":"Mistral Large 4","rating":1423.51,"since":"2026-10-08","votes":10705,"lo":1416.4,"hi":1430.6},
-    {"date":"2026-12-15","model_name":"Mistral Large 4","rating":1424.6,"since":"2026-10-08","votes":18074,"lo":1418.5,"hi":1430.8}
+    {"date":"2026-12-15","model_name":"Mistral Large 4","rating":1424.6,"since":"2026-10-08","votes":18074,"lo":1418.5,"hi":1430.8},
+    {"date":"2026-12-18","model_name":"Mistral Large 4","rating":1422.56,"since":"2026-10-08","votes":18556,"lo":1416.5,"hi":1428.7}
   ],
   "Moonshot (Kimi)": [
     {"date":"2025-07-17","model_name":"kimi-k2-0711-preview","rating":1419.82,"since":"2025-07-17","votes":3166,"lo":1407.2,"hi":1430.8},
@@ -1541,7 +1547,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Kimi K3","rating":1487.26,"since":"2026-07-16","votes":43641,"lo":1483.1,"hi":1491.5},
     {"date":"2026-11-19","model_name":"Kimi K3","rating":1487.76,"since":"2026-07-16","votes":44364,"lo":1483.6,"hi":1491.9},
     {"date":"2026-11-22","model_name":"Kimi K3","rating":1487.9,"since":"2026-07-16","votes":45111,"lo":1483.7,"hi":1492.1},
-    {"date":"2026-12-15","model_name":"Kimi K3","rating":1487.95,"since":"2026-07-16","votes":51318,"lo":1484,"hi":1491.9}
+    {"date":"2026-12-15","model_name":"Kimi K3","rating":1487.95,"since":"2026-07-16","votes":51318,"lo":1484,"hi":1491.9},
+    {"date":"2026-12-18","model_name":"Kimi K3","rating":1488,"since":"2026-07-16","votes":51763,"lo":1484,"hi":1492}
   ],
   "GLM": [
     {"date":"2024-06-21","model_name":"glm-4-0520","rating":1206.44,"since":"2024-06-21","votes":5003,"lo":1199.5,"hi":1213.6,"raw":true},
@@ -1755,7 +1762,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"GLM-5.3","rating":1482.59,"since":"2026-08-19","votes":34014,"lo":1478,"hi":1487.2},
     {"date":"2026-11-19","model_name":"GLM-5.3","rating":1481.93,"since":"2026-08-19","votes":34708,"lo":1477.3,"hi":1486.5},
     {"date":"2026-11-22","model_name":"GLM-5.3","rating":1481.14,"since":"2026-08-19","votes":35486,"lo":1476.6,"hi":1485.7},
-    {"date":"2026-12-15","model_name":"GLM-5.3","rating":1481.45,"since":"2026-08-19","votes":42159,"lo":1477.1,"hi":1485.8}
+    {"date":"2026-12-15","model_name":"GLM-5.3","rating":1481.45,"since":"2026-08-19","votes":42159,"lo":1477.1,"hi":1485.8},
+    {"date":"2026-12-18","model_name":"GLM-5.3","rating":1482.29,"since":"2026-08-19","votes":42595,"lo":1478,"hi":1486.6}
   ],
   "Meta": [
     {"date":"2023-09-05","model_name":"llama-2-70b-chat","rating":1060,"since":"2023-09-05","raw":true},
@@ -1996,7 +2004,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"Muse Wonder","rating":1510.66,"since":"2026-10-13","votes":15331,"lo":1504.8,"hi":1516.5},
     {"date":"2026-11-19","model_name":"Muse Wonder","rating":1511.44,"since":"2026-10-13","votes":16158,"lo":1505.7,"hi":1517.2},
     {"date":"2026-11-22","model_name":"Muse Wonder","rating":1511.9,"since":"2026-10-13","votes":17102,"lo":1506.2,"hi":1517.6},
-    {"date":"2026-12-15","model_name":"Muse Wonder","rating":1512.82,"since":"2026-10-13","votes":24233,"lo":1507.6,"hi":1518}
+    {"date":"2026-12-15","model_name":"Muse Wonder","rating":1512.82,"since":"2026-10-13","votes":24233,"lo":1507.6,"hi":1518},
+    {"date":"2026-12-18","model_name":"Muse Wonder","rating":1513.16,"since":"2026-10-13","votes":24740,"lo":1508,"hi":1518.4}
   ],
   "DeepSeek": [
     {"date":"2024-02-02","model_name":"deepseek-llm-67b-chat","rating":1081.73,"since":"2024-02-02","votes":4165,"lo":1071.1,"hi":1091.3,"raw":true},
@@ -2233,7 +2242,8 @@ const CHART_DATA_HIGHEST = {
     {"date":"2026-11-18","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.69,"since":"2026-08-19","votes":9555,"lo":1457,"hi":1470.4},
     {"date":"2026-11-19","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.78,"since":"2026-08-19","votes":9544,"lo":1457.1,"hi":1470.5},
     {"date":"2026-11-22","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.6,"since":"2026-08-19","votes":9529,"lo":1456.9,"hi":1470.3},
-    {"date":"2026-12-15","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.76,"since":"2026-08-19","votes":9466,"lo":1457.1,"hi":1470.4}
+    {"date":"2026-12-15","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.76,"since":"2026-08-19","votes":9466,"lo":1457.1,"hi":1470.4},
+    {"date":"2026-12-18","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.79,"since":"2026-08-19","votes":9462,"lo":1457.1,"hi":1470.5}
   ]
 };
 const CHART_DATA_LATEST = {
@@ -2480,7 +2490,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"GPT-6 Astra","rating":1474.97,"since":"2026-09-11","votes":20431,"lo":1469.6,"hi":1480.3},
     {"date":"2026-11-19","model_name":"GPT-6.2 Astra","rating":1468.22,"since":"2026-11-19","votes":2398,"lo":1455.8,"hi":1480.6},
     {"date":"2026-11-22","model_name":"GPT-6.2 Astra","rating":1466.66,"since":"2026-11-19","votes":5268,"lo":1458,"hi":1475.3},
-    {"date":"2026-12-15","model_name":"GPT-6.3 Astra","rating":1549.19,"since":"2026-12-15","votes":2096,"lo":1534.5,"hi":1563.8}
+    {"date":"2026-12-15","model_name":"GPT-6.3 Astra","rating":1549.19,"since":"2026-12-15","votes":2096,"lo":1534.5,"hi":1563.8},
+    {"date":"2026-12-18","model_name":"GPT-6.3 Astra","rating":1549.64,"since":"2026-12-15","votes":4143,"lo":1538.6,"hi":1560.7}
   ],
   "Google": [
     {"date":"2023-05-22","model_name":"palm-2","rating":1059,"since":"2023-05-22","raw":true},
@@ -2733,7 +2744,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Gemini 4 Neon","rating":1518.47,"since":"2026-11-18","votes":3885,"lo":1508.5,"hi":1528.4},
     {"date":"2026-11-19","model_name":"Gemini 4 Neon","rating":1512.94,"since":"2026-11-18","votes":5555,"lo":1504.4,"hi":1521.4},
     {"date":"2026-11-22","model_name":"Gemini 4 Neon","rating":1512.23,"since":"2026-11-18","votes":5611,"lo":1503.8,"hi":1520.7},
-    {"date":"2026-12-15","model_name":"Gemini 4 Neon","rating":1511.38,"since":"2026-11-18","votes":13288,"lo":1505,"hi":1517.8}
+    {"date":"2026-12-15","model_name":"Gemini 4 Neon","rating":1511.38,"since":"2026-11-18","votes":13288,"lo":1505,"hi":1517.8},
+    {"date":"2026-12-18","model_name":"Gemini 4 Neon","rating":1513.53,"since":"2026-11-18","votes":13829,"lo":1507.2,"hi":1519.9}
   ],
   "Anthropic": [
     {"date":"2024-03-07","model_name":"claude-3-opus-20240229","rating":1233.02,"since":"2024-03-07","votes":5246,"lo":1225.7,"hi":1242.5,"raw":true},
@@ -2969,7 +2981,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Claude Fable 5.1","rating":1502.13,"since":"2026-09-02","votes":21941,"lo":1496.8,"hi":1507.5},
     {"date":"2026-11-19","model_name":"Claude Fable 5.2","rating":1503.06,"since":"2026-11-19","votes":5216,"lo":1494.3,"hi":1511.8},
     {"date":"2026-11-22","model_name":"Claude Fable 5.2","rating":1502.18,"since":"2026-11-19","votes":5842,"lo":1493.8,"hi":1510.6},
-    {"date":"2026-12-15","model_name":"Claude Fable 5.2","rating":1506.64,"since":"2026-11-19","votes":10105,"lo":1499.6,"hi":1513.7}
+    {"date":"2026-12-15","model_name":"Claude Fable 5.2","rating":1506.64,"since":"2026-11-19","votes":10105,"lo":1499.6,"hi":1513.7},
+    {"date":"2026-12-18","model_name":"Claude Fable 5.2","rating":1506.55,"since":"2026-11-19","votes":10305,"lo":1499.5,"hi":1513.6}
   ],
   "xAI": [
     {"date":"2024-08-23","model_name":"grok-2-2024-08-13","rating":1293.13,"since":"2024-08-23","votes":6686,"lo":1286.7,"hi":1300.5,"raw":true},
@@ -3165,7 +3178,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Grok 4.7","rating":1442.99,"since":"2026-09-25","votes":24710,"lo":1437.8,"hi":1448.1},
     {"date":"2026-11-19","model_name":"Grok 4.7","rating":1443.33,"since":"2026-09-25","votes":25453,"lo":1438.2,"hi":1448.5},
     {"date":"2026-11-22","model_name":"Grok 4.7","rating":1443.84,"since":"2026-09-25","votes":26362,"lo":1438.8,"hi":1448.9},
-    {"date":"2026-12-15","model_name":"Grok 4.7","rating":1442.22,"since":"2026-09-25","votes":33482,"lo":1437.5,"hi":1446.9}
+    {"date":"2026-12-15","model_name":"Grok 4.7","rating":1442.22,"since":"2026-09-25","votes":33482,"lo":1437.5,"hi":1446.9},
+    {"date":"2026-12-18","model_name":"Grok 4.7","rating":1441.7,"since":"2026-09-25","votes":33993,"lo":1437,"hi":1446.4}
   ],
   "Qwen": [
     {"date":"2024-02-15","model_name":"qwen1.5-72b-chat","rating":1146.59,"since":"2024-02-15","votes":5204,"lo":1138.9,"hi":1154.6,"raw":true},
@@ -3401,7 +3415,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Qwen3.8-Max","rating":1484.19,"since":"2026-08-02","votes":39457,"lo":1479.7,"hi":1488.7},
     {"date":"2026-11-19","model_name":"Qwen3.8-Max","rating":1484,"since":"2026-08-02","votes":40248,"lo":1479.6,"hi":1488.4},
     {"date":"2026-11-22","model_name":"Qwen3.8-Max","rating":1483.52,"since":"2026-08-02","votes":41147,"lo":1479.1,"hi":1487.9},
-    {"date":"2026-12-15","model_name":"Qwen3.8-Max","rating":1484.29,"since":"2026-08-02","votes":48276,"lo":1480.1,"hi":1488.5}
+    {"date":"2026-12-15","model_name":"Qwen3.8-Max","rating":1484.29,"since":"2026-08-02","votes":48276,"lo":1480.1,"hi":1488.5},
+    {"date":"2026-12-18","model_name":"Qwen3.8-Max","rating":1484.45,"since":"2026-08-02","votes":48751,"lo":1480.3,"hi":1488.6}
   ],
   "Mistral": [
     {"date":"2023-10-02","model_name":"mistral-7b-instruct","rating":1031,"since":"2023-10-02","raw":true},
@@ -3651,7 +3666,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Mistral Large 4","rating":1421.82,"since":"2026-10-08","votes":9078,"lo":1414.3,"hi":1429.4},
     {"date":"2026-11-19","model_name":"Mistral Large 4","rating":1422.74,"since":"2026-10-08","votes":9831,"lo":1415.3,"hi":1430.1},
     {"date":"2026-11-22","model_name":"Mistral Large 4","rating":1423.51,"since":"2026-10-08","votes":10705,"lo":1416.4,"hi":1430.6},
-    {"date":"2026-12-15","model_name":"Mistral Large 4","rating":1424.6,"since":"2026-10-08","votes":18074,"lo":1418.5,"hi":1430.8}
+    {"date":"2026-12-15","model_name":"Mistral Large 4","rating":1424.6,"since":"2026-10-08","votes":18074,"lo":1418.5,"hi":1430.8},
+    {"date":"2026-12-18","model_name":"Mistral Large 4","rating":1422.56,"since":"2026-10-08","votes":18556,"lo":1416.5,"hi":1428.7}
   ],
   "Moonshot (Kimi)": [
     {"date":"2025-07-17","model_name":"kimi-k2-0711-preview","rating":1419.82,"since":"2025-07-17","votes":3166,"lo":1407.2,"hi":1430.8},
@@ -3783,7 +3799,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Kimi K3.1 Pro","rating":1486.56,"since":"2026-11-09","votes":6011,"lo":1478.1,"hi":1495},
     {"date":"2026-11-19","model_name":"Kimi K3.1 Pro","rating":1482.13,"since":"2026-11-09","votes":6658,"lo":1474,"hi":1490.3},
     {"date":"2026-11-22","model_name":"Kimi K3.1 Pro","rating":1483.07,"since":"2026-11-09","votes":7378,"lo":1475.2,"hi":1490.9},
-    {"date":"2026-12-15","model_name":"Kimi K3.1 Pro","rating":1483.53,"since":"2026-11-09","votes":13393,"lo":1477.1,"hi":1490}
+    {"date":"2026-12-15","model_name":"Kimi K3.1 Pro","rating":1483.53,"since":"2026-11-09","votes":13393,"lo":1477.1,"hi":1490},
+    {"date":"2026-12-18","model_name":"Kimi K3.1 Pro","rating":1484.51,"since":"2026-11-09","votes":13832,"lo":1478.1,"hi":1490.9}
   ],
   "GLM": [
     {"date":"2024-06-21","model_name":"glm-4-0520","rating":1206.44,"since":"2024-06-21","votes":5003,"lo":1199.5,"hi":1213.6,"raw":true},
@@ -3997,7 +4014,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"GLM-5.3","rating":1482.59,"since":"2026-08-19","votes":34014,"lo":1478,"hi":1487.2},
     {"date":"2026-11-19","model_name":"GLM-5.3","rating":1481.93,"since":"2026-08-19","votes":34708,"lo":1477.3,"hi":1486.5},
     {"date":"2026-11-22","model_name":"GLM-5.3","rating":1481.14,"since":"2026-08-19","votes":35486,"lo":1476.6,"hi":1485.7},
-    {"date":"2026-12-15","model_name":"GLM-5.3","rating":1481.45,"since":"2026-08-19","votes":42159,"lo":1477.1,"hi":1485.8}
+    {"date":"2026-12-15","model_name":"GLM-5.3","rating":1481.45,"since":"2026-08-19","votes":42159,"lo":1477.1,"hi":1485.8},
+    {"date":"2026-12-18","model_name":"GLM-5.3","rating":1482.29,"since":"2026-08-19","votes":42595,"lo":1478,"hi":1486.6}
   ],
   "Meta": [
     {"date":"2023-09-05","model_name":"llama-2-70b-chat","rating":1060,"since":"2023-09-05","raw":true},
@@ -4239,7 +4257,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"Muse Wonder","rating":1510.66,"since":"2026-10-13","votes":15331,"lo":1504.8,"hi":1516.5},
     {"date":"2026-11-19","model_name":"Muse Wonder","rating":1511.44,"since":"2026-10-13","votes":16158,"lo":1505.7,"hi":1517.2},
     {"date":"2026-11-22","model_name":"Muse Wonder","rating":1511.9,"since":"2026-10-13","votes":17102,"lo":1506.2,"hi":1517.6},
-    {"date":"2026-12-15","model_name":"Muse Wonder","rating":1512.82,"since":"2026-10-13","votes":24233,"lo":1507.6,"hi":1518}
+    {"date":"2026-12-15","model_name":"Muse Wonder","rating":1512.82,"since":"2026-10-13","votes":24233,"lo":1507.6,"hi":1518},
+    {"date":"2026-12-18","model_name":"Muse Wonder","rating":1513.16,"since":"2026-10-13","votes":24740,"lo":1508,"hi":1518.4}
   ],
   "DeepSeek": [
     {"date":"2024-02-02","model_name":"deepseek-llm-67b-chat","rating":1081.73,"since":"2024-02-02","votes":4165,"lo":1071.1,"hi":1091.3,"raw":true},
@@ -4479,7 +4498,8 @@ const CHART_DATA_LATEST = {
     {"date":"2026-11-18","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.69,"since":"2026-08-19","votes":9555,"lo":1457,"hi":1470.4},
     {"date":"2026-11-19","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.78,"since":"2026-08-19","votes":9544,"lo":1457.1,"hi":1470.5},
     {"date":"2026-11-22","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.6,"since":"2026-08-19","votes":9529,"lo":1456.9,"hi":1470.3},
-    {"date":"2026-12-15","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.76,"since":"2026-08-19","votes":9466,"lo":1457.1,"hi":1470.4}
+    {"date":"2026-12-15","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.76,"since":"2026-08-19","votes":9466,"lo":1457.1,"hi":1470.4},
+    {"date":"2026-12-18","model_name":"DeepSeek-V4-Pro (20260813)","rating":1463.79,"since":"2026-08-19","votes":9462,"lo":1457.1,"hi":1470.5}
   ]
 };
 var CHART_DATA = CHART_DATA_HIGHEST;
